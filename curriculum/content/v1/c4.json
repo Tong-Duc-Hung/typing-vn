@@ -1,0 +1,685 @@
+[
+ {
+  "id": "C4-B1-01",
+  "title": "Nhịp chuyển câu: Luồng câu ngắn 5–6 từ (dấu chấm dày)",
+  "kind": "TEXT",
+  "promptText": "Trời hôm nay rất đẹp. Em bé đang ngủ ngon. Con mèo nằm trên ghế. Ba đọc báo ngoài hiên. Mẹ nấu cơm trong bếp. Gió thổi qua cửa sổ.",
+  "locale": "vi-VN",
+  "allowedChars": " .BCEGMTabcghimnopqrstuyàáèéêóôđơấằẹếọổờủử",
+  "difficulty": 4,
+  "objectives": [
+   "Luồng câu ngắn 5–6 từ (dấu chấm dày)"
+  ],
+  "estimatedCharacters": 130,
+  "contentVersion": "v2",
+  "contentHash": "e84b6993e0ebd6175cf5e2ff0c6dbb3ae3f25d5a67b7bea8138a0e6f6a1f4ec5"
+ },
+ {
+  "id": "C4-B1-02",
+  "title": "Nhịp chuyển câu: Luồng câu ngắn kết bằng dấu hỏi (?)",
+  "kind": "TEXT",
+  "promptText": "Bạn đã ăn sáng chưa? Hôm nay ai trực nhật? Cuốn sách này của ai? Chiều nay trời có mưa không? Em muốn uống nước gì? Nhà bạn ở đâu?",
+  "locale": "vi-VN",
+  "allowedChars": " ?BCEHNabcghikmnrstuyàáâãìóôăđưạậềốớờởủự",
+  "difficulty": 4,
+  "objectives": [
+   "Luồng câu ngắn kết bằng dấu hỏi (?)"
+  ],
+  "estimatedCharacters": 130,
+  "contentVersion": "v2",
+  "contentHash": "7a5a939c5929e2fd9a1da89d5b74bde79d38a0f29ac16c9d2f65fe4ffe0edb7f"
+ },
+ {
+  "id": "C4-B1-03",
+  "title": "Nhịp chuyển câu: Luồng câu ngắn kết bằng dấu cảm (!)",
+  "kind": "TEXT",
+  "promptText": "Chúc mừng bạn đã hoàn thành xuất sắc bài thi! Cẩn thận, bậc thềm ngoài hiên còn ướt đấy! Xin vui lòng giữ trật tự trong phòng đọc! Tuyệt quá, cuối tuần này cả nhà được về thăm quê ngoại!",
+  "locale": "vi-VN",
+  "allowedChars": " !,CTXbcghilmnopqrstuvxyàáãêòúăđưạảấầẩậắềệọốớợừữự",
+  "difficulty": 4,
+  "objectives": [
+   "Luồng câu ngắn kết bằng dấu cảm (!)"
+  ],
+  "estimatedCharacters": 186,
+  "contentVersion": "v2",
+  "contentHash": "0e38f0e319a0c419e81f1d837df3eccbe9c3c3b43e5316aeecef8e27b575d013"
+ },
+ {
+  "id": "C4-B1-04",
+  "title": "Nhịp chuyển câu: Chuyển đổi liên tục giữa ., ?, !",
+  "kind": "TEXT",
+  "promptText": "Bạn có biết vì sao lá cây đổi màu vào mùa thu không? Tuyệt vời quá, bầu trời hôm nay trong xanh lạ thường! Mùa nào trong năm bạn thích nhất? Chúc mừng đội bạn đã giành giải nhất! Hôm nay trời thật dịu mát.",
+  "locale": "vi-VN",
+  "allowedChars": " !,.?BCHMTabcdghiklmnoqrstuvxyàáâãìíóôùúăđưạảấầậếệịổộờừ",
+  "difficulty": 4,
+  "objectives": [
+   "Chuyển đổi liên tục giữa ., ?, !"
+  ],
+  "estimatedCharacters": 205,
+  "contentVersion": "v2",
+  "contentHash": "c928a11a1fb676cf3e23db4776def510be7d5030a15e7872ebe648d2c5997bb9"
+ },
+ {
+  "id": "C4-B1-05",
+  "title": "Nhịp chuyển câu: Ngắt nhịp giữa câu bằng dấu phẩy (,)",
+  "kind": "TEXT",
+  "promptText": "Buổi sáng, mẹ dậy rất sớm. Sau giờ học, chúng tôi ra sân chơi. Vào mùa thu, lá vàng rơi đầy lối đi. Ở góc phố, một quán chè mới mở. Trong lúc chờ xe, bà đọc tờ báo cũ.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BSTVabcdeghilmnopqrstuvxyàáâèóôùúđũơấầậẹọốổộớờỞở",
+  "difficulty": 4,
+  "objectives": [
+   "Ngắt nhịp giữa câu bằng dấu phẩy (,)"
+  ],
+  "estimatedCharacters": 167,
+  "contentVersion": "v2",
+  "contentHash": "58d97730fc4e09584046fd0733ad0a439f9ef0419adbeacff7c06ad9fb3961fa"
+ },
+ {
+  "id": "C4-B1-06",
+  "title": "Nhịp chuyển câu: Chuỗi 2 câu ngắn giữ đều tốc độ",
+  "kind": "TEXT",
+  "promptText": "Mưa đã tạnh. Lũ trẻ chạy ra sân. Chúng đuổi nhau quanh gốc bàng. Ông cụ ngồi nhìn và mỉm cười. Hoàng hôn buông xuống từ từ. Mọi nhà bắt đầu lên đèn.",
+  "locale": "vi-VN",
+  "allowedChars": " .CHLMabcghilmnoqrstuvxyÔàâãèêìôúđũưạầắẻỉọốồổờụừ",
+  "difficulty": 4,
+  "objectives": [
+   "Chuỗi 2 câu ngắn giữ đều tốc độ"
+  ],
+  "estimatedCharacters": 148,
+  "contentVersion": "v2",
+  "contentHash": "78891de28a9126796cb9024e906cf6017d77d758c4a5397e47583626685a5781"
+ },
+ {
+  "id": "C4-B1-07",
+  "title": "Nhịp chuyển câu: Chuỗi 3 câu liên tiếp không khựng Shift",
+  "kind": "TEXT",
+  "promptText": "Con đường trước nhà rộng và sạch. Bầu trời xanh trong như vừa được lau. Chiếc áo len này mềm và ấm. Quán nhỏ cuối ngõ thơm mùi cà phê. Cánh đồng lúa chín vàng trải dài.",
+  "locale": "vi-VN",
+  "allowedChars": " .BCQacdeghilmnoprstuvxyàáêíõùúđơưạảấầếềỏốồộớờợừ",
+  "difficulty": 4,
+  "objectives": [
+   "Chuỗi 3 câu liên tiếp không khựng Shift"
+  ],
+  "estimatedCharacters": 168,
+  "contentVersion": "v2",
+  "contentHash": "8d8e145136530e6fe8e05fd14f403e356461a55f6f408f8835467b16f6dc1d9a"
+ },
+ {
+  "id": "C4-B1-08",
+  "title": "Nhịp chuyển câu: Mở rộng độ dài dòng 10–14 từ liền mạch",
+  "kind": "TEXT",
+  "promptText": "Xin bạn cho tôi mượn cây bút. Làm ơn mở giúp tôi cánh cửa. Anh vui lòng chờ một lát nhé. Chị có thể chỉ đường giúp em không? Phiền cô nhắc lại câu vừa rồi.",
+  "locale": "vi-VN",
+  "allowedChars": " .?ACLPXabceghiklmnoprtuvyàáâéòóôúđơưạắềểỉịồộờởợừử",
+  "difficulty": 4,
+  "objectives": [
+   "Mở rộng độ dài dòng 10–14 từ liền mạch"
+  ],
+  "estimatedCharacters": 155,
+  "contentVersion": "v2",
+  "contentHash": "e3963001e48080bd42f189e46b8dd3984ec7284ec530aee620e1ec422d181335"
+ },
+ {
+  "id": "C4-B1-09",
+  "title": "Nhịp chuyển câu: Tổng hợp luồng câu cơ bản",
+  "kind": "TEXT",
+  "promptText": "Hôm qua, lớp em dọn vườn trường. Ai cũng chăm chỉ làm việc. Cô giáo hỏi xem ai muốn trồng thêm cây. Cả lớp giơ tay. Bạn Hòa chạy đi lấy xẻng. Không bạn nào chịu đứng ngoài.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.ABCHKabcdeghilmnopqrtuvxyàáâêòôăđũơưạảấẻệỉịọỏốồớờứ",
+  "difficulty": 4,
+  "objectives": [
+   "Tổng hợp luồng câu cơ bản"
+  ],
+  "estimatedCharacters": 172,
+  "contentVersion": "v2",
+  "contentHash": "0eeeb635513a7671e1129132c280935a33935fbaf67bf3b4d864b11f7f511455"
+ },
+ {
+  "id": "C4-B2-01",
+  "title": "Thao tác Shift mật độ cao: Chữ hoa có dấu ở đầu câu",
+  "kind": "TEXT",
+  "promptText": "Đêm qua gió thổi nhẹ qua hiên. Ấm trà nóng tỏa hương thơm dịu. Êm đềm nhất là buổi sớm ven sông. Ô cửa kính phản chiếu ánh nắng vàng. Ở góc vườn có mấy chậu cúc nở rộ. Ước mơ lớn luôn cần sự bền bỉ.",
+  "locale": "vi-VN",
+  "allowedChars": " .abcdeghiklmnpqrstuvyÊÔàáêíóôúĐđơƯưảẤấầậắẹếềỉịỏổộớờỞởửự",
+  "difficulty": 4,
+  "objectives": [
+   "Chữ hoa có dấu ở đầu câu"
+  ],
+  "estimatedCharacters": 198,
+  "contentVersion": "v2",
+  "contentHash": "1bf4959e3c3d32d024d1fd6e998dfc75f7ce528717a885db2c782602f20c6726"
+ },
+ {
+  "id": "C4-B2-02",
+  "title": "Thao tác Shift mật độ cao: Chuỗi 3–4 chữ hoa liên tiếp (tên người)",
+  "kind": "TEXT",
+  "promptText": "Anh Nguyễn Minh Quân sửa xe giúp bác Trần Văn Hùng. Chị Phạm Thị Phương Thảo mang bánh cho cô Lê Thu Lan. Bạn Đặng Quốc Khôi và Hoàng Khánh Vy cùng ôn bài chiều nay.",
+  "locale": "vi-VN",
+  "allowedChars": " .ABCHKLMNPQTVabceghimnoprsuvxyàáâêôùúăĐơưạảầặềễịốử",
+  "difficulty": 4,
+  "objectives": [
+   "Chuỗi 3–4 chữ hoa liên tiếp (tên người)"
+  ],
+  "estimatedCharacters": 165,
+  "contentVersion": "v2",
+  "contentHash": "82973f787bff0b32f4deb9dd96fcb0d00bf414fc78624b0386e4a094729eef80"
+ },
+ {
+  "id": "C4-B2-03",
+  "title": "Thao tác Shift mật độ cao: Xen kẽ hoa – thường tốc độ cao (địa danh)",
+  "kind": "TEXT",
+  "promptText": "Gia đình tôi từng đi Đà Lạt và Huế. Cầu Rồng nằm ở Đà Nẵng. Dòng sông Hương êm đềm chảy qua thành phố. Nhiều du khách ghé Cần Thơ để xem chợ nổi. Biển Quy Nhơn rất trong. Vịnh Hạ Long luôn đón nhiều lượt khách.",
+  "locale": "vi-VN",
+  "allowedChars": " .BCDGHLNQRTVacdeghiklmnopqrstuvxyàáéêìòóôĐđơưạảấầằẵếềểịốồổởợừ",
+  "difficulty": 4,
+  "objectives": [
+   "Xen kẽ hoa – thường tốc độ cao (địa danh)"
+  ],
+  "estimatedCharacters": 210,
+  "contentVersion": "v2",
+  "contentHash": "0ae36e60a555fde1f48295b11cfaa1a7c724658169034c80a8e94544673454b9"
+ },
+ {
+  "id": "C4-B2-04",
+  "title": "Thao tác Shift mật độ cao: Cụm viết tắt toàn hoa bằng Shift",
+  "kind": "TEXT",
+  "promptText": "UBND phường phát động tuần lễ khuyến đọc tại nhà văn hóa. Trường Tiểu học Rạng Đông phối hợp cùng Bộ Giáo dục và Đào tạo trao học bổng. Đoàn công tác từ TP.HCM ghé thăm Đài Truyền hình Việt Nam.",
+  "locale": "vi-VN",
+  "allowedChars": " .BCDGHMNPRTUVabcdghiklmnoprtuvyàáéìóôùăĐđưạầếềểễệọốổộờợụừ",
+  "difficulty": 4,
+  "objectives": [
+   "Cụm viết tắt toàn hoa bằng Shift"
+  ],
+  "estimatedCharacters": 194,
+  "contentVersion": "v2",
+  "contentHash": "330e5ae7945815f2057bea1abd58a7ade6e27630d03e788d4ec1d5d5570681cf"
+ },
+ {
+  "id": "C4-B2-05",
+  "title": "Thao tác Shift mật độ cao: Chuyển đột ngột từ cụm toàn hoa về chữ thường",
+  "kind": "TEXT",
+  "promptText": "Học sinh THPT và THCS cùng tham dự hội thi tin học trẻ. Ban tổ chức CLB văn học gửi thư mời tới từng chi đoàn. Đại diện HTX nông sản giới thiệu mô hình canh tác sạch cho bà con địa phương.",
+  "locale": "vi-VN",
+  "allowedChars": " .BCHLPSTXabcdghimnoprstuvàáìôùăĐđơưạảẻệịọổộớờứừửự",
+  "difficulty": 4,
+  "objectives": [
+   "Chuyển đột ngột từ cụm toàn hoa về chữ thường"
+  ],
+  "estimatedCharacters": 188,
+  "contentVersion": "v2",
+  "contentHash": "b150c7aaeb668ecb6c593dbc81a0bbaa18ce873c21860707ab06df18db431033"
+ },
+ {
+  "id": "C4-B2-06",
+  "title": "Thao tác Shift mật độ cao: Dòng tiêu đề ngắn nhiều chữ hoa",
+  "kind": "TEXT",
+  "promptText": "Hành trình khám phá biển đảo. Gia đình du xuân. Mùa gặt đầu tiên trên cánh đồng làng. Lúa chín vàng đều khắp sườn đồi. Đêm hội trăng rằm. Thiếu nhi rước đèn khắp phố.",
+  "locale": "vi-VN",
+  "allowedChars": " .GHLMTabcdghiklmnoprstuvxàáâèêìíùúăĐđưảầắằặếềểốồộớờ",
+  "difficulty": 4,
+  "objectives": [
+   "Dòng tiêu đề ngắn nhiều chữ hoa"
+  ],
+  "estimatedCharacters": 166,
+  "contentVersion": "v2",
+  "contentHash": "7a43c0ccf2a7d0bcef123871d8cef93c7359cea173ac87cdbc607fb4a63f8426"
+ },
+ {
+  "id": "C4-B2-07",
+  "title": "Thao tác Shift mật độ cao: Mật độ Shift kết hợp hai chấm và ngoặc kép",
+  "kind": "TEXT",
+  "promptText": "Cô giáo nhắc lớp: \"Ngày mai cả lớp nộp bài đúng giờ.\" Anh Minh trả lời: \"Chúng em đã hoàn thành xong phần trình bày.\" Bác bảo vệ dặn thêm: \"Nhớ tắt đèn trước khi khóa cửa.\"",
+  "locale": "vi-VN",
+  "allowedChars": " \".:ABCMNabcdeghiklmnoprtvxyàáãèêìóôúđưảầắặệộớờử",
+  "difficulty": 4,
+  "objectives": [
+   "Mật độ Shift kết hợp hai chấm và ngoặc kép"
+  ],
+  "estimatedCharacters": 172,
+  "contentVersion": "v2",
+  "contentHash": "9d2bc27243418b119c311ca5242133fc0c693283be3460131445bbad680475a1"
+ },
+ {
+  "id": "C4-B2-08",
+  "title": "Thao tác Shift mật độ cao: Chuỗi câu dày danh từ riêng liên tục",
+  "kind": "TEXT",
+  "promptText": "Hôm thứ Bảy, Hà và Trang đạp xe từ Hội An sang Cẩm Thanh. Thầy Long hẹn gặp anh Quang ở cầu Sông Hàn. Cô Mai nhắn cho bà Sáu về chuyến tàu đến Nha Trang.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.ABCHLMNQSTabceghimnoprstuvxyàáôđạảầẩắặẹếềộởứừ",
+  "difficulty": 4,
+  "objectives": [
+   "Chuỗi câu dày danh từ riêng liên tục"
+  ],
+  "estimatedCharacters": 153,
+  "contentVersion": "v2",
+  "contentHash": "3d541846978814e57d15253ea42dff1f2f9aa44111242c231bb4fc285cb255f7"
+ },
+ {
+  "id": "C4-B2-09",
+  "title": "Thao tác Shift mật độ cao: Tổng hợp kiểm soát Shift trên tiếng Việt",
+  "kind": "TEXT",
+  "promptText": "Chủ nhật, nhà bác Tâm tổ chức họp mặt ở Vũng Tàu. Bạn Hải đến sớm phụ giúp trang trí. Ai mang theo loa cầm tay? Chị Ngọc nhận phụ trách âm thanh. Câu lạc bộ Cánh Buồm cũng gửi điện hoa chúc mừng.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.?ABCHNTVabceghilmnoprstuyàáâíúđũạảầậặếệịọồổộớởụủứừử",
+  "difficulty": 4,
+  "objectives": [
+   "Tổng hợp kiểm soát Shift trên tiếng Việt"
+  ],
+  "estimatedCharacters": 195,
+  "contentVersion": "v2",
+  "contentHash": "44e1128227462d7bf728ac4ff691f30eb9964d6bfd3ce05d782b037b67166063"
+ },
+ {
+  "id": "C4-B3-01",
+  "title": "Vùng dấu câu mở rộng: Dấu hai chấm (:) sát chữ và cách sau",
+  "kind": "TEXT",
+  "promptText": "Bà dặn rất kỹ: nhớ khóa cổng trước khi đi ngủ. Hành trang leo núi gồm: nón vải, áo mưa, bình nước và chiếc khăn nhỏ. Lưu ý: thư viện đóng cửa lúc năm giờ chiều. Cô giáo nhận xét: bài viết cần thêm ví dụ.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.:BCHLabcdeghiklmnortuvxàáéêìíóôúýăđưảấầậặếềệỏồổớờụủửỹ",
+  "difficulty": 4,
+  "objectives": [
+   "Dấu hai chấm (:) sát chữ và cách sau"
+  ],
+  "estimatedCharacters": 203,
+  "contentVersion": "v2",
+  "contentHash": "ccc85e227366ec42155e43c5d2ff4be51de1065e80af5b789dcb2209ae80cb52"
+ },
+ {
+  "id": "C4-B3-02",
+  "title": "Vùng dấu câu mở rộng: Dấu chấm phẩy (;) phân tách vế",
+  "kind": "TEXT",
+  "promptText": "Cô Hà dạy văn; thầy Bảo dạy toán; chị Quỳnh phụ trách câu lạc bộ cờ. Buổi sáng nhà bếp thơm mùi xôi; buổi chiều bà ra vườn nhặt rau. Anh cả thích bơi; em út lại thích đá bóng.",
+  "locale": "vi-VN",
+  "allowedChars": " .;ABCHQabcdeghilmnoprstuvxyàáâíóôùúăđơưạảầặếềịổộờụỳ",
+  "difficulty": 4,
+  "objectives": [
+   "Dấu chấm phẩy (;) phân tách vế"
+  ],
+  "estimatedCharacters": 175,
+  "contentVersion": "v2",
+  "contentHash": "ac5c44478df68c1d8e7769b16a32726313aa2394a572bb75a0d4c1c2e3845395"
+ },
+ {
+  "id": "C4-B3-03",
+  "title": "Vùng dấu câu mở rộng: Chuyển nhanh giữa : và ; trên ngón út phải",
+  "kind": "TEXT",
+  "promptText": "Phân công trực tuần: nhóm một lau bảng; nhóm hai kê bàn ghế; nhóm ba tưới cây ngoài hành lang. Nguyên tắc luyện phím: đặt cổ tay thẳng; thả lỏng hai vai; mắt nhìn thẳng màn hình.",
+  "locale": "vi-VN",
+  "allowedChars": " .:;NPabcghiklmnoprtuvyàâêìíóôđưảầắẳặếệỏổộớự",
+  "difficulty": 4,
+  "objectives": [
+   "Chuyển nhanh giữa : và ; trên ngón út phải"
+  ],
+  "estimatedCharacters": 178,
+  "contentVersion": "v2",
+  "contentHash": "332a189fed61f9b4c8653562d5cb9a5633e5e3e50c2a0b0cd8d2badac2887502"
+ },
+ {
+  "id": "C4-B3-04",
+  "title": "Vùng dấu câu mở rộng: Dấu ngoặc kép (\" \") sát chữ mở và đóng",
+  "kind": "TEXT",
+  "promptText": "Thầy bảo: \"Hãy đọc thật chậm.\" Bà thường nói \"ăn trông nồi, ngồi trông hướng\". Em hỏi mẹ: \"Hôm nay mình ăn gì ạ?\" Anh Đức đáp: \"Để tôi nấu cho.\" Mọi người cùng cười.",
+  "locale": "vi-VN",
+  "allowedChars": " \",.:?ABEHMTabcghimnoprtuyàáãìóôùăĐđưạảấầậẹểọỏồớờứ",
+  "difficulty": 4,
+  "objectives": [
+   "Dấu ngoặc kép (\" \") sát chữ mở và đóng"
+  ],
+  "estimatedCharacters": 165,
+  "contentVersion": "v2",
+  "contentHash": "49a85e9832a0000589a7ffbc69444b4f1b5fb1e1c5ba81057d6cd44109d8b07b"
+ },
+ {
+  "id": "C4-B3-05",
+  "title": "Vùng dấu câu mở rộng: Dấu ngoặc đơn ( ) vươn hàng số",
+  "kind": "TEXT",
+  "promptText": "Cây bàng (loại cây tán lá rộng) mọc ngay cổng trường. Cô Lành (giáo viên chủ nhiệm) nhắc lớp giữ vệ sinh. Bánh chưng (món truyền thống ngày Tết) cần gói chặt tay. Chợ Bến (ở khu vực nội thành) họp từ sớm.",
+  "locale": "vi-VN",
+  "allowedChars": " ().BCLTabcghiklmnoprstuvyàáâêóôưạầắặếềệọốổộớờởợủừữự",
+  "difficulty": 4,
+  "objectives": [
+   "Dấu ngoặc đơn ( ) vươn hàng số"
+  ],
+  "estimatedCharacters": 204,
+  "contentVersion": "v2",
+  "contentHash": "c967ff1d943c6aad37799064ebabe6680da67a47e0d3486aa14526de05ea3d57"
+ },
+ {
+  "id": "C4-B3-06",
+  "title": "Vùng dấu câu mở rộng: Dấu gạch nối (-) ở mép trên bên phải",
+  "kind": "TEXT",
+  "promptText": "Tuyến đường sắt Bắc - Nam nối liền nhiều tỉnh thành duyên hải. Hai khu vực Đông - Tây giao thương nhộn nhịp quanh năm. Chương trình giao lưu văn hóa Việt - Lào diễn ra trong không khí thân tình.",
+  "locale": "vi-VN",
+  "allowedChars": " -.BCHLNTVacdghiklmnopqrstuvyàâêìíóôăĐđơưảắếềễệỉịốộờự",
+  "difficulty": 4,
+  "objectives": [
+   "Dấu gạch nối (-) ở mép trên bên phải"
+  ],
+  "estimatedCharacters": 194,
+  "contentVersion": "v2",
+  "contentHash": "79539639efab88e775990160cc5e34522c03f678fe1abf4797d96542bd09a17d"
+ },
+ {
+  "id": "C4-B3-07",
+  "title": "Vùng dấu câu mở rộng: Dấu ba chấm (...) trên ngón áp út phải",
+  "kind": "TEXT",
+  "promptText": "Tiếng ve ngân dài, gió thổi nhẹ, ánh sáng lọt qua tán cây... mọi thứ thật yên bình. Trên bàn bày đủ loại quả: cam, quýt, bưởi, xoài... Ai cũng tấm tắc khen ngon, nhưng chẳng ai nỡ ăn trước.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.:ATabcdeghiklmnoqrstuvxyàáâêìóýăđũưạảấậắẳẹếọổớởỡủứ",
+  "difficulty": 4,
+  "objectives": [
+   "Dấu ba chấm (...) trên ngón áp út phải"
+  ],
+  "estimatedCharacters": 189,
+  "contentVersion": "v2",
+  "contentHash": "8b09600fe7f9167b0e9f8827598d188aca878b71bbdb2a7a299515949e0ed628"
+ },
+ {
+  "id": "C4-B3-08",
+  "title": "Vùng dấu câu mở rộng: Chuỗi câu nhiều dấu câu sát nhau",
+  "kind": "TEXT",
+  "promptText": "Anh Nam nhắc (rất nhỏ nhẹ): \"Mọi người kiểm tra lại hành lý trước khi lên xe.\"; chị Hoa gật đầu (vẻ hài lòng), rồi ghi nhanh vào sổ tay: mũ, áo mưa, đèn pin... Tất cả đã sẵn sàng!",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),.:;AHMNTaceghiklmnoprstuvxyàáãèêòýđũưạảấầậắẵẹẻểịọỏồổớờ",
+  "difficulty": 4,
+  "objectives": [
+   "Chuỗi câu nhiều dấu câu sát nhau"
+  ],
+  "estimatedCharacters": 179,
+  "contentVersion": "v2",
+  "contentHash": "ad240e049e4e73c21a055a99fde797aa5cf179e5445acefc8bf289b8579888ba"
+ },
+ {
+  "id": "C4-B3-09",
+  "title": "Vùng dấu câu mở rộng: Tổng hợp vùng dấu câu tiêu chuẩn",
+  "kind": "TEXT",
+  "promptText": "Chiều nay, thầy cô họp ở phòng hiệu trưởng (tầng hai). Cô Thu nói: \"Năm nay lớp mình sẽ tổ chức hội chợ.\" Ai sẽ phụ trách gian hàng sách? Thầy Nam xung phong; còn cô Linh lo trang trí. Tuyệt vời!",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),.:;?ACLNTacghilmnoprstuvxyàáìíòóôăưầẽềệọổộớờởợụứ",
+  "difficulty": 4,
+  "objectives": [
+   "Tổng hợp vùng dấu câu tiêu chuẩn"
+  ],
+  "estimatedCharacters": 195,
+  "contentVersion": "v2",
+  "contentHash": "eff4af42a477b464b7ee2df915d04b78ae739fa9dd65eb9f1beb75c5b805324d"
+ },
+ {
+  "id": "C4-B4-01",
+  "title": "Hàng phím số chuẩn 10 ngón: Ngón trỏ trái số 4, 5",
+  "kind": "TEXT",
+  "promptText": "f4f f5f 4f4 5f5 f45 54f g45 d45 r45 t45 45 54 445 554 454 545 f45f g54g 4545 5454 f4g5 d4f5",
+  "locale": "vi-VN",
+  "allowedChars": " 45dfgrt",
+  "difficulty": 4,
+  "objectives": [
+   "Ngón trỏ trái số 4, 5"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "e14a6abfcc810d1828990a605afc3f86c56c76d1ef5a796bc8d5754defb60ad2",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-02",
+  "title": "Hàng phím số chuẩn 10 ngón: Ngón trỏ phải số 6, 7",
+  "kind": "TEXT",
+  "promptText": "j6j j7j 6j6 7j7 j67 76j h67 k67 y67 u67 67 76 667 776 676 767 j67j h76h 6767 7676 j6h7 k7j6",
+  "locale": "vi-VN",
+  "allowedChars": " 67hjkuy",
+  "difficulty": 4,
+  "objectives": [
+   "Ngón trỏ phải số 6, 7"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "ab3d6aba638f66fd68d02a8084e2a93a62b060ab3c4229dc66b5d7704762576d",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-03",
+  "title": "Hàng phím số chuẩn 10 ngón: Ngón giữa số 3, 8",
+  "kind": "TEXT",
+  "promptText": "d3d k8k 3d3 8k8 d38 k83 e3d i8k 38 83 338 883 383 838 345 678 348 563 783 438 834 385 836",
+  "locale": "vi-VN",
+  "allowedChars": " 345678deik",
+  "difficulty": 4,
+  "objectives": [
+   "Ngón giữa số 3, 8"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "c61eb578d2f7949f081ba39a003a9791787a194308879affd693df44d55bfed4",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-04",
+  "title": "Hàng phím số chuẩn 10 ngón: Ngón áp út số 2, 9",
+  "kind": "TEXT",
+  "promptText": "s2s l9l 2s2 9l9 s29 l92 w2s o9l 29 92 229 992 292 929 234 789 239 892 293 928 249 952 289",
+  "locale": "vi-VN",
+  "allowedChars": " 2345789losw",
+  "difficulty": 4,
+  "objectives": [
+   "Ngón áp út số 2, 9"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "65e97c6d74e87e2b7cc4a740330c00577a33dcf3fc04fb197b709e2d470c34d4",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-05",
+  "title": "Hàng phím số chuẩn 10 ngón: Ngón út số 1, 0",
+  "kind": "TEXT",
+  "promptText": "a1a ;0; 1a1 0;0 a10 ;01 q1a p0; 10 01 110 001 101 010 123 890 102 901 109 018 105 014 100",
+  "locale": "vi-VN",
+  "allowedChars": " 01234589;apq",
+  "difficulty": 4,
+  "objectives": [
+   "Ngón út số 1, 0"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "8f18919c68aefd824b5a7b34be7b04d24b4c9f761b45486e8d8077920da498f0",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-06",
+  "title": "Hàng phím số chuẩn 10 ngón: Quét đối xứng 10 phím số 0–9",
+  "kind": "TEXT",
+  "promptText": "10 29 38 47 56 01 92 83 74 65 12345 67890 09876 54321 13579 24680 1470 2589 3690 4826 5917",
+  "locale": "vi-VN",
+  "allowedChars": " 0123456789",
+  "difficulty": 4,
+  "objectives": [
+   "Quét đối xứng 10 phím số 0–9"
+  ],
+  "estimatedCharacters": 90,
+  "contentVersion": "v2",
+  "contentHash": "96f6e5054f02907679a8cb84a7a7bddc27537a537b11e0fae136a157cdb6670b",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-07",
+  "title": "Hàng phím số chuẩn 10 ngón: Dãy 2–3 chữ số liền mạch",
+  "kind": "TEXT",
+  "promptText": "14 28 39 45 57 62 73 86 90 104 218 347 459 562 678 781 893 905 126 239 354 468 571 682 790",
+  "locale": "vi-VN",
+  "allowedChars": " 0123456789",
+  "difficulty": 4,
+  "objectives": [
+   "Dãy 2–3 chữ số liền mạch"
+  ],
+  "estimatedCharacters": 90,
+  "contentVersion": "v2",
+  "contentHash": "907d393791293608c69497f6d3a0dbd60d826992f5c1ae768b447a32792f5ce6",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-08",
+  "title": "Hàng phím số chuẩn 10 ngón: Dãy 4–6 chữ số có dấu phân cách",
+  "kind": "TEXT",
+  "promptText": "1.250 3.480 6.790 12.500 45.800 125.000 340.500 12,5 38,4 96,75 1.450,2 8.920,5 250.000 980.000",
+  "locale": "vi-VN",
+  "allowedChars": " ,.0123456789",
+  "difficulty": 4,
+  "objectives": [
+   "Dãy 4–6 chữ số có dấu phân cách"
+  ],
+  "estimatedCharacters": 95,
+  "contentVersion": "v2",
+  "contentHash": "dd3ec638cf79796ea771d6e2935a372dc1f8da3eaac1140f138db6206a4a3252",
+  "structured": true
+ },
+ {
+  "id": "C4-B4-09",
+  "title": "Hàng phím số chuẩn 10 ngón: Tổng hợp độ chính xác hàng phím số",
+  "kind": "TEXT",
+  "promptText": "Tầng 10 có 12 phòng, từ phòng 101 đến phòng 112. Mã tủ sách gồm các số 10, 25, 38, 46, 59, 64, 73, 82 và 90. Hôm nay thư viện nhập 105 quyển truyện mới và phát 108 thẻ đọc cho bạn đọc.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.0123456789HMTabcghimnopqrstuvyàáãòóôđưạầậẻếểệọốồớủừ",
+  "difficulty": 4,
+  "objectives": [
+   "Tổng hợp độ chính xác hàng phím số"
+  ],
+  "estimatedCharacters": 184,
+  "contentVersion": "v2",
+  "contentHash": "43080c9433e83c89ffee4c753415cab765768a2509b8914f3ad47a2f4c9b3e32"
+ },
+ {
+  "id": "C4-B5-01",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Khung giờ (: + số)",
+  "kind": "TEXT",
+  "promptText": "Mỗi ngày tôi dậy lúc 6 giờ. Lớp học bắt đầu lúc 7:15. Giờ ra chơi kéo dài đến 9:30. Bữa trưa của cả nhà vào lúc 11 giờ 45. Tối nay phim chiếu lúc 19:30. Bữa tối nhà tôi thường dọn lúc 18:30.",
+  "locale": "vi-VN",
+  "allowedChars": " .013456789:BGLMTabcdghiklmnoprtuvyàéôúđơưảầậắếọốỗớờủữ",
+  "difficulty": 4,
+  "objectives": [
+   "Khung giờ (: + số)"
+  ],
+  "estimatedCharacters": 190,
+  "contentVersion": "v2",
+  "contentHash": "122d71c245ce6088800e14f05ca1ee4c8ce3397909abb152aed1a1def4036e70"
+ },
+ {
+  "id": "C4-B5-02",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Ngày tháng năm (/ + số)",
+  "kind": "TEXT",
+  "promptText": "Ngày 12/03, lớp em đi tham quan. Chuyến xe khởi hành ngày 05/04 và về ngày 07/04. Hạn nộp bài là 30/09. Trường nghỉ hè từ 01/06 đến 31/08. Lễ khai giảng tổ chức ngày 05/09.",
+  "locale": "vi-VN",
+  "allowedChars": " ,./0123456789CHLNTabceghiklmnpqrtuvxyàèđưạảếềễỉổộớờởứừ",
+  "difficulty": 4,
+  "objectives": [
+   "Ngày tháng năm (/ + số)"
+  ],
+  "estimatedCharacters": 172,
+  "contentVersion": "v2",
+  "contentHash": "8a48e9dce0086809d281717beabf49502af6c53f8ceb9a1f2eab600f5e718bb8"
+ },
+ {
+  "id": "C4-B5-03",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Số lượng và thứ tự",
+  "kind": "TEXT",
+  "promptText": "Trong vườn có 12 cây cam, 8 cây quýt và 3 cây bưởi. Trên kệ còn 25 quyển sách cũ. Lớp em có 38 bạn, trong đó 20 bạn nữ. Mẹ mua 6 quả trứng và 2 bó rau muống. Em ghi lại từng con số vào sổ.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.0123568ELMTabceghiklmnopqrstuvyàáâêòóýđũưạảẹểệốổớờởứừữ",
+  "difficulty": 4,
+  "objectives": [
+   "Số lượng và thứ tự"
+  ],
+  "estimatedCharacters": 188,
+  "contentVersion": "v2",
+  "contentHash": "9c32776e90286658d3915298f18ae7e231ace2acfca1811c136134548c24074b"
+ },
+ {
+  "id": "C4-B5-04",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Giá tiền (số + . + đ)",
+  "kind": "TEXT",
+  "promptText": "Chiếc bút này giá 8.500 đồng. Một ổ bánh mì có giá 15.000 đồng. Vé xe buýt là 7.000 đồng. Chị Hoa trả 120.000 đồng cho mười quyển vở. Món canh chua tôi gọi giá 45.000 đồng.",
+  "locale": "vi-VN",
+  "allowedChars": " .0124578CHMVabceghilmnoqrtuvxyàáéìóôúýđưảếểịọồổộờở",
+  "difficulty": 4,
+  "objectives": [
+   "Giá tiền (số + . + đ)"
+  ],
+  "estimatedCharacters": 172,
+  "contentVersion": "v2",
+  "contentHash": "bcac6f0862c991c75da393fcab2a1d84f85d89c7b8e347f75ba355c309afff12"
+ },
+ {
+  "id": "C4-B5-05",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Đơn vị đo (số + Space + chữ)",
+  "kind": "TEXT",
+  "promptText": "Chiếc bàn dài 120 cm và rộng 60 cm. Bao gạo nặng 10 kg. Từ nhà đến trường khoảng 3 km. Mỗi ngày bé uống gần 1 lít sữa. Cây tre ngoài sân cao gần 5 m. Túi cam này nặng 2 kg.",
+  "locale": "vi-VN",
+  "allowedChars": " .012356BCMTabcdeghiklmnorstuvyàâéíúđưạảầặếốỗộờừữ",
+  "difficulty": 4,
+  "objectives": [
+   "Đơn vị đo (số + Space + chữ)"
+  ],
+  "estimatedCharacters": 172,
+  "contentVersion": "v2",
+  "contentHash": "1353221516e2dfcebd0be5894975d25cf1ec04568117814504fa9648f2b0228d"
+ },
+ {
+  "id": "C4-B5-06",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Số thập phân (,) và khoảng cách",
+  "kind": "TEXT",
+  "promptText": "Quãng đường từ trung tâm ra bến cảng dài 12,5 km. Xưởng in hoàn thành 1.250 quyển sổ tay trong tuần này. Tổng trọng lượng lô hàng đạt 45,8 kg với tổng giá trị 3.450.000 đồng.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.0123458QTXabcdghiklmnoqrstuvyàáâãôđưạảầếểịọồổớờởợừ",
+  "difficulty": 4,
+  "objectives": [
+   "Số thập phân (,) và khoảng cách"
+  ],
+  "estimatedCharacters": 174,
+  "contentVersion": "v2",
+  "contentHash": "57b309e1a923f20a3808329c80fa3b7514cd02611767fd4e82ca504390b0adfe"
+ },
+ {
+  "id": "C4-B5-07",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Địa chỉ và số điện thoại dài",
+  "kind": "TEXT",
+  "promptText": "Hiệu sách đặt tại số 48 đường Lê Lợi, phường 5, quận 3. Quý khách cần giữ chỗ xin gọi bàn trực số 0283 824 519 hoặc nhắn tin vào số 0914 328 605 trước 17 giờ hằng ngày.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.0123456789HLQbcghiknopqrstuvxyàáêýđưạầậắằặệọốỗớờợữự",
+  "difficulty": 4,
+  "objectives": [
+   "Địa chỉ và số điện thoại dài"
+  ],
+  "estimatedCharacters": 168,
+  "contentVersion": "v2",
+  "contentHash": "7f9e6f516491251a04167cb5ae98d4c449e92c8b475a151df82f21b0cd8ea7a0"
+ },
+ {
+  "id": "C4-B5-08",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Mã chữ – gạch nối – số",
+  "kind": "TEXT",
+  "promptText": "Mã phòng học của lớp em là P-204. Phiếu mượn sách mang số TV-0915. Hộp quà ghi mã QT-77. Bạn hãy nhập mã HS-3021 vào ô đăng ký. Kệ thứ ba có nhãn K-18. Mã nào sai sẽ bị báo lỗi ngay.",
+  "locale": "vi-VN",
+  "allowedChars": " -.012345789BHKMPQSTVabceghiklmnopqstuvyàáãòóôýăđưạậẽếệịọốỗộớợủứ",
+  "difficulty": 4,
+  "objectives": [
+   "Mã chữ – gạch nối – số"
+  ],
+  "estimatedCharacters": 182,
+  "contentVersion": "v2",
+  "contentHash": "5cbd8b5d33b9221e5afb2f6ca4a57b094d09a3eeb9892415cb469ae08eeb28c2"
+ },
+ {
+  "id": "C4-B5-09",
+  "title": "Chuyển vùng Chữ – Số – Dấu câu: Tổng duyệt chuyển vùng Chữ – Số – Dấu câu",
+  "kind": "TEXT",
+  "promptText": "Lúc 14:20 ngày 18/11/2026, thư viện nhận 45 quyển sách mới, giá mỗi quyển 32.000đ. Khoản thanh toán hết 1.440.000 đồng, được xếp gọn trên 3 kệ cao 180 cm tại phòng đọc tầng 2.",
+  "locale": "vi-VN",
+  "allowedChars": " ,./01234568:KLacghikmnopqrstuvxyàáêòúđưạảầậếểệọồỗớợ",
+  "difficulty": 4,
+  "objectives": [
+   "Tổng duyệt chuyển vùng Chữ – Số – Dấu câu"
+  ],
+  "estimatedCharacters": 175,
+  "contentVersion": "v2",
+  "contentHash": "265ed552a9d8ceb9968a348c54d4b45e4c8817e41996fe94730547557bf9194e"
+ }
+]

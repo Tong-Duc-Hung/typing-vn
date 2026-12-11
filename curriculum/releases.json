@@ -1,0 +1,1367 @@
+{
+  "note": "Mỗi bản phát hành ghi các thay đổi theo exerciseId. progress: KEEP giữ tiến độ, RESET chỉ tính các lượt có createdAt >= publishedAt.",
+  "releases": [
+    {
+      "version": "v1",
+      "publishedAt": "2026-10-16T00:00:00.000Z",
+      "changes": []
+    },
+    {
+      "version": "v2",
+      "publishedAt": "2026-10-25T00:00:00.000Z",
+      "summary": "Biên soạn lại toàn bộ nội dung: C1–C2 sinh lại theo đơn thức có hệ thống; C3–C6 và bài tổng kết là dữ liệu biên soạn tay, không trùng câu/đoạn giữa các bài.",
+      "changes": [
+        {
+          "exerciseId": "C1-B1-01",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-04",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-05",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-06",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B1-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B2-01",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B2-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B2-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B2-04",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B2-05",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (43 → 59 ký tự)"
+        },
+        {
+          "exerciseId": "C1-B2-06",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (43 → 59 ký tự)"
+        },
+        {
+          "exerciseId": "C1-B2-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B2-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B2-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-01",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-04",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-05",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-06",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B3-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-01",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-04",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-05",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-06",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B4-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B5-01",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (44 → 68 ký tự)"
+        },
+        {
+          "exerciseId": "C1-B5-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B5-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B5-04",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (53 → 71 ký tự)"
+        },
+        {
+          "exerciseId": "C1-B5-05",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (54 → 73 ký tự)"
+        },
+        {
+          "exerciseId": "C1-B5-06",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (54 → 74 ký tự)"
+        },
+        {
+          "exerciseId": "C1-B5-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C1-B5-08",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (44 → 74 ký tự)"
+        },
+        {
+          "exerciseId": "C1-B5-09",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (54 → 76 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B1-01",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-04",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-05",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-06",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B1-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-01",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-04",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-05",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-06",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (60 → 81 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B2-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B2-09",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (61 → 85 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B3-01",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (61 → 83 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B3-02",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B3-03",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B3-04",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B3-05",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (61 → 85 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B3-06",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (65 → 88 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B3-07",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (72 → 107 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B3-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B3-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B4-01",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B4-02",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (62 → 86 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B4-03",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (63 → 87 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B4-04",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (65 → 98 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B4-05",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (65 → 93 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B4-06",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B4-07",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (62 → 91 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B4-08",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (64 → 97 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B4-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B5-01",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (62 → 92 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B5-02",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (62 → 95 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B5-03",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (62 → 95 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B5-04",
+          "progress": "RESET",
+          "reason": "độ dài thay đổi đáng kể (62 → 98 ký tự)"
+        },
+        {
+          "exerciseId": "C2-B5-05",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B5-06",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B5-07",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B5-08",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C2-B5-09",
+          "progress": "KEEP",
+          "reason": "cùng mục tiêu và độ khó tương đương; chỉ thay chuỗi/nội dung"
+        },
+        {
+          "exerciseId": "C3-B1-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B1-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B2-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B3-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B4-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C3-B5-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B1-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B2-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B3-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B4-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C4-B5-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B1-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B2-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B3-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B4-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C5-B5-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B1-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B2-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B3-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B4-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-01",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-02",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-03",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-04",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-05",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-06",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-07",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-08",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        },
+        {
+          "exerciseId": "C6-B5-09",
+          "progress": "RESET",
+          "reason": "nội dung được biên soạn lại hoàn toàn (khác bài cũ về chủ đề, từ vựng và độ dài)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "configVersion": 1,
+  "status": "experimental",
+  "note": "Ngưỡng đánh giá nội bộ (cấu hình thực nghiệm); hiệu chỉnh bằng dữ liệu AssessmentResult sau khi thử nghiệm thực tế.",
+  "tMinSec": 60,
+  "passAccuracy": 90,
+  "levels": {
+    "1": { "targetWpm": 10 },
+    "2": { "targetWpm": 12 },
+    "3": { "targetWpm": 13 },
+    "4": { "targetWpm": 16 },
+    "5": { "targetWpm": 20 },
+    "6": { "targetWpm": 25 }
+  }
+}

@@ -1,0 +1,307 @@
+{
+ "version": "v2",
+ "kind": "text",
+ "joiner": "\n\n",
+ "levels": {
+  "1": [
+   {
+    "id": "TX1-01",
+    "text": "Mỗi sáng thứ hai, khu phố nhỏ nơi gia đình em sinh sống lại bắt đầu một tuần mới thật nhộn nhịp. Khi trời vừa hửng nắng, các cô chú bán hàng đã dọn sạp rau, quầy trái cây và nồi xôi nóng ra đầu ngõ. Tiếng xe đạp lách cách hòa cùng lời chào hỏi thân quen khiến không khí trở nên ấm áp lạ thường. Mẹ em hay dậy từ rất sớm để đi chợ gần nhà, chọn mớ rau muống tươi và ít thịt nạc về nấu bữa sáng. Em tự đánh răng, rửa mặt, xếp gọn sách vở vào ba lô rồi ra bàn ăn cùng bố mẹ. Trước khi rời khỏi nhà, cả gia đình luôn dặn nhau đi đường cẩn thận và nhớ mang theo áo mưa phòng khi chiều đổ cơn mưa bất chợt."
+   },
+   {
+    "id": "TX1-02",
+    "text": "Sau nhà ông bà ngoại có một mảnh vườn không quá rộng nhưng lúc nào cũng xanh mướt bốn mùa. Ở góc vườn gần bờ rào, ông trồng hàng chuối tiêu, mấy khóm sả và hai cây ổi ra trái quanh năm. Giữa vườn là những luống cải ngọt, mồng tơi và đậu bắp được vun đất rất ngay ngắn. Chiều nào rảnh rỗi, em cũng theo ông xách thùng tưới nước và nhổ sạch đám cỏ dại mới mọc sau cơn mưa. Ông chỉ cho em cách nhận biết lá rau non, quả chín tới và cách bắt sâu mà không cần dùng thuốc. Nhờ những buổi chiều bình dị như thế, em thêm yêu thiên nhiên và hiểu rằng bữa cơm ngon luôn bắt đầu từ công sức chăm bón mỗi ngày."
+   },
+   {
+    "id": "TX1-03",
+    "text": "Vào dịp cuối tuần, công viên gần khu chung cư là điểm hẹn quen thuộc của rất nhiều gia đình. Ngay từ sáng sớm, dọc con đường lát gạch quanh hồ đã có các bác lớn tuổi đi bộ nhẹ nhàng và tập thể dục dưỡng sinh. Trên bãi cỏ rộng phía cuối công viên, đám trẻ nhỏ rủ nhau thả diều, đá bóng hoặc chạy đuổi bắt nhau cười vang cả một góc trời. Bố mẹ em thường trải tấm bạt mỏng dưới tán cây phượng lớn, bày ra ít trái cây gọt sẵn, bánh mì kẹp và bình nước chanh mát lạnh. Ngồi giữa khoảng không gian thoáng đãng, nghe tiếng chim hót trên cành cao, mọi người đều cảm thấy nhẹ nhõm sau một tuần học tập và làm việc bận rộn."
+   },
+   {
+    "id": "TX1-04",
+    "text": "Trong góc phòng học của em có đặt một chiếc bàn gỗ màu sáng ngay cạnh khung cửa sổ nhìn ra hàng cây xanh. Trên mặt bàn, em chỉ để những đồ dùng thật cần thiết như hộp bút, đèn học, cuốn sổ ghi chú và chiếc đồng hồ nhỏ. Toàn bộ sách giáo khoa, truyện ngắn và vở bài tập đều được xếp thẳng hàng trên kệ gỗ bên tay trái để khi cần là tìm thấy ngay. Mỗi tối sau khi làm xong bài tập về nhà, em dành vài phút lau bụi mặt bàn và chuẩn bị sẵn đồ dùng cho buổi học hôm sau. Nhờ giữ thói quen ngăn nắp như vậy, mỗi lần ngồi vào bàn em đều thấy thoải mái, tập trung nhanh hơn và không bao giờ bị quên vở ở nhà."
+   },
+   {
+    "id": "TX1-05",
+    "text": "Chú mèo mướp nhà em được chị gái mang về nuôi từ khi nó mới chỉ nhỏ bằng bàn tay. Lúc đầu chú hơi nhút nhát, hay trốn sau chân tủ gỗ mỗi khi có khách lạ ghé chơi. Chỉ sau vài tuần được cả nhà chăm sóc và vuốt ve dịu dàng, chú trở nên quấn người và rất lanh lợi. Buổi sáng, chú thích nằm phơi nắng ngay bậc thềm trước cửa, hai mắt lim dim trông vô cùng đáng yêu. Mỗi chiều khi nghe tiếng mở cổng quen thuộc, chú lập tức chạy vọt ra đón và dụi đầu vào chân em đòi ăn. Có thêm người bạn nhỏ vui tính trong nhà, không khí buổi tối của gia đình lúc nào cũng đầy ắp tiếng cười vui vẻ."
+   },
+   {
+    "id": "TX1-06",
+    "text": "Ngôi trường tiểu học của em nằm cuối con đường rợp bóng cây bằng lăng tím. Giữa sân trường rộng rãi có một cây bàng cổ thụ tỏa tán lá xanh rì, che mát cho chúng em mỗi giờ ra chơi. Phòng học nào cũng có cửa sổ thoáng gió, bảng đen sạch sẽ và những bức tranh do chính học sinh vẽ treo ngay ngắn phía cuối lớp. Các thầy cô luôn giảng bài chậm rãi, tận tình chỉ bảo khi có bạn chưa hiểu bài. Em nhớ nhất là những buổi sinh hoạt cuối tuần, cả lớp cùng hát vang mấy bài ca quen thuộc và chia sẻ những việc tốt đã làm được. Trường học thực sự là ngôi nhà thứ hai mang lại cho em biết bao kỷ niệm đẹp."
+   },
+   {
+    "id": "TX1-07",
+    "text": "Bữa cơm tối là khoảng thời gian em mong đợi nhất trong ngày vì cả nhà được ngồi quây quần bên nhau. Dù công việc ngoài kia bận rộn đến đâu, bố mẹ vẫn cố gắng về sớm để cùng nhau vào bếp nấu nướng. Bố phụ nhặt rau, rửa thịt và bắc nồi cơm, còn mẹ khéo léo chế biến món cá kho tiêu, đậu hũ sốt cà chua và bát canh rau ngót ngọt lành. Em nhận phần lau bàn, bày chén đũa ngay ngắn rồi rót nước lọc ra từng ly nhỏ. Khi mâm cơm nóng hổi được dọn lên, mọi người vừa ăn vừa kể cho nhau nghe chuyện lớp học, chuyện đồng nghiệp. Những món ăn giản dị nhưng thấm đượm tình thương luôn khiến ai đi xa cũng nhớ mãi."
+   },
+   {
+    "id": "TX1-08",
+    "text": "Chiều mùa hè ở vùng quê thường rất yên ả và ngập tràn hương thơm của đồng lúa chín. Khi mặt trời bắt đầu dịu nắng và ngả dần về phía chân đê, làn gió mát từ ngoài sông thổi vào làm dịu hẳn cái oi bức ban trưa. Trên con đường đất nhỏ chạy dọc cánh đồng, mấy bác nông dân thong thả dắt trâu về chuồng, còn lũ trẻ trong xóm tụ tập thả diều giấy đủ màu sắc. Xa xa, khói bếp từ những mái nhà ngói đỏ bay lên mỏng nhẹ giữa nền trời hoàng hôn cam nhạt. Đứng trên triền đê hít căng lồng ngực bầu không khí trong lành, em cảm nhận rõ vẻ đẹp mộc mạc và bình yên của làng quê Việt Nam."
+   },
+   {
+    "id": "TX1-09",
+    "text": "Hôm thứ bảy vừa qua, tổ dân phố nơi em ở cùng nhau tổ chức buổi dọn vệ sinh đường ngõ đầu tháng. Từ bảy giờ sáng, các cô bác đã mang theo chổi tre, bao tải, găng tay và kéo cắt tỉa cây xanh ra tập trung trước nhà văn hóa. Mỗi người nhận một đoạn đường nhỏ, người quét lá rụng, người gom chai nhựa bỏ riêng vào túi tái chế, người tỉa gọn những cành cây vươn thấp ra lối đi. Đám trẻ nhỏ chúng em cũng hăng hái phụ nhặt rác quanh bồn hoa và tưới nước cho mấy chậu cây mới trồng. Chỉ sau hai tiếng đồng hồ chung tay, cả con ngõ đã sạch bóng, thoáng đẹp và tình làng nghĩa xóm càng thêm gắn bó."
+   },
+   {
+    "id": "TX1-10",
+    "text": "Quán phở nhỏ của bác Hùng nằm ngay góc ngã tư đã gắn bó với người dân quanh đây suốt hơn chục năm. Mỗi sáng đi ngang qua, ai cũng dễ dàng nhận ra mùi nước dùng ninh từ xương thơm ngọt hòa cùng hương quế, hồi và gừng nướng. Bác Hùng lúc nào cũng niềm nở đón khách, đôi tay thoăn thoắt chần bánh phở, xếp thịt thái mỏng rồi rắc thêm hành lá xanh tươi lên trên. Khách quen chỉ cần ngồi xuống là bác đã nhớ ngay ai thích ăn ít bánh, ai không ăn hành hay thích thêm chút chanh ớt. Dù sau này quanh khu phố mở thêm nhiều hàng quán hiện đại, tô phở nóng buổi sớm của bác vẫn luôn đông khách ghé ăn."
+   },
+   {
+    "id": "TX1-11",
+    "text": "Chiếc xe đạp màu xanh dương là món quà bố tặng em vào dịp đầu năm học mới. Trước đó em chỉ quen đi bộ tới trường, nên ngày đầu tập giữ thăng bằng trên yên xe em hơi run và phải nhờ bố chạy theo giữ phía sau. Chỉ sau ba buổi chiều kiên trì tập luyện quanh sân khu tập thể, em đã có thể tự đạp xe vững vàng mà không cần ai đỡ nữa. Bây giờ mỗi sáng, em đạp xe chậm rãi sát lề đường phải, luôn chú ý quan sát ở các đoạn rẽ và đội mũ bảo hiểm cẩn thận. Cuối tuần nào em cũng lấy khăn ướt lau sạch khung xe và kiểm tra lại phanh để chiếc xe luôn bền đẹp."
+   },
+   {
+    "id": "TX1-12",
+    "text": "Vào những ngày cuối năm, không khí chuẩn bị đón Tết trong gia đình em lúc nào cũng rộn ràng và vui tươi. Cả nhà chia nhau lau chùi cửa kính, giặt lại rèm cửa, sắp xếp lại phòng khách và trang trí thêm bình hoa lay ơn đỏ thắm. Mẹ dẫn em ra chợ hoa xuân chọn một chậu quất nhỏ có quả vàng đều và cành đào phai đang hé nụ hồng. Tối ba mươi Tết, cả nhà cùng ngồi trông nồi bánh chưng sôi lục bục ngoài góc sân, vừa trò chuyện vừa thưởng thức mứt gừng ấm nóng. Khoảnh khắc mọi người quây quần bên nhau đón chào năm mới luôn là kỷ niệm ấm áp nhất trong lòng em."
+   }
+  ],
+  "2": [
+   {
+    "id": "TX2-01",
+    "text": "Hồ Hoàn Kiếm vào sáng sớm mang một vẻ đẹp dịu dàng khác hẳn nhịp sống sôi động lúc giữa trưa. Khi màn sương mỏng còn bảng lảng trên mặt nước xanh biếc, dọc lối đi bộ quanh hồ đã rộn ràng bước chân của người tập thể dục, người chạy bộ và các nhóm bạn trẻ ngồi uống trà đá. Hàng liễu rủ nhẹ xuống bờ hồ, còn cầu Thê Húc cong cong màu son đỏ nổi bật dưới ánh nắng ban mai ấm áp. Xa hơn một chút, những gánh hàng hoa tươi chở đầy cúc họa mi, hoa sen và hồng nhung chậm rãi lăn bánh qua từng góc phố cổ. Bạn đã từng thử thức dậy sớm một ngày cuối tuần để cảm nhận trọn vẹn khung cảnh ấy chưa?"
+   },
+   {
+    "id": "TX2-02",
+    "text": "Nhiều người mới tập gõ phím mười ngón thường cảm thấy nản lòng trong tuần đầu tiên vì tốc độ chậm hơn cách gõ hai ngón quen thuộc. Tuy nhiên, đây là giai đoạn hoàn toàn tự nhiên khi các ngón tay đang học cách ghi nhớ vị trí mới trên bàn phím. Bí quyết quan trọng nhất là đặt chuẩn hai ngón trỏ lên phím có gờ nổi, giữ cổ tay thả lỏng và tập trung vào độ chính xác thay vì chạy theo tốc độ quá sớm. Nếu bạn dành đều đặn mười lăm đến hai mươi phút mỗi ngày để luyện tập có thứ tự, chỉ sau một tháng đôi tay sẽ lướt phím êm ái, ít mỏi hơn và tốc độ tăng lên trông thấy!"
+   },
+   {
+    "id": "TX2-03",
+    "text": "Chuyến đi thăm Huế cùng gia đình vào mùa hè năm ngoái để lại trong em thật nhiều ấn tượng sâu sắc. Buổi sáng, cả nhà thong thả dạo bước qua khu Đại Nội cổ kính, ngắm những mái ngói lưu ly rêu phong và lắng nghe hướng dẫn viên kể lại bao câu chuyện lịch sử thú vị. Đến trưa, chúng em ghé một quán nhỏ nép mình trong con hẻm yên tĩnh để thưởng thức bún bò Huế đậm đà, bánh bèo chén và bánh nậm nóng hổi. Chiều muộn, ngồi trên thuyền rồng xuôi dòng sông Hương ngắm cầu Trường Tiền dần lên đèn, ai nấy đều cảm nhận rõ nét dịu dàng, trầm lắng mà rất đỗi thân thương của mảnh đất cố đô."
+   },
+   {
+    "id": "TX2-04",
+    "text": "Thư viện thành phố sau đợt nâng cấp đã trở thành điểm đến yêu thích của đông đảo học sinh, sinh viên vào mỗi dịp cuối tuần. Không gian đọc sách được bố trí thoáng đãng với nhiều ô cửa kính lớn đón ánh sáng tự nhiên, bàn ghế gỗ êm ái và khu vực riêng cho nhóm thảo luận. Hàng nghìn đầu sách từ văn học Việt Nam, kỹ năng sống đến khoa học phổ thông đều được phân loại rõ ràng theo từng kệ đánh số dễ tìm. Điều đáng quý nhất là ý thức giữ gìn trật tự chung của mọi người: ai cũng bước đi nhẹ nhàng, tắt chuông điện thoại và đặt sách lại đúng vị trí trước khi ra về."
+   },
+   {
+    "id": "TX2-05",
+    "text": "Đà Nẵng là thành phố ven biển khiến nhiều du khách ấn tượng ngay từ lần ghé thăm đầu tiên nhờ đường phố sạch sẽ và con người thân thiện. Sáng sớm, bãi biển Mỹ Khê rộn ràng người dân địa phương ra tắm biển, đi bộ trên bờ cát mịn và đón bình minh lên từ phía chân trời xa. Ban ngày, du khách có thể chạy xe lên bán đảo Sơn Trà ngắm rừng xanh ôm trọn mặt biển, hoặc ghé thăm ngũ hành sơn với những hang động kỳ thú. Khi màn đêm buông xuống, dọc hai bờ sông Hàn lung linh ánh đèn từ cầu Rồng và cầu Sông Hàn, tạo nên bức tranh đô thị vừa hiện đại vừa rất gần gũi."
+   },
+   {
+    "id": "TX2-06",
+    "text": "Chợ nổi ở vùng sông nước miền Tây không chỉ là nơi mua bán nông sản mà còn là nét sinh hoạt văn hóa vô cùng đặc sắc. Ngay từ lúc trời còn tối mờ, hàng trăm chiếc ghe lớn nhỏ từ các nhà vườn đã tụ họp đông đủ trên khúc sông rộng. Trước mũi mỗi chiếc thuyền đều dựng một cây sào tre treo sẵn loại trái cây hay rau củ mà chủ ghe đang bán, giúp người mua nhìn từ xa đã nhận ra ngay. Tiếng máy nổ rộn rã, tiếng mặc cả vui vẻ và mùi thơm từ những chiếc xuồng bán cà phê, bánh bò, bún riêu hòa quyện vào nhau. Thật khó tìm thấy ở đâu một buổi chợ sớm sống động và giàu sức sống đến vậy!"
+   },
+   {
+    "id": "TX2-07",
+    "text": "Làng nghề làm nón lá truyền thống nằm ven con sông hiền hòa đã tồn tại qua nhiều thế hệ người thợ khéo tay. Để hoàn thành một chiếc nón đẹp, bền và đều mũi khâu, người làm phải trải qua hàng loạt công đoạn tỉ mỉ từ chọn lá non, phơi nắng, là phẳng cho tới uốn vành tre và chằm từng đường chỉ mảnh. Dưới bàn tay kiên nhẫn của các bà, các cô, những chiếc lá mộc mạc dần ghép lại thành chiếc nón trắng ngần, nhẹ tênh mà che nắng che mưa rất tốt. Ngày nay, bên cạnh phục vụ đời sống hằng ngày, chiếc nón lá còn trở thành món quà lưu niệm tinh tế được du khách trong và ngoài nước yêu thích."
+   },
+   {
+    "id": "TX2-08",
+    "text": "Buổi cắm trại cuối tuần bên hồ Trị An mang lại cho nhóm bạn chúng em những giờ phút rời xa khói bụi thành phố thật đáng nhớ. Cả nhóm cùng nhau dựng lều trên bãi đất phẳng dưới rặng cây dầu, phân công người nhóm bếp, người sơ chế đồ ăn và người đi lấy nước sạch. Chiều xuống, mặt hồ phẳng lặng phản chiếu ánh hoàng hôn vàng rực, gió thổi mát rượi khiến ai cũng thấy sảng khoái. Tối đến, chúng em ngồi quây quần quanh ánh đèn trại ấm áp, vừa nướng bắp khoai vừa hát vang những bài ca tuổi trẻ. Trước khi rời đi sáng hôm sau, cả nhóm thu gom sạch sẽ toàn bộ rác thải để giữ nguyên vẻ đẹp hoang sơ cho bãi cỏ."
+   },
+   {
+    "id": "TX2-09",
+    "text": "Ẩm thực Việt Nam luôn gây thương nhớ bởi sự hài hòa tinh tế giữa các hương vị chua, cay, mặn, ngọt và nguồn rau thơm phong phú theo mùa. Ở miền Bắc, món ăn thường giữ vị thanh nhẹ, nổi bật với bún chả nướng thơm lừng, bánh cuốn mỏng tang và cốm xanh dịu ngọt. Miền Trung lại chinh phục thực khách bằng vị đậm đà, cay nồng trong tô mì Quảng, bánh bèo, bánh lọc hay nem lụi cuốn rau sống. Xuôi về phương Nam, hương vị có phần ngọt dịu và phóng khoáng hơn với canh chua cá lóc, cá kho tộ và bánh xèo giòn rụm. Mỗi món ăn đều chứa đựng câu chuyện về khí hậu, thổ nhưỡng và nếp sống của từng vùng đất."
+   },
+   {
+    "id": "TX2-10",
+    "text": "Một chuyến đi bằng tàu hỏa xuyên qua đèo Hải Vân là trải nghiệm mà bất cứ ai yêu thích du lịch chậm cũng nên thử ít nhất một lần. Khi đoàn tàu rời ga Đà Nẵng và bắt đầu leo dốc chậm rãi, khung cảnh bên ngoài ô cửa sổ mở ra thật ngoạn mục. Một bên là vách núi đá dựng đứng phủ đầy cây rừng xanh thẫm, bên kia là vịnh biển trong xanh với những con sóng trắng xóa vỗ nhẹ vào ghềnh đá. Không gian trên toa tàu khá yên tĩnh, đủ để hành khách vừa nhâm nhi tách trà nóng, vừa đọc sách hoặc trò chuyện cùng người bạn đồng hành. Đôi khi đi chậm lại một nhịp lại giúp ta ngắm nhìn đất nước kỹ hơn nhiều!"
+   },
+   {
+    "id": "TX2-11",
+    "text": "Góc vườn nhỏ trên sân thượng nhà bác Tư là minh chứng rõ ràng rằng ở giữa phố thị đông đúc ta vẫn có thể tự tay trồng rau sạch. Bác tận dụng các thùng xốp cũ đục lỗ thoát nước, trộn đất sạch với phân hữu cơ rồi xếp thành từng dãy gọn gàng dọc theo lan can. Nhờ chịu khó tìm hiểu kỹ thuật trồng cây theo mùa, sân thượng lúc nào cũng có sẵn rau dền, cải xanh, cà chua bi, ớt đỏ và cả giàn dưa lưới sai quả. Mỗi sáng trước khi đi làm, bác lên vườn tưới nước chừng mười lăm phút và xem đó như bài tập thể dục nhẹ nhàng giúp tinh thần sảng khoái suốt cả ngày."
+   },
+   {
+    "id": "TX2-12",
+    "text": "Mỗi mùa trung thu về, các con phố bán đồ chơi truyền thống lại rực rỡ sắc màu của đèn ông sao, đèn kéo quân, trống cơm và mặt nạ giấy bồi. Dù ngày nay có rất nhiều món đồ chơi điện tử hiện đại, những chiếc đèn lồng thủ công làm từ khung tre và giấy bóng kính vẫn giữ được sức hút rất riêng. Nhiều gia đình trẻ còn đưa con đến các buổi trải nghiệm cuối tuần để tự tay dán đèn, vẽ màu và tìm hiểu ý nghĩa của mâm cỗ trông trăng. Nhờ sự trân trọng từ cả người lớn lẫn trẻ nhỏ, nét đẹp văn hóa dân gian ấy vẫn tiếp tục được gìn giữ và lan tỏa qua từng mùa trăng tròn."
+   }
+  ],
+  "3": [
+   {
+    "id": "TX3-01",
+    "text": "Xây dựng thói quen đọc sách đều đặn trong nhịp sống bận rộn hiện nay không phải chuyện quá khó nếu bạn bắt đầu từ những mục tiêu vừa sức. Thay vì cố gắng đọc trọn một cuốn sách dày trong vài ngày rồi bỏ dở giữa chừng, hãy dành cố định hai mươi phút mỗi tối trước giờ nghỉ ngơi và tạm cất điện thoại sang bàn khác. Việc chọn đúng thể loại mình thực sự tò mò như lịch sử, khoa học thường thức, tiểu sử nhân vật hay truyện ngắn sẽ giúp bạn duy trì hứng thú tự nhiên. Ghi chú lại vài câu tâm đắc vào sổ tay nhỏ cũng là cách tuyệt vời để biến kiến thức đọc được thành vốn hiểu biết lâu dài của riêng mình."
+   },
+   {
+    "id": "TX3-02",
+    "text": "Rừng tràm Trà Sư ở vùng đồng bằng sông Cửu Long mang vẻ đẹp hoang sơ và giàu sức sống đặc biệt vào mùa nước nổi. Khi ngồi trên chiếc xuồng máy rồi chuyển sang xuồng chèo tay len lỏi qua những con rạch phủ kín thảm bèo xanh mướt, du khách có thể nghe rõ tiếng mái chèo khua nước xen lẫn tiếng chim gọi bầy trên tán cây cao. Hệ sinh thái ngập nước tại đây là mái nhà chung của hàng chục loài chim nước, cá đồng và thực vật bản địa quý giá. Phát triển du lịch sinh thái gắn với bảo vệ cảnh quan tự nhiên không chỉ tạo thêm thu nhập cho người dân địa phương mà còn nâng cao ý thức giữ gìn thiên nhiên cho cộng đồng."
+   },
+   {
+    "id": "TX3-03",
+    "text": "Học cách quản lý thời gian hiệu quả giúp người đi học lẫn người đi làm giảm đáng kể cảm giác căng thẳng vào những giai đoạn cao điểm. Một phương pháp đơn giản nhưng rất thực tế là chia công việc trong ngày thành ba nhóm rõ ràng: việc quan trọng cần làm ngay, việc có thể lên lịch thực hiện sau và những thói quen nhỏ gây phân tâm cần hạn chế. Khi bắt tay vào một nhiệm vụ chính, bạn nên tập trung hoàn thành trọn vẹn từng bước thay vì mở cùng lúc quá nhiều cửa sổ và chuyển qua lại liên tục. Cuối ngày, dành năm phút nhìn lại những gì đã xong sẽ giúp bạn điều chỉnh kế hoạch ngày mai hợp lý và nhẹ nhàng hơn."
+   },
+   {
+    "id": "TX3-04",
+    "text": "Nghề làm giấy dó thủ công truyền thống tại một số làng nghề phía Bắc từng có thời kỳ đứng trước nguy cơ mai một khi giấy công nghiệp trở nên phổ biến. Để làm ra một tờ giấy dó mỏng nhẹ, dai bền và giữ mực tốt suốt hàng trăm năm, người thợ phải ngâm vỏ cây dó, nấu cùng nước vôi, giã nhuyễn bằng chày rồi seo từng lớp bột mỏng trên khuôn tre. May mắn là trong những năm gần đây, nhiều nghệ nhân trẻ đã kết hợp chất liệu giấy truyền thống này vào thiết kế sổ tay nghệ thuật, đèn trang trí, tranh vẽ dân gian và quà tặng văn hóa. Sự sáng tạo dựa trên nền tảng thủ công lâu đời đang mở ra hướng đi bền vững cho làng nghề."
+   },
+   {
+    "id": "TX3-05",
+    "text": "Một giấc ngủ sâu và đủ giờ đóng vai trò thiết yếu đối với trí nhớ, khả năng tập trung cũng như sức đề kháng của cơ thể. Thế nhưng nhiều người vẫn vô tình làm rối loạn đồng hồ sinh học khi thức quá khuya, uống cà phê vào chiều muộn hoặc lướt màn hình điện thoại ngay trên giường ngủ. Để cải thiện chất lượng giấc ngủ, bạn có thể tạo một chuỗi thói quen thư giãn cố định mỗi tối: giảm ánh sáng đèn phòng, nghe nhạc nhẹ, đọc vài trang sách giấy và đi ngủ vào khung giờ tương đối đều nhau kể cả ngày nghỉ. Chỉ sau vài tuần duy trì kỷ luật nhỏ này, bạn sẽ thức dậy tỉnh táo hơn và làm việc hiệu quả hơn hẳn."
+   },
+   {
+    "id": "TX3-06",
+    "text": "Phong trào đạp xe thể thao vào sáng sớm và cuối tuần đang thu hút ngày càng nhiều người ở đủ mọi lứa tuổi tham gia. So với nhiều môn vận động cường độ cao khác, đạp xe tác động êm ái lên khớp gối, giúp tăng cường sức bền tim mạch và mang lại cơ hội khám phá những cung đường xanh mát quanh thành phố. Để mỗi chuyến đạp xe vừa vui vừa an toàn, người chơi cần chọn kích cỡ khung xe phù hợp với chiều cao, luôn đội mũ bảo hiểm, lắp đèn chiếu sáng khi đi trời tối và tuân thủ nghiêm ngặt luật giao thông. Việc chuẩn bị thêm bình nước và bộ dụng cụ vá lốp gọn nhẹ cũng giúp bạn chủ động xử lý sự cố nhỏ trên đường."
+   },
+   {
+    "id": "TX3-07",
+    "text": "Trong giao tiếp hằng ngày cũng như môi trường làm việc tập thể, kỹ năng lắng nghe chủ động thường quan trọng không kém khả năng ăn nói lưu loát. Lắng nghe thực sự không chỉ là giữ im lặng chờ đến lượt mình phát biểu, mà là tập trung hiểu đúng ý chính, cảm xúc và mong muốn đằng sau lời nói của người đối diện. Khi bạn biết đặt câu hỏi làm rõ đúng lúc, tránh ngắt lời vội vàng và tóm tắt lại những điểm đã thống nhất, cuộc trao đổi sẽ diễn ra cởi mở và ít phát sinh hiểu nhầm hơn nhiều. Sự tôn trọng thể hiện qua ánh mắt và thái độ chú tâm chính là nền tảng xây dựng lòng tin bền chặt trong mọi mối quan hệ."
+   },
+   {
+    "id": "TX3-08",
+    "text": "Sống tối giản không đồng nghĩa với việc phải cắt giảm mọi tiện nghi hay từ bỏ niềm vui mua sắm, mà là chủ động giữ lại những đồ vật thực sự phục vụ tốt cho cuộc sống hằng ngày. Nhiều gia đình nhận ra rằng chỉ cần dành một buổi cuối tuần dọn dẹp tủ quần áo, kệ bếp và bàn làm việc, không gian sống lập tức trở nên rộng rãi và dễ chịu hơn hẳn. Những món đồ còn tốt nhưng lâu không dùng đến có thể được quyên góp hoặc tặng lại cho người đang cần, vừa tránh lãng phí vừa giảm áp lực dọn dẹp về sau. Khi không gian quanh mình gọn gàng, tâm trí cũng bớt xao nhãng và dễ tập trung vào điều có giá trị hơn."
+   },
+   {
+    "id": "TX3-09",
+    "text": "Thiên nhiên vùng cao nguyên Lâm Đồng không chỉ nổi tiếng với những đồi thông xanh ngát mà còn sở hữu điều kiện khí hậu lý tưởng cho nghề trồng hoa và cây ăn trái ôn đới. Nhờ biên độ nhiệt giữa ngày và đêm khá rõ rệt, nhiều giống hoa cúc, hoa hồng, dâu tây và atiso phát triển mạnh mẽ với màu sắc rực rỡ cùng hương thơm đặc trưng. Nhiều nhà vườn hiện nay còn mở cửa đón khách tham quan quy trình chăm sóc cây trồng sạch, kết hợp trải nghiệm thu hoạch nông sản ngay tại luống. Cách làm này vừa giúp người nông dân nâng cao giá trị sản phẩm, vừa mang lại cho du khách cái nhìn gần gũi hơn về nông nghiệp hiện đại."
+   },
+   {
+    "id": "TX3-10",
+    "text": "Tự nấu bữa trưa mang theo đến văn phòng đang là lựa chọn được rất nhiều bạn trẻ ưu tiên vì vừa tiết kiệm chi phí vừa chủ động kiểm soát dinh dưỡng. Để không tốn quá nhiều thời gian vào buổi sáng, bạn có thể lên thực đơn đơn giản cho cả tuần vào chiều chủ nhật, sơ chế sẵn rau củ và chia thịt cá thành từng phần vừa ăn. Các món kho, xào nhanh hoặc hấp giữ được hương vị ngon lành khi hâm nóng lại, đồng thời hạn chế lượng dầu mỡ và gia vị quá mặn so với đồ ăn ngoài hàng. Một hộp cơm tự chuẩn bị sạch sẽ không chỉ giúp cơ thể khỏe mạnh hơn mà còn tạo cảm giác tự chủ trong nếp sinh hoạt mỗi ngày."
+   },
+   {
+    "id": "TX3-11",
+    "text": "Bảo tàng lịch sử và mỹ thuật trong các thành phố lớn ngày nay đang thay đổi mạnh mẽ để trở nên gần gũi và hấp dẫn hơn với công chúng trẻ. Thay vì chỉ trưng bày hiện vật sau tủ kính kèm vài dòng chú thích ngắn gọn, nhiều phòng trưng bày đã bổ sung thuyết minh tự động bằng âm thanh, mô hình phục dựng sinh động và góc tương tác trực quan. Nhờ vậy, khách tham quan dễ dàng hình dung bối cảnh xã hội, kỹ thuật chế tác và câu chuyện con người gắn liền với từng cổ vật hay tác phẩm hội họa. Dành một buổi chiều cuối tuần ghé thăm bảo tàng là cách thư giãn bổ ích giúp mở rộng vốn hiểu biết văn hóa rất tự nhiên."
+   },
+   {
+    "id": "TX3-12",
+    "text": "Khi đối mặt với một kỹ năng hoàn toàn mới như học chơi đàn, vẽ tranh hay lập trình máy tính, cảm giác lúng túng ở chặng khởi đầu là điều ai cũng trải qua. Sự khác biệt giữa người bỏ cuộc sớm và người làm chủ được kỹ năng nằm ở khả năng chia mục tiêu lớn thành từng bước nhỏ dễ đo lường và duy trì luyện tập đều đặn. Thay vì so sánh bản thân với những người đã có nhiều năm kinh nghiệm, hãy so sánh kết quả hôm nay của chính mình với một tháng trước đó. Mỗi lỗi sai phát hiện ra trong quá trình thực hành đều là tín hiệu quý giá chỉ rõ điểm cần sửa để tiến bộ vững chắc hơn ở lần thử tiếp theo."
+   }
+  ],
+  "4": [
+   {
+    "id": "TX4-01",
+    "text": "Chuyển đổi sang thanh toán không dùng tiền mặt đã thay đổi rõ rệt thói quen mua sắm của người dân tại cả đô thị lớn lẫn nhiều vùng nông thôn trong vài năm trở lại đây. Chỉ với một chiếc điện thoại thông minh, khách hàng có thể quét mã thanh toán tiền điện, hóa đơn siêu thị, vé xe buýt hay bữa sáng 35.000 đồng trong chưa đầy 5 giây. Tuy nhiên, song song với sự tiện lợi, người dùng cũng cần nâng cao cảnh giác trước các đường dẫn lạ, tuyệt đối không chia sẻ mã xác thực một lần (OTP) và thường xuyên kiểm tra biến động số dư tài khoản. Quản lý giao dịch số an toàn giúp tận dụng tối đa lợi ích công nghệ mà vẫn bảo vệ vững chắc tài sản cá nhân."
+   },
+   {
+    "id": "TX4-02",
+    "text": "Mô hình làm việc kết hợp giữa trực tiếp tại văn phòng và làm việc từ xa (hybrid) đang được nhiều doanh nghiệp áp dụng nhằm tối ưu chi phí vận hành và tăng sự linh hoạt cho nhân sự. Theo khảo sát nội bộ của một công ty công nghệ có 320 nhân viên, việc bố trí 3 ngày làm tại văn phòng và 2 ngày làm tại nhà giúp mỗi người tiết kiệm trung bình 4,5 giờ di chuyển mỗi tuần. Để mô hình này vận hành trơn tru, tổ chức cần thiết lập quy chuẩn rõ ràng về khung giờ phản hồi, công cụ quản lý đầu việc chung và tiêu chí đánh giá dựa trên kết quả đầu ra thực tế. Khi niềm tin đi kèm kỷ luật minh bạch, hiệu suất toàn đội ngũ được cải thiện đáng kể."
+   },
+   {
+    "id": "TX4-03",
+    "text": "Phát triển hệ thống giao thông công cộng đồng bộ là lời giải căn bản cho bài toán ùn tắc giờ cao điểm và ô nhiễm không khí tại các siêu đô thị. Bên cạnh việc mở rộng mạng lưới tàu điện đô thị và tuyến xe buýt sử dụng năng lượng sạch, yếu tố quyết định sức hút đối với hành khách nằm ở tính kết nối \"chặng đầu - chặng cuối\". Nếu người dân chỉ cần đi bộ 300 đến 500 mét trên vỉa hè thông thoáng, hoặc dùng chung một thẻ vé điện tử liên thông với giá 150.000 đồng mỗi tháng cho cả xe buýt lẫn tàu điện, tỷ lệ chuyển đổi từ xe cá nhân sẽ tăng lên nhanh chóng. Hạ tầng thuận tiện chính là động lực bền vững nhất để thay đổi thói quen đi lại."
+   },
+   {
+    "id": "TX4-04",
+    "text": "Hội chợ nông sản sạch vùng trung du miền núi phía Bắc diễn ra từ ngày 12/09 đến ngày 16/09 thu hút hơn 80 gian hàng đại diện cho các hợp tác xã địa phương. Khách tham quan có dịp tìm hiểu và dùng thử nhiều đặc sản có chỉ dẫn địa lý rõ ràng như chè shan tuyết cổ thụ, mật ong rừng hoa bạc hà, miến dong nguyên chất và gạo nếp nương. Mỗi sản phẩm trưng bày đều gắn mã truy xuất nguồn gốc, ghi cụ thể ngày thu hoạch, đơn vị đóng gói và hướng dẫn bảo quản ở nhiệt độ phòng. Đại diện ban tổ chức nhấn mạnh: \"Kết nối trực tiếp giữa nhà sản xuất và người tiêu dùng giúp nông sản chất lượng giữ được giá trị xứng đáng.\""
+   },
+   {
+    "id": "TX4-05",
+    "text": "Sử dụng năng lượng tiết kiệm trong hộ gia đình không chỉ giúp giảm đáng kể hóa đơn tiền điện hằng tháng mà còn góp phần giảm tải cho lưới điện quốc gia vào những đợt nắng nóng kéo dài. Nhiều gia đình đã nhận thấy chi phí điện giảm từ 15% đến 22% sau khi áp dụng vài điều chỉnh đơn giản: đặt điều hòa ở mức 26 đến 27 độ C kết hợp quạt gió, thay toàn bộ bóng đèn cũ sang đèn LED và rút nguồn các thiết bị ở chế độ chờ qua đêm. Ngoài ra, việc vệ sinh lưới lọc máy lạnh định kỳ 3 tháng một lần giúp thiết bị làm mát nhanh hơn, vận hành êm ái và hạn chế hỏng hóc linh kiện về lâu dài."
+   },
+   {
+    "id": "TX4-06",
+    "text": "Trong lĩnh vực giáo dục đại học, xu hướng học tập kết hợp giữa bài giảng trên lớp và học liệu số trực tuyến mang lại sự chủ động lớn cho sinh viên. Trước mỗi buổi thảo luận, người học có thể xem trước video tóm tắt dài 15 phút, đọc tài liệu tham khảo và hoàn thành bài trắc nghiệm ngắn gồm 10 câu hỏi để tự kiểm tra mức độ nắm bắt kiến thức. Nhờ vậy, toàn bộ 90 phút trên giảng đường được dành cho việc phân tích tình huống thực tế, phản biện nhóm và trao đổi sâu cùng giảng viên. Phương pháp này đòi hỏi tính tự giác cao hơn, nhưng giúp sinh viên ghi nhớ lâu và rèn luyện tư duy giải quyết vấn đề rất hiệu quả."
+   },
+   {
+    "id": "TX4-07",
+    "text": "Hoạt động hiến máu tình nguyện định kỳ tại các trường đại học, khu công nghiệp và cơ quan nhà nước đóng vai trò sống còn trong việc duy trì nguồn máu dự trữ an toàn cho các bệnh viện. Một người trưởng thành khỏe mạnh có thể tham gia hiến 250 ml đến 350 ml máu mỗi lần, với khoảng cách tối thiểu 12 tuần giữa hai lần hiến để cơ thể tái tạo đầy đủ tế bào máu mới. Trước khi thực hiện, người tham gia luôn được khám sàng lọc huyết áp, nhịp tim, xét nghiệm nhanh và tư vấn chế độ nghỉ ngơi, bổ sung nước hợp lý. Mỗi đơn vị máu được trao đi kịp thời có thể mang lại cơ hội sống quý giá cho nhiều bệnh nhân trong tình huống cấp cứu."
+   },
+   {
+    "id": "TX4-08",
+    "text": "Tổ chức một buổi hội thảo chuyên đề quy mô 150 khách mời đòi hỏi khâu chuẩn bị chi tiết từ trước đó ít nhất 4 tuần. Nhóm điều phối cần lập bảng tiến độ rõ ràng cho từng hạng mục: xác nhận diễn giả, đặt hội trường, kiểm tra hệ thống âm thanh ánh sáng, in ấn tài liệu và gửi thư nhắc lịch trước 48 giờ. Vào ngày diễn ra sự kiện, bàn đón tiếp mở cửa lúc 08:00 để khách làm thủ tục nhận thẻ tên và ổn định chỗ ngồi trước khi phiên khai mạc bắt đầu lúc 08:30. Sau khi kết thúc, việc gửi phiếu khảo sát nhanh trong vòng 24 giờ sẽ giúp ban tổ chức thu nhận góp ý thực tế nhằm hoàn thiện tốt hơn cho các chương trình sau."
+   },
+   {
+    "id": "TX4-09",
+    "text": "Ngành công nghiệp tái chế giấy và bao bì carton tại Việt Nam đang mở rộng nhanh chóng nhờ sự bùng nổ của thương mại điện tử và nhu cầu đóng gói xanh. Theo thống kê của hiệp hội ngành giấy, mỗi tấn giấy vụn được thu gom và tái chế đúng quy trình có thể tiết kiệm khoảng 17 cây gỗ trưởng thành, gần 26.000 lít nước sạch và giảm hơn 40% năng lượng so với sản xuất từ bột gỗ nguyên sinh. Để nâng cao tỷ lệ thu hồi, nhiều khu dân cư và tòa nhà văn phòng đã bố trí thùng phân loại giấy khô riêng biệt, tránh dính dầu mỡ hoặc thức ăn thừa. Đây là mắt xích thiết thực thúc đẩy mô hình kinh tế tuần hoàn trong đời sống."
+   },
+   {
+    "id": "TX4-10",
+    "text": "Du lịch đường sắt kết hợp trải nghiệm ẩm thực và văn hóa địa phương đang trở thành sản phẩm mới thu hút nhiều nhóm khách gia đình vào dịp nghỉ lễ. Trên tuyến hành trình dài gần 110 km nối liền hai thành phố du lịch miền Trung, các toa tàu được cải tạo với khung cửa kính rộng, ghế ngồi êm ái và toa sinh hoạt cộng đồng phục vụ trà nóng cùng đặc sản vùng miền. Chuyến tàu khởi hành lúc 07:45 và cập ga đích khoảng 10:30, đủ chậm để hành khách thong thả ngắm nhìn cung đường ven biển tuyệt đẹp và chụp những bức ảnh kỷ niệm đáng nhớ. Giá vé dao động từ 150.000 đến 220.000 đồng mỗi lượt, phù hợp với đông đảo du khách."
+   },
+   {
+    "id": "TX4-11",
+    "text": "Việc chăm sóc sức khỏe thị giác cho nhân viên văn phòng và học sinh ngày càng trở nên cấp thiết khi thời gian tiếp xúc với màn hình máy tính thường vượt quá 8 giờ mỗi ngày. Các bác sĩ nhãn khoa khuyên nên áp dụng quy tắc 20-20-20: cứ sau 20 phút làm việc liên tục, hãy rời mắt khỏi màn hình và nhìn ra xa khoảng 6 mét trong ít nhất 20 giây để cơ mắt được thư giãn. Bên cạnh đó, hãy đặt màn hình cách mắt từ 50 đến 65 cm, điều chỉnh độ sáng cân bằng với ánh sáng phòng và chớp mắt thường xuyên hơn để tránh khô giác mạc. Duy trì khám mắt định kỳ mỗi 6 đến 12 tháng sẽ giúp phát hiện sớm các tật khúc xạ."
+   },
+   {
+    "id": "TX4-12",
+    "text": "Các câu lạc bộ sách cộng đồng mở cửa tự do vào sáng thứ Bảy đang góp phần nuôi dưỡng văn hóa đọc sôi nổi ở nhiều khu đô thị mới. Mỗi tháng, thành viên cùng bình chọn một cuốn sách chủ đề kinh tế, lịch sử, tâm lý hoặc văn học kinh điển để đọc trước trong 3 tuần rồi tụ họp thảo luận trong 120 phút. Người điều phối sẽ chuẩn bị sẵn 5 câu hỏi gợi mở giúp mọi người chia sẻ góc nhìn đa chiều và liên hệ với trải nghiệm thực tế của bản thân. Nhờ bầu không khí cởi mở, tôn trọng sự khác biệt và không đặt nặng lý thuyết hàn lâm, nhiều người vốn ngại đọc sách dày nay đã tìm thấy niềm vui đọc đều đặn mỗi tuần."
+   }
+  ],
+  "5": [
+   {
+    "id": "TX5-01",
+    "text": "Quá trình chuyển dịch năng lượng xanh trong ngành sản xuất công nghiệp không chỉ là yêu cầu về trách nhiệm môi trường mà đã trở thành điều kiện tiên quyết để duy trì năng lực cạnh tranh xuất khẩu. Khi cơ chế điều chỉnh biên giới các-bon (CBAM) bước vào giai đoạn áp dụng chính thức, các doanh nghiệp dệt may, da giày, sắt thép và vật liệu xây dựng buộc phải đo lường minh bạch lượng phát thải trên từng đơn vị sản phẩm. Đầu tư vào hệ thống điện mặt trời mái nhà, cải tiến dây chuyền thu hồi nhiệt thải và tối ưu lịch chạy máy giúp nhiều nhà máy cắt giảm 14-18% cường độ năng lượng trong vòng 24 tháng. Khoản chi đầu tư ban đầu khá lớn, nhưng lợi ích dài hạn về chi phí vận hành và uy tín thị trường là hoàn toàn rõ rệt."
+   },
+   {
+    "id": "TX5-02",
+    "text": "Xây dựng hệ thống dịch vụ công trực tuyến toàn trình đòi hỏi sự liên thông dữ liệu chặt chẽ giữa các cơ quan quản lý thay vì chỉ đưa biểu mẫu giấy lên trang web. Khi cơ sở dữ liệu dân cư, đất đai, thuế và bảo hiểm được kết nối qua trục tích hợp chuẩn hóa, người dân không còn phải nộp lặp lại nhiều bản sao công chứng cho cùng một thông tin đã có sẵn. Báo cáo đánh giá cải cách hành chính năm 2026 chỉ ra rằng thời gian xử lý nhóm thủ tục đăng ký kinh doanh và cấp phép xây dựng đã rút ngắn trung bình 42%, tỷ lệ hồ sơ giải quyết đúng hạn đạt trên 96,5%. Sự minh bạch từng bước xử lý giúp giảm chi phí xã hội và nâng cao mức độ hài lòng của cả người dân lẫn doanh nghiệp."
+   },
+   {
+    "id": "TX5-03",
+    "text": "Hệ thống logistics cảng biển thông minh đang tạo ra bước ngoặt quan trọng đối với tốc độ luân chuyển hàng hóa xuất nhập khẩu của khu vực kinh tế trọng điểm phía Nam. Nhờ ứng dụng cổng tự động nhận diện mã container, lệnh giao hàng điện tử (eDO) và phần mềm tối ưu vị trí xếp dỡ trên bãi, thời gian chờ của xe đầu kéo rút ngắn từ hơn một giờ xuống chỉ còn khoảng hai mươi phút. Dữ liệu trạng thái kiện hàng được cập nhật liên tục 24/7 giúp doanh nghiệp xuất khẩu chủ động sắp xếp lịch đóng hàng, hạn chế tối đa chi phí lưu kho bãi phát sinh ngoài kế hoạch. Trong bối cảnh thương mại toàn cầu biến động nhanh, năng lực hạ tầng logistics chính là lợi thế cạnh tranh cốt lõi của nền kinh tế."
+   },
+   {
+    "id": "TX5-04",
+    "text": "Bảo tồn di sản kiến trúc đô thị trong quá trình hiện đại hóa luôn đặt ra bài toán cân bằng tinh tế giữa yêu cầu phát triển kinh tế và giữ gìn bản sắc lịch sử. Nhiều công trình nhà cổ, biệt thự thế kỷ trước và khu tập thể đặc trưng không chỉ có giá trị thẩm mỹ mà còn lưu giữ ký ức tập thể của nhiều thế hệ cư dân. Thay vì tháo dỡ hoàn toàn để xây mới hoặc bỏ mặc công trình xuống cấp theo thời gian, xu hướng \"bảo tồn thích ứng\" đang chứng tỏ hiệu quả vượt trội: gia cố kết cấu an toàn, giữ nguyên mặt đứng kiến trúc gốc và chuyển đổi công năng bên trong thành không gian sáng tạo, thư viện cộng đồng hoặc bảo tàng chuyên đề. Nhờ vậy, di sản tiếp tục sống động giữa đời sống đương đại."
+   },
+   {
+    "id": "TX5-05",
+    "text": "Nông nghiệp chính xác ứng dụng thiết bị bay không người lái và ảnh viễn thám đang giúp các vùng chuyên canh lúa gạo lớn ở đồng bằng sông Cửu Long nâng cao hiệu quả canh tác rõ rệt. Thông qua bản đồ chỉ số thực vật cập nhật định kỳ 10 ngày/lần, kỹ sư nông nghiệp dễ dàng phát hiện sớm khu vực lúa thiếu dinh dưỡng hoặc xuất hiện dấu hiệu sâu bệnh cục bộ để xử lý khoanh vùng. Thực tế triển khai trên diện tích hơn 4.200 ha cho thấy lượng phân bón hóa học giảm khoảng 18%, lượng nước tưới tiết kiệm 25% và chi phí bảo vệ thực vật giảm gần 30% so với phương thức truyền thống. Đồng thời, sức khỏe người nông dân được bảo vệ tốt hơn do hạn chế tiếp xúc trực tiếp với hóa chất."
+   },
+   {
+    "id": "TX5-06",
+    "text": "Trong kỷ nguyên trí tuệ nhân tạo phát triển nhanh chóng, kỹ năng kiểm chứng thông tin và tư duy phản biện trở thành hành trang không thể thiếu của mỗi công dân số. Công cụ tổng hợp tự động có thể hỗ trợ soạn thảo tài liệu, tóm tắt báo cáo dài hay gợi ý ý tưởng chỉ trong vài giây, nhưng đôi khi vẫn tạo ra trích dẫn thiếu chính xác hoặc lập luận phiến diện nếu dữ liệu đầu vào chưa đầy đủ. Người sử dụng chuyên nghiệp luôn coi công nghệ là trợ lý tăng tốc chứ không thay thế hoàn toàn trách nhiệm kiểm duyệt cuối cùng: mọi số liệu quan trọng đều cần đối chiếu nguồn gốc đáng tin cậy, kiểm tra bối cảnh thời gian và đánh giá tính logic trước khi công bố rộng rãi."
+   },
+   {
+    "id": "TX5-07",
+    "text": "Quản lý tài nguyên nước lưu vực sông trong bối cảnh biến đổi khí hậu đòi hỏi sự phối hợp liên tỉnh chặt chẽ dựa trên dữ liệu quan trắc thời gian thực. Vào mùa khô, tình trạng mực nước hạ du xuống thấp kết hợp triều cường khiến ranh giới xâm nhập mặn tiến sâu vào nội đồng từ 45 đến 60 km, đe dọa trực tiếp vùng cây ăn trái và nguồn cấp nước sinh hoạt. Việc vận hành đồng bộ các cống ngăn mặn, hồ chứa điều tiết và hệ thống cảnh báo độ mặn tự động qua ứng dụng di động đã giúp người dân chủ động trữ nước ngọt sớm trước 5-7 ngày. Kinh nghiệm thực tiễn cho thấy đầu tư vào dự báo sớm luôn mang lại hiệu quả kinh tế cao gấp nhiều lần so với khắc phục thiệt hại sau thiên tai."
+   },
+   {
+    "id": "TX5-08",
+    "text": "Mô hình chuỗi giá trị dược liệu bền vững tại các tỉnh miền núi đang mở ra sinh kế ổn định cho hàng nghìn hộ đồng bào dân tộc thiểu số gắn với bảo vệ rừng tự nhiên. Thay vì khai thác tự phát dẫn đến cạn kiệt nguồn gen quý, các doanh nghiệp liên kết với hợp tác xã tổ chức trồng dưới tán rừng theo tiêu chuẩn thực hành tốt trồng trọt và thu hái (GACP). Người dân được hỗ trợ cây giống chuẩn, tập huấn kỹ thuật chăm sóc hữu cơ và ký hợp đồng bao tiêu với mức giá sàn minh bạch ngay từ đầu vụ. Sau 3 năm triển khai, thu nhập bình quân mỗi hộ tăng 45-60%, tỷ lệ che phủ rừng khu vực dự án được giữ vững và nhiều sản phẩm chiết xuất đã đủ chuẩn xuất khẩu."
+   },
+   {
+    "id": "TX5-09",
+    "text": "An toàn lao động trong ngành xây dựng hạ tầng quy mô lớn không thể chỉ dừng lại ở các khẩu hiệu treo tại cổng công trường mà phải được cụ thể hóa thành quy trình kiểm soát rủi ro hằng ngày. Trước mỗi ca làm việc, tổ trưởng kỹ thuật tổ chức họp nhanh 10 phút để rà soát hạng mục thi công trên cao, kiểm tra dây đai an toàn, giàn giáo chịu lực và tình trạng thiết bị nâng hạ. Các công trường hiện đại còn ứng dụng thẻ định danh điện tử cùng hệ thống camera giám sát khu vực nguy hiểm nhằm phát hiện kịp thời hành vi thiếu trang bị bảo hộ. Văn hóa \"dừng việc ngay khi phát hiện mất an toàn\" giúp bảo vệ tính mạng người lao động và giữ vững tiến độ dự án."
+   },
+   {
+    "id": "TX5-10",
+    "text": "Phát triển kinh tế ban đêm tại các trung tâm du lịch lớn mang lại nguồn doanh thu đáng kể cho ngành dịch vụ, nhưng đồng thời cũng đặt ra yêu cầu cao về tổ chức không gian và quản lý đô thị. Một khu phố đêm thành công không chỉ có các gian hàng ẩm thực hay mua sắm kéo dài sau 22:00, mà cần được quy hoạch tách biệt hợp lý với khu dân cư yên tĩnh, có tuyến giao thông công cộng hoạt động muộn và bảo đảm vệ sinh môi trường, an ninh trật tự. Khi kết hợp hài hòa giữa biểu diễn nghệ thuật đường phố, không gian thủ công mỹ nghệ bản địa và trải nghiệm ẩm thực đặc trưng, thời gian lưu trú trung bình của du khách có thể tăng thêm 1,2 đến 1,5 ngày."
+   },
+   {
+    "id": "TX5-11",
+    "text": "Chăm sóc sức khỏe dự phòng đang dần chuyển trọng tâm từ \"chữa bệnh khi đã xuất hiện triệu chứng nặng\" sang theo dõi sớm các chỉ số sinh học và điều chỉnh lối sống kịp thời. Các chương trình khám sức khỏe định kỳ hằng năm cho phép phát hiện sớm tăng huyết áp, rối loạn mỡ máu hoặc tiểu đường tuýp 2 ngay ở giai đoạn tiền lâm sàng, khi chi phí can thiệp còn thấp và khả năng kiểm soát rất cao. Kết hợp hồ sơ sức khỏe điện tử liên thông giữa tuyến y tế cơ sở và bệnh viện chuyên khoa giúp bác sĩ nắm rõ tiền sử bệnh lý, tránh trùng lặp xét nghiệm không cần thiết. Đầu tư cho y tế dự phòng là giải pháp bền vững nhất để nâng cao tuổi thọ khỏe mạnh của cộng đồng."
+   },
+   {
+    "id": "TX5-12",
+    "text": "Đào tạo nghề gắn kết trực tiếp với nhu cầu doanh nghiệp sản xuất đang trở thành hướng đi thiết thực giúp thu hẹp khoảng cách giữa nhà trường và thị trường lao động. Trong chương trình đào tạo song hành kéo dài 24 tháng, học viên dành 40% thời lượng học lý thuyết nền tảng tại trường cao đẳng nghề và 60% thời gian thực hành trực tiếp trên dây chuyền công nghiệp dưới sự kèm cặp của kỹ thuật viên giàu kinh nghiệm. Nhờ làm quen sớm với quy chuẩn chất lượng, kỷ luật tác phong và thiết bị thực tế, hơn 92% sinh viên tốt nghiệp có việc làm đúng chuyên ngành ngay trong tháng đầu tiên. Doanh nghiệp cũng tiết kiệm đáng kể thời gian đào tạo lại và ổn định được đội ngũ nhân lực tay nghề cao."
+   }
+  ],
+  "6": [
+   {
+    "id": "TX6-01",
+    "text": "Kiến trúc hệ thống phân tán chịu lỗi cao trong ngành tài chính số đòi hỏi sự phối hợp chặt chẽ giữa thiết kế phần mềm, hạ tầng mạng và quy trình vận hành khẩn cấp. Tại trung tâm dữ liệu chuẩn Tier-3, mọi giao dịch thanh toán được ghi đồng bộ sang hai cụm máy chủ đặt cách nhau trên 120 km nhằm đảm bảo mục tiêu mất dữ liệu bằng không (RPO = 0) và thời gian khôi phục dưới 30 giây (RTO <= 30s). Trước mỗi đợt nâng cấp phiên bản lớn (ví dụ v6.4.2_prod), đội ngũ kỹ sư độ tin cậy tiến hành diễn tập mô phỏng sự cố cắt điện toàn vùng, kiểm tra cơ chế tự động chuyển hướng lưu lượng [Primary -> DR] và đối chiếu toàn bộ nhật ký kiểm toán qua cổng giamsat@hatangso.vn với tỷ lệ sai lệch yêu cầu dưới 0,001%."
+   },
+   {
+    "id": "TX6-02",
+    "text": "Nghiên cứu về thị trường tín chỉ các-bon tự nguyện cho thấy tính toàn vẹn môi trường phụ thuộc trực tiếp vào độ chính xác của hệ thống đo đạc, báo cáo và thẩm định (MRV). Đối với các dự án trồng mới và phục hồi rừng đầu nguồn, sai số trong ước lượng sinh khối trên mặt đất có thể vượt 15% nếu chỉ dựa vào bảng tra cứu chung mà thiếu dữ liệu quét LiDAR kết hợp ô tiêu chuẩn thực địa. Các tổ chức thẩm định độc lập hiện áp dụng công thức chiết khấu rủi ro dự phòng [C_net = C_gross * (1 - R_buffer)] với quỹ đệm tối thiểu 18-20% nhằm phòng ngừa cháy rừng hoặc sâu bệnh bất thường. Mọi lô tín chỉ phát hành mang mã đăng ký dạng #VN-FOR-2026/019 đều phải công khai tọa độ ranh giới và lịch sử kiểm tra định kỳ trên sổ đăng ký quốc gia."
+   },
+   {
+    "id": "TX6-03",
+    "text": "Trong kỹ thuật điều khiển tự động nhà máy thông minh, việc tích hợp mạng cảm biến công nghiệp không dây với bộ điều khiển khả trình (PLC) giúp giám sát liên tục độ rung ổ trục, nhiệt độ cuộn dây và dòng điện tiêu thụ trên hàng trăm động cơ cùng lúc. Thuật toán bảo trì dự đoán phân tích phổ tần số theo thời gian thực để nhận diện dấu hiệu mài mòn cơ khí trước khi hỏng hóc xảy ra từ 7 đến 14 ngày; nhờ đó, thời gian dừng máy ngoài kế hoạch giảm 38,5% và chi phí thay thế linh kiện khẩn cấp giảm gần 24%. Dữ liệu chuẩn hóa theo khung giao thức mở được đóng gói thành bản tin cấu trúc {ma_thiet_bi, gia_tri, nguong_canh_bao} gửi về bảng điều khiển trung tâm mỗi 500 ms để kỹ sư trực ca đánh giá tức thì."
+   },
+   {
+    "id": "TX6-04",
+    "text": "Quá trình chuẩn hóa ngôn ngữ học tính toán cho tiếng Việt đặt ra nhiều thách thức đặc thù hơn so với các ngôn ngữ Ấn-Âu dùng khoảng trắng phân tách hoàn toàn từng từ. Vì mỗi âm tiết tiếng Việt viết rời nhau, hệ thống xử lý ngôn ngữ tự nhiên phải giải quyết bài toán nhập nhằng ranh giới từ ghép (như \"học sinh học sinh học\"), nhận diện thực thể tên riêng đa âm tiết và chuẩn hóa đồng nhất quy tắc bỏ dấu kiểu cũ - kiểu mới (hòa/hoà, thủy/thuỷ). Các bộ dữ liệu huấn luyện chất lượng cao thường trải qua 3 vòng gán nhãn độc lập, đạt hệ số đồng thuận liên người đánh giá Kappa >= 0,92 và được kiểm tra nghiêm ngặt về phân bổ chủ đề, miền ngữ cảnh cũng như tính cân bằng giữa văn viết trang trọng và hội thoại tự nhiên."
+   },
+   {
+    "id": "TX6-05",
+    "text": "Quản trị rủi ro chuỗi cung ứng toàn cầu sau những đợt gián đoạn vận tải biển kéo dài đã chuyển từ mô hình tối ưu chi phí tuyệt đối (Just-In-Time) sang chiến lược cân bằng giữa hiệu quả và sức chống chịu (Just-In-Case). Các tập đoàn sản xuất thiết bị điện tử áp dụng nguyên tắc đa dạng hóa nguồn cung \"N+1\" cho nhóm linh kiện trọng yếu: không để một nhà cung ứng đơn lẻ chiếm quá 55% tổng sản lượng đầu vào và duy trì lượng tồn kho an toàn tương đương 21-30 ngày sản xuất. Hệ thống mô phỏng kịch bản tích hợp chỉ số cước vận tải, thời gian thông quan cảng biển và tỷ giá hối đoái (USD/VND, EUR/VND) giúp ban điều hành tính toán nhanh phương án chuyển đổi tuyến vận chuyển [Đường biển + Đường sắt] khi độ trễ vượt ngưỡng 72 giờ."
+   },
+   {
+    "id": "TX6-06",
+    "text": "Thiết kế công trình thủy điện tích năng đóng vai trò như \"pin lưu trữ khổng lồ\" giúp ổn định tần số lưới điện quốc gia khi tỷ trọng nguồn điện gió và điện mặt trời biến thiên vượt mốc 30%. Vào khung giờ trưa dư thừa bức xạ mặt trời hoặc ban đêm phụ tải thấp, tổ máy đảo chiều bơm nước từ hồ chứa hạ lưu lên hồ thượng lưu ở độ cao chênh lệch hơn 400 m; đến giờ cao điểm chiều tối (17:30-20:30), nước được xả ngược qua tuabin phát điện trong vòng chưa đầy 90 giây. Hiệu suất chu trình khép kín đạt khoảng 76-80%, tuổi thọ công trình trên 50 năm và khả năng cắt đỉnh phụ tải lên tới hàng nghìn megawatt, góp phần giảm đáng kể tỷ lệ cắt giảm công suất nguồn năng lượng tái tạo ở khu vực Nam Trung Bộ."
+   },
+   {
+    "id": "TX6-07",
+    "text": "Bảo mật chuỗi cung ứng phần mềm hiện đại đòi hỏi doanh nghiệp kiểm soát chặt chẽ không chỉ mã nguồn tự viết mà cả hàng trăm thư viện mã nguồn mở phụ thuộc bên thứ ba. Mọi quy trình tích hợp và triển khai liên tục (CI/CD) đều cần tạo tự động bảng kê thành phần phần mềm (SBOM), quét lỗ hổng bảo mật đã công bố (CVE mức điểm >= 7,0) và xác thực chữ ký số cho từng gói cài đặt trước khi đưa vào kho lưu trữ nội bộ. Khi phát hiện lỗ hổng nghiêm trọng trên một thư viện lõi, nhóm phản ứng sự cố căn cứ danh sách mã định danh #SEC-2026 để khoanh vùng toàn bộ dịch vụ bị ảnh hưởng, phát hành bản vá khẩn cấp trong vòng 4 giờ và gửi báo cáo xác minh về địa chỉ antoanmang@hethongthongtin.vn."
+   },
+   {
+    "id": "TX6-08",
+    "text": "Trong nghiên cứu biến đổi khí hậu đô thị, hiệu ứng đảo nhiệt khiến nhiệt độ bề mặt tại các khu vực bê tông hóa dày đặc vào ban đêm thường cao hơn vùng ngoại ô có cây xanh từ 3,5 đến 5,2 độ C. Mô hình vi khí hậu kết hợp ảnh nhiệt vệ tinh độ phân giải 10 m và mạng lưới 64 trạm đo khí tượng tự động cho thấy việc tăng tỷ lệ che phủ tán cây lên trên 25%, kết hợp lát vỉa hè vật liệu thấm nước và sơn mái phản xạ bức xạ mặt trời (SRI >= 82), có thể hạ nhiệt độ cảm nhận ngoài trời xuống 2,1-2,8 độ C. Các thông số mô phỏng này được tích hợp trực tiếp vào đồ án quy hoạch phân khu tỷ lệ 1/2.000 nhằm tối ưu hành lang dẫn gió tự nhiên từ sông hồ vào sâu trong lõi đô thị."
+   },
+   {
+    "id": "TX6-09",
+    "text": "Công nghệ in 3D kim loại bằng phương pháp thiêu kết laser chọn lọc (SLM) đang mở ra bước tiến lớn trong chế tạo linh kiện hàng không, y sinh và khuôn mẫu chính xác có hình học phức tạp. Thay vì gia công cắt gọt bỏ đi 60-75% phôi vật liệu ban đầu, máy in trải từng lớp bột hợp kim titan hoặc thép không gỉ dày chỉ 30-50 micromet rồi dùng chùm tia laser công suất cao nung chảy theo đúng thiết kế số hóa. Sau công đoạn in, chi tiết trải qua quy trình xử lý nhiệt giảm ứng suất dư ở 650 độ C trong môi trường khí trơ và kiểm tra không phá hủy bằng chụp cắt lớp tia X nhằm đảm bảo độ rỗng nội tại dưới 0,2%. Nhờ tối ưu cấu trúc mạng rỗng, trọng lượng linh kiện giảm 35% mà vẫn giữ nguyên giới hạn bền cơ học."
+   },
+   {
+    "id": "TX6-10",
+    "text": "Đánh giá tác động chính sách kinh tế bằng phương pháp thử nghiệm ngẫu nhiên có đối chứng (RCT) giúp nhà hoạch định phân biệt rõ quan hệ nhân quả thực sự với sự tương quan ngẫu nhiên trong dữ liệu quan sát. Trước khi nhân rộng một chương trình hỗ trợ tín dụng vi mô hay đào tạo kỹ năng số trên quy mô toàn quốc, nhóm nghiên cứu chọn mẫu đại diện gồm 2.400 hộ gia đình chia đều vào nhóm thụ hưởng (T) và nhóm đối chứng (C) với sai số chuẩn cho phép dưới 2,5%. Dữ liệu khảo sát đầu kỳ, giữa kỳ (sau 12 tháng) và cuối kỳ (sau 24 tháng) được mã hóa ẩn danh, kiểm định độ tin cậy ở mức ý nghĩa p < 0,05 nhằm lượng hóa chính xác tỷ suất lợi ích trên chi phí [BCR = Lợi ích / Chi phí] trước khi ban hành quyết định chính thức."
+   },
+   {
+    "id": "TX6-11",
+    "text": "Vận hành hệ thống ngân hàng mở (Open Banking) dựa trên giao diện lập trình ứng dụng chuẩn hóa (Open API) cho phép khách hàng chia sẻ dữ liệu giao dịch một cách an toàn và có kiểm soát giữa ngân hàng với các ứng dụng quản lý tài chính được cấp phép. Mọi kết nối đều bắt buộc sử dụng xác thực hai chiều bằng chứng thư số (mTLS), mã truy cập có thời hạn ngắn (<= 15 phút) và cơ chế ghi nhận rõ ràng phạm vi đồng ý của chủ tài khoản theo từng mục đích cụ thể. Người dùng có thể thu hồi quyền truy cập bất kỳ lúc nào ngay trên ứng dụng ngân hàng chỉ bằng một thao tác; toàn bộ lịch sử truy vấn dữ liệu (mã tham chiếu dạng API_LOG#742) được lưu vết đầy đủ để phục vụ giám sát an toàn hệ thống."
+   },
+   {
+    "id": "TX6-12",
+    "text": "Chinh phục chuẩn tốc độ và độ chính xác bậc thầy khi gõ văn bản tiếng Việt đòi hỏi sự phối hợp nhuần nhuyễn giữa tốc độ đọc trước (look-ahead 2-3 từ), nhịp chuyển ngón đều đặn và khả năng tự điều chỉnh tức thời mà không hoảng loạn khi gặp tổ hợp khó. Những đoạn văn dài chứa mật độ cao các vần phức tạp (khuỷu tay, ngoằn ngoèo, khuếch đại, khuất khuỷu, ngưỡng chuẩn), tên riêng viết hoa nối tiếp, phân số, tỷ lệ phần trăm (+/-12,75%) cùng dấu ngoặc [ ], { } và ký hiệu @, #, &, = thường là phép thử khắc nghiệt nhất cho sức bền đầu ngón tay. Người gõ giỏi không cố bứt tốc đột ngột ở 30 giây đầu rồi hụt hơi về cuối, mà duy trì nhịp độ ổn định và giữ độ chính xác >= 98% xuyên suốt toàn bộ bài thi."
+   }
+  ]
+ }
+}

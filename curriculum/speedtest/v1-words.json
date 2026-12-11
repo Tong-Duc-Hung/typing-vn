@@ -1,0 +1,963 @@
+{
+ "version": "v2",
+ "kind": "speed",
+ "joiner": " ",
+ "levels": {
+  "1": [
+   {
+    "id": "SP1-01",
+    "text": "mái bút gạch nói tàu mận nồi cười trưa xô đôi vải giấy nâu hoa cốc bật mở"
+   },
+   {
+    "id": "SP1-02",
+    "text": "chú gáo hạt muôi ăn xoài hộp ngói nho mía cặp tấm nghìn lá rau cam ong viết"
+   },
+   {
+    "id": "SP1-03",
+    "text": "em nắng trắng giọt bé chó rá vui chiều dưa vườn uống sáng thỏ trứng chảo chim mười"
+   },
+   {
+    "id": "SP1-04",
+    "text": "thuyền mít tối sắn thu dép chổi xóm hẻm phở nón rùa cái gấu nhỏ thước sáu xuân"
+   },
+   {
+    "id": "SP1-05",
+    "text": "lớp trăm đi mèo tím chạy đêm mềm mũ bảng áo quạt bầu sông cừu bàn mảnh nhìn"
+   },
+   {
+    "id": "SP1-06",
+    "text": "cha lạnh hai táo chợ gương nghe nhãn êm cao khăn tháng đào sen ngắn sân ngựa bà"
+   },
+   {
+    "id": "SP1-07",
+    "text": "to hẹp túi dừa ếch ngõ chuối xe tuần tôm voi nhà đen cậu vịt thịt xanh buồn"
+   },
+   {
+    "id": "SP1-08",
+    "text": "lê vàng ốc biển ngọt nóng cô cổng sách cầu bốn dứa cây miến mây dê sóc núi"
+   },
+   {
+    "id": "SP1-09",
+    "text": "rổ thơm quần tờ lọ bình thìa vẽ cua hồng lược ngày kéo trường chị cò cửa tẩy"
+   },
+   {
+    "id": "SP1-10",
+    "text": "đọc tường bay múa quýt năm nhanh tám chiếc bát khoai gà ba bác ghế na nai đậu"
+   },
+   {
+    "id": "SP1-11",
+    "text": "đường mợ tắt sữa phố chín mẹ vở anh xôi dao trâu kiến ngủ trà dài đỏ canh"
+   },
+   {
+    "id": "SP1-12",
+    "text": "một làng đũa cát ly bún đóng thớt bò thau thấp mưa bảy đèn giày chậm cháo ông"
+   },
+   {
+    "id": "SP1-13",
+    "text": "cá xám bơi kem ấm gió hát bánh ổi lạc bạn quán sóng đĩa rộng mát phấn chanh"
+   },
+   {
+    "id": "SP1-14",
+    "text": "cơm khỉ tất ngô tím trà xôi mít mưa bún thấp gáo thìa lá tẩy anh vịt trứng"
+   },
+   {
+    "id": "SP1-15",
+    "text": "muôi tám sóc ly bò ngói nói bát quạt cậu nhỏ bé uống bay hồng một buồn đèn"
+   },
+   {
+    "id": "SP1-16",
+    "text": "dài vở đỏ chạy phố vàng sóng em thuyền bút chanh tuần rộng tôm cái thớt dép trăm"
+   },
+   {
+    "id": "SP1-17",
+    "text": "mây bàn tháng lê lạnh canh khỉ bà thu hai đi dừa mận kiến xóm vẽ bảy xanh"
+   },
+   {
+    "id": "SP1-18",
+    "text": "cừu bảng nhà chim sữa bơi cam chiếc cô xoài nhanh cười nai chậm làng to bác quần"
+   },
+   {
+    "id": "SP1-19",
+    "text": "bầu ếch khăn ngõ cao mèo gió đêm túi chín đôi tắt nghe sân nón tối gạch mềm"
+   },
+   {
+    "id": "SP1-20",
+    "text": "lạc xe dứa nóng đóng dê chổi vải cơm chuối sắn ngọt na sen nắng tấm trưa rùa"
+   },
+   {
+    "id": "SP1-21",
+    "text": "thước hộp mợ mười thơm áo hoa quýt mảnh tờ gà cha đậu biển rổ bốn đọc hát"
+   },
+   {
+    "id": "SP1-22",
+    "text": "lược cát gương xuân đen mở ông cua bình trắng mẹ hẻm ấm cửa êm táo bật ngô"
+   },
+   {
+    "id": "SP1-23",
+    "text": "kéo tường cò nhìn ghế cặp chó chảo cây thịt nghìn lọ trường phấn vui gấu voi đường"
+   },
+   {
+    "id": "SP1-24",
+    "text": "dưa ong tàu cá trâu xám hạt sáng ngựa chị ngắn ăn thau phở năm cầu khoai thỏ"
+   },
+   {
+    "id": "SP1-25",
+    "text": "viết mái nhãn cổng ổi mía dao sách ốc nồi vườn rá sông xô núi giày đào đĩa"
+   },
+   {
+    "id": "SP1-26",
+    "text": "giọt quán ba ngày giấy múa nho bạn bánh hẹp nâu miến mát mũ rau chợ đũa ngủ"
+   },
+   {
+    "id": "SP1-27",
+    "text": "sáu tất lớp chiều cháo cốc chú kem mảnh xóm xám ếch to bé bảy xôi thu đọc"
+   },
+   {
+    "id": "SP1-28",
+    "text": "bơi ngắn chín vẽ mưa hát thước cam dứa đi ong muôi nhìn chú nhỏ chảo nhanh nồi"
+   },
+   {
+    "id": "SP1-29",
+    "text": "tấm đêm lớp đường rổ chó sữa cô xanh chuối khoai kiến áo tháng sắn phấn ngói canh"
+   },
+   {
+    "id": "SP1-30",
+    "text": "bảng nóng túi ốc mây uống ngày một quán cặp xô cua mẹ na lạnh đỏ lược nho"
+   },
+   {
+    "id": "SP1-31",
+    "text": "mở mát vui trà ngọt cậu tuần êm bốn bầu khỉ vịt ăn đôi chị ổi nói bún"
+   },
+   {
+    "id": "SP1-32",
+    "text": "kem quýt rùa bình voi quạt kéo nón táo bạn ba vườn cá bò nắng đào cây sáu"
+   },
+   {
+    "id": "SP1-33",
+    "text": "tường chim rộng cầu nghìn đóng chiều cát thuyền trưa trứng mận dao viết mũ ngô mèo lê"
+   },
+   {
+    "id": "SP1-34",
+    "text": "vở cháo mít hạt ngõ lá miến em sen tàu trắng bác gáo ấm nhà sáng dài tám"
+   },
+   {
+    "id": "SP1-35",
+    "text": "bếp gạo muối chén chăn màn gối dép nắng mưa sương bãi cát ruộng rẫy vườn rừng núi"
+   },
+   {
+    "id": "SP1-36",
+    "text": "đồi suối ao hồ bờ bến cỏ cây mầm rễ quả hạt vỏ thân cành gốc chim cá tôm cua"
+   },
+   {
+    "id": "SP1-37",
+    "text": "ốc ếch rắn rùa sóc thằn lằn cọp trâu bò dê heo gà ngan ngỗng vịt nhạn sáo én quạ"
+   },
+   {
+    "id": "SP1-38",
+    "text": "búp măng sỏi bùn rêu hang khe thác ghềnh đảo vịnh vũng chồi tổ ổ kén lạch rạn bắp lúa ngô khoai củ"
+   }
+  ],
+  "2": [
+   {
+    "id": "SP2-01",
+    "text": "vòng viện kiến xây dừng bóng đẩy chưa phòng tắt đảo sừng đóng nhảy trống biển vẩy gỡ"
+   },
+   {
+    "id": "SP2-02",
+    "text": "lỡ chuỗi vắt cây túi bông gầy mưa mắt ghép chợ kép tiện gương lớp sống tiến trắng"
+   },
+   {
+    "id": "SP2-03",
+    "text": "nem tem chớp võng cắt phường dưa tường tróng mở chống cưới gửi đầy muỗi mấy đèn nhặt"
+   },
+   {
+    "id": "SP2-04",
+    "text": "tiếp viền sấy ngửi rửa lỏng bỡ khớp lồng thưa tựa đĩa đến đò chiến nắng núi điện"
+   },
+   {
+    "id": "SP2-05",
+    "text": "ngỏng giữa đậu lương công mây lặt thở xếp lừa đồi đũa chõng đặt cớm đen nóng đường"
+   },
+   {
+    "id": "SP2-06",
+    "text": "vừa cổng hiện đủ nông rèm cỡ hương đống đá phóng đây đầm thấy đồng gừng nhựa hỏng"
+   },
+   {
+    "id": "SP2-07",
+    "text": "rồng diễn mừng dày kèm mười cóng cúi giấy chở bữa rưỡi lắng người lưới đệm đêm phỏng"
+   },
+   {
+    "id": "SP2-08",
+    "text": "thầy sớm sở mặt miến thước sửa giường dắt lấy trưa cuối bưởi sông từng sương nhép bắc"
+   },
+   {
+    "id": "SP2-09",
+    "text": "rỗng tưới tớp thêm đỡ mắng đỏ vườn kiện cửa đúng hiền diện nệm mềm trỏng múi vỡ"
+   },
+   {
+    "id": "SP2-10",
+    "text": "nếp đông lòng dép lưỡi cười đào trồng bẩy biến bếp dòng nhỡ lông chảy tiền đất trường"
+   },
+   {
+    "id": "SP2-11",
+    "text": "dưới kem hồng dừa mỏng xưởng sữa lửa rừng nửa sắt ngắt giặt xem đẹp suối bỗng gồng"
+   },
+   {
+    "id": "SP2-12",
+    "text": "sóng miện chép nữa giày vỏng ở gắng hiến cõng búi liền chặt bỏng thừa chấy miền dương"
+   },
+   {
+    "id": "SP2-13",
+    "text": "nở bắt thước bỏng đồng bỗng đóng cớm công chép gắng kiện phường bóng đẹp trồng cưới đỡ"
+   },
+   {
+    "id": "SP2-14",
+    "text": "dừng bắc chưa hồng thừa bẩy mắng dép thưa ở lồng dắt trắng chặt cóng biến trống bông"
+   },
+   {
+    "id": "SP2-15",
+    "text": "cõng hiền nông giấy mở lưới sương vỡ nữa kèm đá vẩy bữa dòng gỡ dưới mừng chống"
+   },
+   {
+    "id": "SP2-16",
+    "text": "nắng sóng nửa cười đông nóng sữa hỏng vắt xem nếp tựa người cỡ lấy nhựa dương diễn"
+   },
+   {
+    "id": "SP2-17",
+    "text": "chở đệm kem đống liền dừa bắt chấy mấy sông múi trỏng lương nở đĩa sớm mềm chiến"
+   },
+   {
+    "id": "SP2-18",
+    "text": "kiến tiện đảo rồng lừa đường viền sở thở suối nhép gồng giữa ghép thấy trưa ngắt cây"
+   },
+   {
+    "id": "SP2-19",
+    "text": "ngỏng lặt rèm tường chớp ngửi điện xếp đầy lòng diện cổng mười sống đặt viện miện hiện"
+   },
+   {
+    "id": "SP2-20",
+    "text": "lưỡi giặt rừng sấy bỡ nem đèn chõng đến lỏng sửa giày đầm thầy biển đũa xưởng gừng"
+   },
+   {
+    "id": "SP2-21",
+    "text": "lỡ mưa dưa chảy cửa vòng nhặt tiếp chợ vừa mỏng khớp lông gương giường kép phóng đẩy"
+   },
+   {
+    "id": "SP2-22",
+    "text": "rỗng đất võng vỏng túi núi phỏng đủ phòng dày đen miền nệm từng tiền gầy hương mây"
+   },
+   {
+    "id": "SP2-23",
+    "text": "đào cắt đồi cúi tem lớp bưởi bếp tiến tớp rưỡi vườn sừng miến nhảy mắt hiến đêm"
+   },
+   {
+    "id": "SP2-24",
+    "text": "tróng tưới mặt nhỡ đây đậu đò sắt đúng rửa muỗi lửa búi tắt thêm gửi trường chuỗi"
+   },
+   {
+    "id": "SP2-25",
+    "text": "cuối lắng đỏ xây lưới sửa ghép đống nhỡ cười biến trỏng muỗi mắng biển giặt sắt đầm"
+   },
+   {
+    "id": "SP2-26",
+    "text": "đêm trường rèm tróng kiến tưới giường sấy rừng đèn gắng mặt gửi dắt nhựa lông vắt phóng"
+   },
+   {
+    "id": "SP2-27",
+    "text": "chặt đỏ dương mềm hỏng tiếp giữa nếp sóng thêm mưa cuối điện sương gồng dừng hiện liền"
+   },
+   {
+    "id": "SP2-28",
+    "text": "vỏng thừa nhép mở đũa diện cưới đĩa đảo đen dép rỗng tường tem gương miện rồng lớp"
+   },
+   {
+    "id": "SP2-29",
+    "text": "chép kiện ngỏng rửa tiện đất kèm múi đồng nem bưởi nắng sông cõng viền ở chưa đẩy"
+   },
+   {
+    "id": "SP2-30",
+    "text": "bỏng đồi vừa miền nửa chấy lồng gừng bỡ sữa trồng thở gầy sớm đò chở túi búi"
+   },
+   {
+    "id": "SP2-31",
+    "text": "bẩy đá nữa đào đặt núi nở đầy viện lỡ miến công xưởng đóng tớp bữa dưa võng"
+   },
+   {
+    "id": "SP2-32",
+    "text": "ngắt vườn cây chõng mười cớm tựa chuỗi kép bắt bông bếp chớp đủ giày dưới lòng lương"
+   },
+   {
+    "id": "SP2-33",
+    "text": "nóng nệm cửa cóng gỡ đỡ phòng phường ngửi nông thầy xếp đông chống sừng đường chảy bắc"
+   },
+   {
+    "id": "SP2-34",
+    "text": "lưỡi hương nhảy đây vỡ đậu phỏng suối kem thấy dừa rưỡi trưa mỏng đẹp mây lấy dày"
+   },
+   {
+    "id": "SP2-35",
+    "text": "bút mực giấy vở thầy cô học sinh lớp trường sân chơi thư viện sách bài giảng đọc viết toán"
+   },
+   {
+    "id": "SP2-36",
+    "text": "cộng trừ nhân chia lịch sử địa lý khoa học âm nhạc mỹ thuật thể thao đồng phục bảng phấn bài tập"
+   },
+   {
+    "id": "SP2-37",
+    "text": "kiểm tra điểm số nghỉ hè khai giảng học kỳ bạn bè tổ nhóm lớp trưởng trực nhật điểm danh ra vào"
+   }
+  ],
+  "3": [
+   {
+    "id": "SP3-01",
+    "text": "nhành khởi phức thuyền ngang thiết chuộng phỏng khớp ngưu pháp nghiêm nhiên phân quanh khác quảng nhựa"
+   },
+   {
+    "id": "SP3-02",
+    "text": "nhanh nhiều khuất quyền truyện trừu ngại phương chiều thương thường ngoèo thiện phút phép ngưỡng quấn biểu"
+   },
+   {
+    "id": "SP3-03",
+    "text": "xuyên ngắn lưu nhỏm nướu giỏi giấm quyển khám kiểu thẳng giấu ngăn phẩm choáng nhánh quất trước"
+   },
+   {
+    "id": "SP3-04",
+    "text": "khoáng nghỉ oằn nhuộm giọng phản duyên phát xoắn ngoằn khát quặng giật khướu thước hoay phấn thiệp"
+   },
+   {
+    "id": "SP3-05",
+    "text": "ngoại khuếch thuần giặt chững giãn trưởng nhẵn phước ngoài thoảng quên xoay nhuyễn bướu cứu ngọt thượng"
+   },
+   {
+    "id": "SP3-06",
+    "text": "khỏe khuyết nhặt quyết giường những duyệt rượu loay tuyệt nhẽo thắng phường phễu sưu giản khuyên hươu"
+   },
+   {
+    "id": "SP3-07",
+    "text": "thuộc chữa nguyệt giảm giới trường nghiệm quát nghĩ phần ngóng khoẻ diễu nhảy giúp quán hoảng chuyển"
+   },
+   {
+    "id": "SP3-08",
+    "text": "giữa phượng thuận thuốc thuật quãng giấy tửu nhiệm huyết cựu giải khỏi người tựu chiếc hiểu huyện"
+   },
+   {
+    "id": "SP3-09",
+    "text": "chuyện khuynh hữu giấc bưu quốc thiếu nhiệt quýnh chứa chuyến mưu chuỗi thẫm tuyến phục chuẩn quýt"
+   },
+   {
+    "id": "SP3-10",
+    "text": "quản khách truyền nghiên quả khoảng khối ngẫm khoảnh nghĩa quẫy phủi khuỷu phận khuyến thuyết thưởng chiếm"
+   },
+   {
+    "id": "SP3-11",
+    "text": "trượng chính nghiêng quết ngỗng giữ nhóm giếng giảng nhịp luyện phẳng nhấm loãng quận trượt ngược giống"
+   },
+   {
+    "id": "SP3-12",
+    "text": "quán ngóng nghiên bướu thuốc phần người ngoài cựu phục quất mưu chứa phép hoảng quát chiếc nghiêm"
+   },
+   {
+    "id": "SP3-13",
+    "text": "phương thuyền phát khuyết kiểu loay trừu phượng ngắn ngỗng rượu phẩm nghĩa khuỷu thuật nhiệm giảng quả"
+   },
+   {
+    "id": "SP3-14",
+    "text": "nghĩ chuyển duyệt phận khuynh quản giúp huyện thiếu truyền nhấm xoay quýt xoắn thẳng quyền phức nhành"
+   },
+   {
+    "id": "SP3-15",
+    "text": "chiều nướu thưởng trượng thước chính quẫy loãng nhỏm luyện thuyết biểu phẳng chiếm khát giống trượt giấm"
+   },
+   {
+    "id": "SP3-16",
+    "text": "phủi nhẵn tuyệt khuất hiểu khách quýnh lưu tựu giãn quận trước thượng chuyện giải hữu thiện duyên"
+   },
+   {
+    "id": "SP3-17",
+    "text": "giọng giấc khoáng nguyệt nhiệt phản giật nhuộm giới khác nghiệm chuẩn sưu thẫm ngọt hươu thuần phước"
+   },
+   {
+    "id": "SP3-18",
+    "text": "truyện thường giấu choáng nhóm thương phỏng giữ giữa cứu khớp phút giường ngăn nhiên khoảng quên nhảy"
+   },
+   {
+    "id": "SP3-19",
+    "text": "thiết giếng giảm những khướu khỏi giấy pháp nhặt giỏi nhiều giản chuỗi tửu quyển nhẽo khám nhuyễn"
+   },
+   {
+    "id": "SP3-20",
+    "text": "huyết oằn ngoại tuyến trưởng khởi diễu quãng khuyến quết phễu khỏe nghiêng giặt khoảnh ngẫm thuận khuyên"
+   },
+   {
+    "id": "SP3-21",
+    "text": "phân phấn khoẻ quấn ngại thiệp ngược bưu khuếch nhựa nghỉ nhanh phường hoay quảng ngưỡng quanh trường"
+   },
+   {
+    "id": "SP3-22",
+    "text": "chuộng thoảng ngưu ngoèo ngang chuyến quốc nhịp quyết ngoằn thuộc quặng khối chững nhánh chữa xuyên thắng"
+   },
+   {
+    "id": "SP3-23",
+    "text": "giữa nhẵn quyển phước khoẻ xoắn nướu thương xuyên thuật kiểu chuyện nhiên diễu thẳng cựu giảm nhấm"
+   },
+   {
+    "id": "SP3-24",
+    "text": "nhuộm nhanh khuyên người ngại tửu nhánh phượng chiếc giấy quãng quẫy giấu trượt nhóm giật giấc khác"
+   },
+   {
+    "id": "SP3-25",
+    "text": "khuỷu hữu duyên quản khuyến duyệt chính trước chiếm nghiệm giúp phẳng nhịp quán khướu khởi quốc chuỗi"
+   },
+   {
+    "id": "SP3-26",
+    "text": "chuẩn thoảng khỏi phục khỏe phát quanh bướu ngược thiết giảng giường sưu chứa ngọt khám ngắn hiểu"
+   },
+   {
+    "id": "SP3-27",
+    "text": "thượng nghiêng chững ngăn khuyết trưởng nguyệt phường trừu phủi nhặt thiện giấm thuyền những quả nghĩa quất"
+   },
+   {
+    "id": "SP3-28",
+    "text": "quấn quết nhảy khoáng phễu khuất thước giải quát thuần thẫm nghiêm bưu cứu choáng chuyển giới hươu"
+   },
+   {
+    "id": "SP3-29",
+    "text": "ngóng ngoèo nghiên xoay khoảnh giãn khớp oằn thiệp thuyết giống chữa huyện phấn khuếch tuyệt nghỉ thiếu"
+   },
+   {
+    "id": "SP3-30",
+    "text": "rượu thuốc trường luyện ngoài phận nhiệt phút giếng truyền nhiều khối phép quýt phương ngang phẩm khoảng"
+   },
+   {
+    "id": "SP3-31",
+    "text": "tuyến thuận thắng ngẫm nhuyễn ngưỡng hoay hoảng quyết trượng chiều giặt ngỗng ngoại pháp khuynh giỏi nhỏm"
+   },
+   {
+    "id": "SP3-32",
+    "text": "mưu quận nhựa quên chuyến quảng phức ngoằn lưu giữ nhiệm phỏng thưởng phần truyện ngưu loay quýnh"
+   },
+   {
+    "id": "SP3-33",
+    "text": "giọng khách quặng nghĩ nhẽo biểu chuộng khát phản thuộc thường loãng nhành huyết phân quyền giản tựu"
+   },
+   {
+    "id": "SP3-34",
+    "text": "quản rượu nghỉ thiệp phân phẩm thuyền quyền khuỷu thuần nướu quảng giảm phản phước giỏi phễu trước"
+   },
+   {
+    "id": "SP3-35",
+    "text": "tổ chức thông tin kết quả kế hoạch báo cáo dự án quy trình hệ thống dữ liệu phương pháp kỹ năng nhiệm vụ mục tiêu"
+   },
+   {
+    "id": "SP3-36",
+    "text": "lựa chọn giải thích nguyên nhân đánh giá sản phẩm chất lượng dịch vụ khách hàng giao hàng chương trình tài khoản chi phí hợp đồng thanh toán doanh thu"
+   },
+   {
+    "id": "SP3-37",
+    "text": "hàng hóa cửa hàng nhân viên quản lý chính sách phân tích nghiên cứu giải pháp thiết bị công nghệ ứng dụng phát triển"
+   }
+  ],
+  "4": [
+   {
+    "id": "SP4-01",
+    "text": "chăm Thuận tiến 14:20 Sài chuyển trì 02/09 khuyến 105 khoảng giảng tập tái tinh 35 Phòng thần"
+   },
+   {
+    "id": "SP4-02",
+    "text": "vụ 08:30 dưỡng doanh tiêu định Hải thực hoạch loãng hệ 56 mật 250 Lâm nối tạo 48"
+   },
+   {
+    "id": "SP4-03",
+    "text": "Nội Cai 10 62 24 19/05 luật 75 Thanh 420 đánh Thơ nhuyễn Hóa phương khỏe trung ngưỡng"
+   },
+   {
+    "id": "SP4-04",
+    "text": "duyệt chất dữ Thuột phòng thống thương An 640 thượng 17:30 bộ Pleiku Lào Nghệ quãng sinh Đà"
+   },
+   {
+    "id": "SP4-05",
+    "text": "Khánh Ninh 84 công Sơn dinh nghiệm ngừa Bình truy Cần Nẵng giao 22/08 Gòn bền 2026 tích"
+   },
+   {
+    "id": "SP4-06",
+    "text": "liệu dịch 128 thuyết La mại Trì 365 nghiệp 750 kết Việt tiễn Nam Phú lượng năng Quảng"
+   },
+   {
+    "id": "SP4-07",
+    "text": "Đồng học cứu 1000 hiệu 11:45 quyển Hòa mục tài Tây 09/11 Quốc trường thị giá nghệ triển"
+   },
+   {
+    "id": "SP4-08",
+    "text": "phân thái 06:15 phát kỷ Định sức chuẩn môi đô phẳng 90 nghiên tầng Buôn kiểm Tàu Vũng"
+   },
+   {
+    "id": "SP4-09",
+    "text": "512 tuyến vững sóc mạng vấn khoa Hà kiên thuận Huế Bắc thiết bảo 890 truyền khách suất"
+   },
+   {
+    "id": "SP4-10",
+    "text": "15/03 quy 30/04 khoản 20:00 hạ 75 trường chuẩn 1000 tinh Lâm 420 56 Gòn Cần 02/09 Trì"
+   },
+   {
+    "id": "SP4-11",
+    "text": "khoa Bình duyệt Phú tiễn tầng công bảo 24 Bắc khách truy Vũng hạ dinh 06:15 bền lượng"
+   },
+   {
+    "id": "SP4-12",
+    "text": "Khánh thái ngưỡng trì thực sức 11:45 đánh khuyến Thuận tiêu môi khỏe truyền Nội cứu phân 250"
+   },
+   {
+    "id": "SP4-13",
+    "text": "dữ 90 Thơ thống loãng tích chăm La Nẵng 2026 640 tạo năng Thanh thần nối Ninh kiên"
+   },
+   {
+    "id": "SP4-14",
+    "text": "Nam 750 105 liệu phòng tập Sài Quốc 128 Cai nhuyễn 48 suất Đà Buôn đô mục Sơn"
+   },
+   {
+    "id": "SP4-15",
+    "text": "tái An Việt nghiệm quy Hòa quãng Tàu dịch mại luật 08:30 hoạch 15/03 vững thượng chuyển nghiệp"
+   },
+   {
+    "id": "SP4-16",
+    "text": "hệ doanh 14:20 tiến 62 kết trung Định thiết 30/04 khoản sinh 10 chất Nghệ ngừa giao nghệ"
+   },
+   {
+    "id": "SP4-17",
+    "text": "Quảng kiểm 35 365 mạng tuyến Hà khoảng thương thuyết vấn Tây Hóa vụ nghiên Phòng bộ Lào"
+   },
+   {
+    "id": "SP4-18",
+    "text": "Đồng giảng 890 học phát tài kỷ Pleiku sóc 17:30 Thuột triển dưỡng thuận 512 22/08 Huế 84"
+   },
+   {
+    "id": "SP4-19",
+    "text": "phương Hải mật giá phẳng hiệu 09/11 20:00 quyển định thị 19/05 Buôn tiễn kỷ sóc Bình chất"
+   },
+   {
+    "id": "SP4-20",
+    "text": "thương 90 08:30 hoạch Quốc Ninh dinh nhuyễn thống hiệu 02/09 890 Đồng Định liệu 105 640 thái"
+   },
+   {
+    "id": "SP4-21",
+    "text": "thiết Bắc duyệt thuận vấn Tàu định học 62 Khánh 22/08 nghiệm khuyến tích khoa dưỡng phương 35"
+   },
+   {
+    "id": "SP4-22",
+    "text": "truyền kết tầng La Nội loãng sức Huế 10 tái Hải 14:20 đánh khách 2026 Hà công khoản"
+   },
+   {
+    "id": "SP4-23",
+    "text": "phòng tiến môi triển mại trung cứu Sơn Gòn khoảng 06:15 hệ thực Nam suất lượng 30/04 thuyết"
+   },
+   {
+    "id": "SP4-24",
+    "text": "Sài 15/03 Cần giá dịch 1000 Lâm Phòng Tây Đà Việt Thơ nghệ quy 128 sinh chuyển bảo"
+   },
+   {
+    "id": "SP4-25",
+    "text": "trì bền 365 kiểm Phú luật Nghệ giao vững An dữ doanh bộ mạng 48 Trì tuyến nghiên"
+   },
+   {
+    "id": "SP4-26",
+    "text": "Lào vụ 420 Hòa Nẵng thị Vũng giảng nối thần Thuận khỏe 56 đô 17:30 250 mật nghiệp"
+   },
+   {
+    "id": "SP4-27",
+    "text": "20:00 Hóa 750 thượng Thanh trường Quảng 11:45 ngừa 09/11 chuẩn tiêu 75 84 ngưỡng 512 tập tinh"
+   },
+   {
+    "id": "SP4-28",
+    "text": "phân phát kiên 24 quyển tài truy mục quãng hạ Thuột chăm 19/05 năng Pleiku Cai tạo Huế"
+   },
+   {
+    "id": "SP4-29",
+    "text": "640 512 420 thượng Buôn nối 890 khuyến trì suất nghệ 750 duyệt Tàu 35 tạo chuyển 1000"
+   },
+   {
+    "id": "SP4-30",
+    "text": "11:45 17:30 Đồng kết Tây Sài 105 Sơn dưỡng Ninh khách 62 hệ Nẵng đánh 128 môi bảo"
+   },
+   {
+    "id": "SP4-31",
+    "text": "Bắc Pleiku thống 75 đô thị thái bền loãng ngừa Quảng 48 Định Nam kiên 365 quãng chất"
+   },
+   {
+    "id": "SP4-32",
+    "text": "15/03 định nghiệm dữ bộ triển công hiệu tài khoản Thuận giảng Khánh dịch giao quyển vững tiêu"
+   },
+   {
+    "id": "SP4-33",
+    "text": "lượng mật truy dinh giá 10 22/08 thần kiểm Phòng chăm tích sóc 20:00 An quy trung liệu"
+   },
+   {
+    "id": "SP4-34",
+    "text": "06:15 mạng thuận sinh khỏe Nghệ Trì Thanh tái 02/09 tinh truyền 14:20 nghiệp 84 hạ Nội phát"
+   },
+   {
+    "id": "SP4-35",
+    "text": "lĩnh vực bảo tồn trách nhiệm thỏa thuận quản trị bối cảnh phân tích kết quả định hướng cơ sở tiến trình phản hồi kết nối dữ liệu quy trình"
+   },
+   {
+    "id": "SP4-36",
+    "text": "đào tạo ngân sách công khai hợp đồng chiến dịch năng lực sử dụng chuyên môn cộng tác sáng kiến dịch vụ giải pháp vận chuyển mô hình hiệu quả"
+   },
+   {
+    "id": "SP4-37",
+    "text": "hội nhập phát triển nguyên tắc phân bổ tương lai tiêu chuẩn"
+   },
+   {
+    "id": "SP4-38",
+    "text": "mục tiêu phương án hợp tác kỹ thuật đầu tư giáo dục văn hóa xã hội"
+   },
+   {
+    "id": "SP4-39",
+    "text": "tổ chức vận hành tài chính công nghiệp lao động đời sống vật liệu chế tạo lắp ráp"
+   },
+   {
+    "id": "SP4-40",
+    "text": "phân phối tiếp nhận trao đổi bảo trì sửa chữa khảo sát địa hình khí hậu môi trường an sinh y tế giáo dục"
+   },
+   {
+    "id": "SP4-41",
+    "text": "giao thông xây dựng thương mại nông nghiệp năng lượng bảo hiểm du lịch văn phòng nhân sự pháp luật ngân hàng thành phố dịch vụ công cộng"
+   }
+  ],
+  "5": [
+   {
+    "id": "SP5-01",
+    "text": "khuynh 2.400 thông ngưỡng tỷ minh huyền hình Quý khuyến (RPO) công thuyết 42,8% 18,6% phỏng suất (ESG)"
+   },
+   {
+    "id": "SP5-02",
+    "text": "10-15 thoại 520.000 99,9% Đồng (NFC) khiễng giãn 3-5 (PLC) chuyển 55% 30% 2026-2030 báo 98,5% 94,7% 24/7"
+   },
+   {
+    "id": "SP5-03",
+    "text": "30-50 75% số cách (TOD) Tâm 25.000 ẩm 82,5% nhiệt 185.000 hướng Giám đồng Thuật độ ngoằn 3.850"
+   },
+   {
+    "id": "SP5-04",
+    "text": "Hội bộ 4.200 phục quyết 60-75 ngoèo Cục 20-20-20 Đốc liên (SLA) 45.000 thoảng động Gia nghị chững"
+   },
+   {
+    "id": "SP5-05",
+    "text": "mật mô Trung 18-23 25% (RCT) ngặt bạch điểm đoán Sở khập Viện khuếch nguyệt Nghiên Chuyên Trưởng"
+   },
+   {
+    "id": "SP5-06",
+    "text": "mực 68,4% chuẩn Tổng ưu Cứu sản định 2020-2026 thu 1.200 nghiêm thuật xuyên (PDF) uyển lững 250.000"
+   },
+   {
+    "id": "SP5-07",
+    "text": "Ban tự tần khuỷu biên quyển ổn nghiệm ngẫm chỉ 12,5% lệ lượng 1/2.000 (RTO) tối suốt Phòng"
+   },
+   {
+    "id": "SP5-08",
+    "text": "áp (API) dự loãng toán Kỹ 15.000 khuyết truyền độ cách (RPO) tần minh nhiệt 75% 25.000 Ban"
+   },
+   {
+    "id": "SP5-09",
+    "text": "khuynh Kỹ 1.200 mực lệ (TOD) ưu suốt thoại ngưỡng (NFC) khuyến ngẫm 3.850 2026-2030 nghiêm bạch 185.000"
+   },
+   {
+    "id": "SP5-10",
+    "text": "Cứu ngoằn (PDF) giãn 4.200 3-5 Quý thu định 10-15 sản lượng 55% Hội uyển 18,6% 520.000 áp"
+   },
+   {
+    "id": "SP5-11",
+    "text": "Thuật phỏng (ESG) bộ chỉ thuật 18-23 30-50 thoảng liên (SLA) 12,5% ngoèo đoán khập lững thuyết động"
+   },
+   {
+    "id": "SP5-12",
+    "text": "suất 1/2.000 Viện quyển Trung hướng 94,7% Giám 20-20-20 98,5% toán chuẩn khiễng dự khuếch biên 30% tự"
+   },
+   {
+    "id": "SP5-13",
+    "text": "2020-2026 25% đồng Tâm nguyệt 68,4% chuyển 42,8% thông 15.000 Chuyên 24/7 loãng nghiệm quyết hình 60-75 số"
+   },
+   {
+    "id": "SP5-14",
+    "text": "Đốc (RTO) 45.000 tối (RCT) phục 99,9% công 2.400 chững Nghiên ổn khuỷu (API) điểm 250.000 xuyên ẩm"
+   },
+   {
+    "id": "SP5-15",
+    "text": "Trưởng (PLC) tỷ Sở Đồng ngặt Cục mô Phòng huyền Gia Tổng báo mật 82,5% nghị thuật 12,5%"
+   },
+   {
+    "id": "SP5-16",
+    "text": "Trung 2020-2026 lững tần bộ 24/7 Ban nghị giãn tỷ Phòng (TOD) ổn công 30% sản nghiệm (PDF)"
+   },
+   {
+    "id": "SP5-17",
+    "text": "Chuyên Tâm huyền 45.000 độ lệ khuynh 20-20-20 nhiệt ngưỡng phục 82,5% ngặt (SLA) (PLC) 4.200 3.850 suốt"
+   },
+   {
+    "id": "SP5-18",
+    "text": "3-5 Cục Viện (ESG) khuỷu loãng 1/2.000 nghiêm định quyết 30-50 khuếch 55% thoảng phỏng Nghiên 42,8% chỉ"
+   },
+   {
+    "id": "SP5-19",
+    "text": "mật Cứu liên mực 25% chuyển khuyết 15.000 tự 25.000 cách 18,6% hình hướng ngoằn Thuật Hội uyển"
+   },
+   {
+    "id": "SP5-20",
+    "text": "Giám (RCT) thông Gia báo 185.000 250.000 thoại 18-23 (API) chuẩn thu Quý khiễng bạch động suất dự"
+   },
+   {
+    "id": "SP5-21",
+    "text": "ưu minh đồng toán ẩm 60-75 2026-2030 (NFC) Trưởng Đốc áp truyền điểm 10-15 (RPO) 68,4% đoán Kỹ"
+   },
+   {
+    "id": "SP5-22",
+    "text": "99,9% tối Tổng biên số khuyến khập lượng 1.200 2.400 chững thuyết Sở 75% 520.000 (RTO) nguyệt 94,7%"
+   },
+   {
+    "id": "SP5-23",
+    "text": "98,5% ngẫm Đồng ngoèo quyển mô xuyên điểm 94,7% Gia huyền ngưỡng 15.000 25.000 chững Trưởng cách 3-5"
+   },
+   {
+    "id": "SP5-24",
+    "text": "suốt 30% loãng phỏng nhiệt ngặt 55% lượng Sở Giám toán 25% quyển thoại 75% mô thông khuỷu"
+   },
+   {
+    "id": "SP5-25",
+    "text": "hướng ưu Tổng số liên bộ 4.200 Cục công khuyết 3.850 (RPO) ổn lững thu đồng (ESG) khập"
+   },
+   {
+    "id": "SP5-26",
+    "text": "lệ nghị mật ngẫm thoảng 12,5% Phòng 1/2.000 2020-2026 khuynh sản độ suất 250.000 định ẩm dự ngoèo"
+   },
+   {
+    "id": "SP5-27",
+    "text": "45.000 khuếch minh báo (API) 18-23 nguyệt Chuyên Trung Viện nghiêm chỉ Hội truyền Cứu 30-50 Đồng biên"
+   },
+   {
+    "id": "SP5-28",
+    "text": "(TOD) Nghiên Tâm khuyến ngoằn nghiệm 68,4% quyết Quý giãn 99,9% 10-15 20-20-20 24/7 mực Kỹ (SLA) (PLC)"
+   },
+   {
+    "id": "SP5-29",
+    "text": "82,5% thuật Ban xuyên áp thuyết uyển 1.200 42,8% (RTO) Thuật (NFC) tự 2.400 60-75 tần Đốc (RCT)"
+   },
+   {
+    "id": "SP5-30",
+    "text": "phục hình khiễng đoán 520.000 chuyển bạch 185.000 tối động 18,6% tỷ chuẩn 2026-2030 (PDF) khuynh Nghiên mô"
+   },
+   {
+    "id": "SP5-31",
+    "text": "bạch chỉ 98,5% 42,8% ổn Sở ngặt tự thoại quyển 24/7 3-5 truyền (NFC) Đốc (RCT) khuỷu ưu"
+   },
+   {
+    "id": "SP5-32",
+    "text": "tối lững 12,5% độ Đồng (SLA) định suất Gia 10-15 Tổng 3.850 đoán Kỹ Thuật huyền ngoèo khiễng"
+   },
+   {
+    "id": "SP5-33",
+    "text": "minh đồng cách Cứu mật số dự (TOD) 75% ngưỡng 1.200 185.000 (RPO) suốt xuyên 20-20-20 chuẩn 30-50"
+   },
+   {
+    "id": "SP5-34",
+    "text": "25.000 (PDF) (PLC) loãng phục nhiệt nguyệt 68,4% 18-23 (RTO) Quý 520.000 thuyết Phòng 15.000 Trưởng toán khập"
+   },
+   {
+    "id": "SP5-35",
+    "text": "định lượng kiểm toán pháp chế chuyển đổi rủi ro minh bạch triển khai liên ngành chủ thể ngữ cảnh tối ưu hóa nhận diện tương thích bảo mật"
+   },
+   {
+    "id": "SP5-36",
+    "text": "chứng thực giám sát điều khoản nghiệm thu ủy quyền quản lý lưu trữ cơ chế hạ tầng dữ liệu kiểm soát bền vững đổi mới chiến lược tác nghiệp"
+   },
+   {
+    "id": "SP5-37",
+    "text": "phân loại tổng hợp dự báo bảo đảm xác minh áp dụng tham chiếu trách nhiệm chuyên sâu hiệu chỉnh đánh giá chủ động phương thức"
+   },
+   {
+    "id": "SP5-38",
+    "text": "tiêu chí quy chuẩn năng suất hiệu lực điều hành nguồn lực chuyên gia nghiệp vụ"
+   },
+   {
+    "id": "SP5-39",
+    "text": "khung pháp lý hiệu suất tác động giám định kiểm chứng kiểm định thẩm định định mức kế toán tài chính trách nhiệm giải trình hợp chuẩn quy hoạch đánh giá định hướng"
+   },
+   {
+    "id": "SP5-40",
+    "text": "cam kết phân bổ phương án dự toán quyết toán báo cáo kiểm soát nội bộ cơ cấu vận hành chuyên trách giám sát tuân thủ rủi ro tín dụng"
+   },
+   {
+    "id": "SP5-41",
+    "text": "thẩm quyền quy chế hồ sơ chứng từ chỉ tiêu đối soát phân kỳ hạn mức dự phòng"
+   },
+   {
+    "id": "SP5-42",
+    "text": "liên kết mốc thời điểm quy đổi định danh nguồn gốc pháp nhân kiểm kê cấp phép kết luận giả định thực tiễn cải tiến phương thức tiêu chí công bố báo cáo hợp lệ đối chiếu"
+   }
+  ],
+  "6": [
+   {
+    "id": "SP6-01",
+    "text": "14,2ms khuynh 4.096 E=Q*EF chuỗi khuyết #ESG26 bướu {log} Thiên #HT904 Lạng #TK88 Đắk tựu lưỡi [NFC] nhuyễn"
+   },
+   {
+    "id": "SP6-02",
+    "text": "x+y=1 #DR02 0,04% @user thanh Vĩnh sinh 0,001% #LOG4 rượu @ops #SEC01 quan hướng Bắc @lab cõng C_net"
+   },
+   {
+    "id": "SP6-03",
+    "text": "Lắk khối 12.500 phát A+B=C @admin Ngãi Thái #VL04 >=85% loãng rỗng NO2 [OK] hữu Kiên R_buf @vn"
+   },
+   {
+    "id": "SP6-04",
+    "text": "tửu 96,4% Quảng [2026] khí UTF-8 Giang p<0,05 @data #VN09 tương B2_419 {tag} khướu {key} Huế rc_02 +/-0,5%"
+   },
+   {
+    "id": "SP6-05",
+    "text": "ứng suất quyển kiểu 2.800 Phúc khuếch #QA12 tích CI/CD khoản vi thuyết 1.500 @dev đoái PM2.5 Nguyên"
+   },
+   {
+    "id": "SP6-06",
+    "text": "chuyển nhân chứng diễu nghiêng trừu #API7 320Wh Nghệ ngả hối ngưỡng ngẫm v4.12 {id} khuất hậu ngữ"
+   },
+   {
+    "id": "SP6-07",
+    "text": "KV_08 ngoèo [v2.4] ngoằn chững năng Sơn R&D quả khuỷu thoảng Dương [DR] minh 99,98% biểu @team @core"
+   },
+   {
+    "id": "SP6-08",
+    "text": "liệu nghiệm hươu Thừa SHA-256 <=15m nguyệt tật @mail Hải uyển {val} +/-12% thải #VL04 hữu 4.096 ngưỡng"
+   },
+   {
+    "id": "SP6-09",
+    "text": "Quảng B2_419 @user #ESG26 Phúc @lab {id} #HT904 tựu NO2 320Wh khuynh 12.500 tửu C_net Dương 99,98% +/-12%"
+   },
+   {
+    "id": "SP6-10",
+    "text": "@mail hối khí rượu khuất Bắc [DR] <=15m bướu 14,2ms UTF-8 rc_02 [NFC] #LOG4 p<0,05 ứng Thiên khướu"
+   },
+   {
+    "id": "SP6-11",
+    "text": "KV_08 #QA12 hậu chuyển rỗng Thái vi 0,001% ngoằn minh Nguyên [OK] quyển @team 96,4% khoản quả @core"
+   },
+   {
+    "id": "SP6-12",
+    "text": "{log} hướng khuếch hươu Lạng uyển >=85% @data Thừa ngả Lắk {val} chững lưỡi khối 1.500 E=Q*EF chứng"
+   },
+   {
+    "id": "SP6-13",
+    "text": "sinh thoảng cõng Huế thanh tật 0,04% +/-0,5% #TK88 nhuyễn x+y=1 v4.12 @ops ngữ loãng @vn #SEC01 thải"
+   },
+   {
+    "id": "SP6-14",
+    "text": "chuỗi #API7 tích diễu {key} Vĩnh {tag} đoái nguyệt khuyết quan khuỷu A+B=C Nghệ nhân PM2.5 Đắk ngoèo"
+   },
+   {
+    "id": "SP6-15",
+    "text": "SHA-256 năng R_buf nghiệm [2026] liệu suất thuyết @dev tương #VN09 Hải nghiêng Kiên 2.800 trừu CI/CD #DR02"
+   },
+   {
+    "id": "SP6-16",
+    "text": "[v2.4] phát Sơn Giang kiểu ngẫm Ngãi biểu @admin R&D {id} Thiên diễu tích 14,2ms 0,04% nhuyễn Lắk"
+   },
+   {
+    "id": "SP6-17",
+    "text": "khoản tật Hải [DR] rỗng p<0,05 KV_08 +/-12% nghiệm khí thải Lạng #LOG4 đoái @team 320Wh hậu ngưỡng"
+   },
+   {
+    "id": "SP6-18",
+    "text": "rượu ngữ Bắc R_buf @ops #HT904 1.500 rc_02 +/-0,5% Vĩnh chuyển Thừa quả phát {tag} nguyệt NO2 @dev"
+   },
+   {
+    "id": "SP6-19",
+    "text": "thanh [v2.4] bướu {log} hối hữu CI/CD nghiêng @mail #VN09 biểu Nghệ C_net hướng {key} khuyết #TK88 @vn"
+   },
+   {
+    "id": "SP6-20",
+    "text": "Giang Quảng Dương chững {val} tửu liệu suất lưỡi #API7 Ngãi v4.12 0,001% chứng <=15m 12.500 >=85% [2026]"
+   },
+   {
+    "id": "SP6-21",
+    "text": "khuynh Huế Đắk cõng @core 96,4% @admin quan 4.096 tựu R&D Phúc 99,98% Nguyên x+y=1 @data #VL04 tương"
+   },
+   {
+    "id": "SP6-22",
+    "text": "ngẫm @user ngoèo chuỗi 2.800 hươu [NFC] #ESG26 ngoằn PM2.5 ngả thoảng khuỷu khuếch Kiên @lab SHA-256 UTF-8"
+   },
+   {
+    "id": "SP6-23",
+    "text": "A+B=C #SEC01 ứng năng sinh vi loãng E=Q*EF #DR02 nhân trừu #QA12 uyển khuất khối khướu Thái thuyết"
+   },
+   {
+    "id": "SP6-24",
+    "text": "kiểu minh Sơn [OK] quyển B2_419 +/-12% khuynh hữu #QA12 ngoèo khướu nhân #VN09 rượu khuếch thải NO2"
+   },
+   {
+    "id": "SP6-25",
+    "text": "rc_02 #LOG4 @data Quảng @user tửu 4.096 v4.12 biểu Vĩnh R_buf quyển 96,4% #API7 0,001% phát nghiêng [v2.4]"
+   },
+   {
+    "id": "SP6-26",
+    "text": "ngẫm Ngãi ngả Huế Lạng ngưỡng {id} trừu tương >=85% diễu suất UTF-8 #SEC01 liệu p<0,05 Kiên [OK]"
+   },
+   {
+    "id": "SP6-27",
+    "text": "hậu [2026] [DR] @admin bướu [NFC] chứng thanh Thái #ESG26 E=Q*EF ngoằn uyển khuất tựu @vn ứng khối"
+   },
+   {
+    "id": "SP6-28",
+    "text": "thoảng <=15m R&D 1.500 Phúc 14,2ms lưỡi khoản hướng @mail cõng chuỗi tích chuyển năng Đắk {key} {tag}"
+   },
+   {
+    "id": "SP6-29",
+    "text": "+/-0,5% @team khuỷu nhuyễn Thừa SHA-256 ngữ PM2.5 vi rỗng x+y=1 Thiên Nghệ 0,04% @dev #HT904 #VL04 quả"
+   },
+   {
+    "id": "SP6-30",
+    "text": "Hải {val} minh A+B=C {log} đoái nguyệt C_net 320Wh thuyết #TK88 99,98% Sơn loãng @core 2.800 CI/CD Dương"
+   },
+   {
+    "id": "SP6-31",
+    "text": "@lab tật @ops khí KV_08 Bắc hối 12.500 khuyết Giang #DR02 chững sinh Lắk Nguyên quan nghiệm hươu"
+   },
+   {
+    "id": "SP6-32",
+    "text": "kiểu chuyển ngoằn [v2.4] hậu Thừa nghiêng ngẫm B2_419 @admin Quảng @dev khuất đoái #HT904 [2026] @team suất"
+   },
+   {
+    "id": "SP6-33",
+    "text": "[OK] v4.12 Đắk hối Hải minh Phúc 12.500 Thái thanh khuỷu R&D {id} kiểu ngoèo [DR] 0,04% #SEC01"
+   },
+   {
+    "id": "SP6-34",
+    "text": "hữu lưỡi hướng 0,001% chững @core rc_02 khuyết >=85% Huế x+y=1 C_net Lắk Kiên {val} <=15m Vĩnh Lạng"
+   },
+   {
+    "id": "SP6-35",
+    "text": "định thức ma trận giao thức thuật toán truy vết mã hóa giải mã phân luồng đồng bộ bất biến độ trễ thông lượng phân tán hội tụ suy luận"
+   },
+   {
+    "id": "SP6-36",
+    "text": "khởi tạo khóa công khai chữ ký số chứng thư ràng buộc tham số biến đổi phức tạp sai số mật độ chuẩn hóa toàn vẹn xác thực đối chiếu"
+   },
+   {
+    "id": "SP6-37",
+    "text": "cấu hình vòng lặp hệ quả phép thử ngẫu nhiên bảo toàn nhật ký mã nguồn giải thuật truy vấn bộ nhớ giao diện phân quyền"
+   },
+   {
+    "id": "SP6-38",
+    "text": "mã hóa dữ liệu an toàn hệ thống cập nhật triển khai truy xuất điều kiện"
+   },
+   {
+    "id": "SP6-39",
+    "text": "mã nguồn máy chủ bộ đệm luồng lệnh ngăn xếp con trỏ biến đếm hàm số phép toán bộ nhớ đĩa cứng mạng lõi máy ảo truy cập đồng thời"
+   },
+   {
+    "id": "SP6-40",
+    "text": "phân đoạn bảo mật giao diện lập trình trình biên dịch mã nhị phân bộ xử lý tập tin hệ điều hành kết nối cổng gói tin mã định danh"
+   },
+   {
+    "id": "SP6-41",
+    "text": "đăng nhập phân quyền thời gian thực cấu trúc dữ liệu khối lượng truy vấn biểu thức logic"
+   }
+  ]
+ }
+}

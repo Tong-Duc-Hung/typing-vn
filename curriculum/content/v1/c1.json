@@ -1,0 +1,721 @@
+[
+ {
+  "id": "C1-B1-01",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Neo trỏ F, J kèm Space",
+  "kind": "TEXT",
+  "promptText": "ff jj fj jf fff jjj ffj fjj jff jjf fjf jfj ffjj jjff fjfj jfjf fjjf jffj fffj jjjf fjjj jfff",
+  "locale": "vi-VN",
+  "allowedChars": " fj",
+  "difficulty": 1,
+  "objectives": [
+   "Neo trỏ F, J kèm Space"
+  ],
+  "estimatedCharacters": 93,
+  "contentVersion": "v2",
+  "contentHash": "71961d7aa43fd0a8579809dd7a6f2111371e9f55df319f3cad7af48c3d918500",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-02",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Ngón giữa D, K",
+  "kind": "TEXT",
+  "promptText": "dd kk dk kd df jk fd kj ddf kkj dfk jkd fdk kdf jdf kjd ddkk kkdd dfjk kjfd dfkj kdfj fdkj jdfk",
+  "locale": "vi-VN",
+  "allowedChars": " dfjk",
+  "difficulty": 1,
+  "objectives": [
+   "Ngón giữa D, K"
+  ],
+  "estimatedCharacters": 95,
+  "contentVersion": "v2",
+  "contentHash": "d77738d3450093b6da487f07776d56a95bb1229f0a4b34db5b0e0e26564c749c",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-03",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Ngón áp út S, L",
+  "kind": "TEXT",
+  "promptText": "ss ll sl ls sd kl fs lj sdl jkl sdf lkj sld lsd fsl jls dsl kls sdfl lkjs sldf jlsk sfdl ljks",
+  "locale": "vi-VN",
+  "allowedChars": " dfjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Ngón áp út S, L"
+  ],
+  "estimatedCharacters": 93,
+  "contentVersion": "v2",
+  "contentHash": "74a6bba98b7c6982354641a6e90e692050a97b7c0c45f3ee4023122aef3084e1",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-04",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Ngón út A, ;",
+  "kind": "TEXT",
+  "promptText": "aa ;; a; ;a as l; ad k; af j; a;s ;la sad l;k fas j;l asdf jkl; ;lka as;l fda; j;ls sa;d l;af",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Ngón út A, ;"
+  ],
+  "estimatedCharacters": 93,
+  "contentVersion": "v2",
+  "contentHash": "7efaec3961e65fa7e0dfc4a43b36b6df5c821eb71e8fe7b303c79006dba2d3f4",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-05",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Vươn trục giữa G, H",
+  "kind": "TEXT",
+  "promptText": "gg hh fg jh gf hj gh hg dfg hjk fgh jhg gfd hkj sfg lhj afg ;hj gfh hgf dfgh kjhg fghj gdfh",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Vươn trục giữa G, H"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "bdc53477eb7423bf974eaa57bc039618c19cee71040a6389e92ad50ff8e52c1a",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-06",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Quét trục tay trái A–G",
+  "kind": "TEXT",
+  "promptText": "asdfg gfdsa asdg fdsa sdag gads afsd dfas sgfa adfg fags dsaf asfg gdfa sadf afgs sfgd gfad",
+  "locale": "vi-VN",
+  "allowedChars": " adfgs",
+  "difficulty": 1,
+  "objectives": [
+   "Quét trục tay trái A–G"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "c3cc6e1466e988f86276718a43f7fbdb1fc5c0225485d73cfcf739d4d4693aa9",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-07",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Quét trục tay phải H–;",
+  "kind": "TEXT",
+  "promptText": "hjkl; ;lkjh hjlk ;lkj hl;k khjl j;lk lkjh ;hjk jklh k;lj hjkl l;kj kh;j jhkl lkj; ;khl jhl;",
+  "locale": "vi-VN",
+  "allowedChars": " ;hjkl",
+  "difficulty": 1,
+  "objectives": [
+   "Quét trục tay phải H–;"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "dca7094d352198c7bc01e8de42e9aa1b0144744cfe7ca9a0a09839c308511525",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-08",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Phản xạ đối xứng hai tay",
+  "kind": "TEXT",
+  "promptText": "fj dk sl a; gh jf kd ls ;a hg fjdk sla; ghfj dksla ;ajs dklf s;al fkjd glh; ajsd kfl; gshk fjal",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Phản xạ đối xứng hai tay"
+  ],
+  "estimatedCharacters": 95,
+  "contentVersion": "v2",
+  "contentHash": "e03ad5a24b3a8120319cc42ef4c268c3447a0a571d861c77acc24354db051b48",
+  "structured": true
+ },
+ {
+  "id": "C1-B1-09",
+  "title": "Hệ tọa độ gốc F/J & Phím cách: Tổng hợp 10 phím hàng cơ sở",
+  "kind": "TEXT",
+  "promptText": "asdfg hjkl; ;lkjh gfdsa sdfa kl;j dska l;fh gads h;lk gfah ;skd l;ag fdh; jksa ;fgh ld;a kgfj",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Tổng hợp 10 phím hàng cơ sở"
+  ],
+  "estimatedCharacters": 93,
+  "contentVersion": "v2",
+  "contentHash": "c2f5a58593968cf5f2861f2ef6c5baadb5209d5c07fa1ca42a00f17dbd8397a1",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-01",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Tách út – áp út trái A, S",
+  "kind": "TEXT",
+  "promptText": "as sa aas ssa asa sas aass ssaa asas sasa asaf safa aasf ssaf asfa saas asdf sasa aasa ssas",
+  "locale": "vi-VN",
+  "allowedChars": " adfs",
+  "difficulty": 1,
+  "objectives": [
+   "Tách út – áp út trái A, S"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "d00a99c91539a00681bcce98541fc83c3d3ccb837b53d6e09580461410457629",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-02",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Tách út – áp út phải L, ;",
+  "kind": "TEXT",
+  "promptText": "l; ;l ll; ;;l l;l ;l; ll;; ;;ll l;l; ;l;l l;lj ;ljl ll;j ;;lj l;jl ;ll; l;kj ;l;l ll;l ;;l;",
+  "locale": "vi-VN",
+  "allowedChars": " ;jkl",
+  "difficulty": 1,
+  "objectives": [
+   "Tách út – áp út phải L, ;"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "3d5e636d55243195d2e851c420e307a306923656bb964a538580e5e72450f768",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-03",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Tách áp út – giữa trái S, D",
+  "kind": "TEXT",
+  "promptText": "sd ds ssd dds sds dsd ssdd ddss sdsd dsds sdfg dsf ssdg ddsf sdfd dssd sdaf dsfa dsds ssds",
+  "locale": "vi-VN",
+  "allowedChars": " adfgs",
+  "difficulty": 1,
+  "objectives": [
+   "Tách áp út – giữa trái S, D"
+  ],
+  "estimatedCharacters": 90,
+  "contentVersion": "v2",
+  "contentHash": "d284d8d3a27700cd5c0ffd7c0d3fd4a7cd7ead4427be21d8ae66de76bf119a17",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-04",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Tách áp út – giữa phải K, L",
+  "kind": "TEXT",
+  "promptText": "kl lk kkl llk klk lkl kkll llkk klkl lklk kljh lkj kklh llkj kljk lkkj kl;j lk;j lklk kkkl",
+  "locale": "vi-VN",
+  "allowedChars": " ;hjkl",
+  "difficulty": 1,
+  "objectives": [
+   "Tách áp út – giữa phải K, L"
+  ],
+  "estimatedCharacters": 90,
+  "contentVersion": "v2",
+  "contentHash": "d0d1964554398c4ed9c6c85928753d3de7e914b2a509764b6e0bc3ce655339de",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-05",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Ổn định cụm 4 ngón trái A–F",
+  "kind": "TEXT",
+  "promptText": "asdf fdsa afsd dfas sadf fsda adsf dfsa asfd fads dsaf sfda afds sdaf fdas fdsa afds sdfa",
+  "locale": "vi-VN",
+  "allowedChars": " adfs",
+  "difficulty": 1,
+  "objectives": [
+   "Ổn định cụm 4 ngón trái A–F"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "f0e17be58ac6a0ba5192e8c8419e7ad76acad585cac37b35ab93657810118e36",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-06",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Ổn định cụm 4 ngón phải J–;",
+  "kind": "TEXT",
+  "promptText": "jkl; ;lkj j;lk kl;j lj;k ;kjl jl;k k;lj jk;l ;ljk lkj; kj;l j;kl ;jlk lk;j ;klj ;lkj klj;",
+  "locale": "vi-VN",
+  "allowedChars": " ;jkl",
+  "difficulty": 1,
+  "objectives": [
+   "Ổn định cụm 4 ngón phải J–;"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "715bab252f884bd463456a0d650aa7f8ae640e8052ea142a92b48eb7e2c3f0ff",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-07",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Linh hoạt trỏ – giữa trái D, F, G",
+  "kind": "TEXT",
+  "promptText": "dfg gfd dgf fgdf gdfd dfgd fgfg dgdg fgdg gdfg dfdg fgd gfdf dgd fgfd gdf dfgg fddf gffd",
+  "locale": "vi-VN",
+  "allowedChars": " dfg",
+  "difficulty": 1,
+  "objectives": [
+   "Linh hoạt trỏ – giữa trái D, F, G"
+  ],
+  "estimatedCharacters": 88,
+  "contentVersion": "v2",
+  "contentHash": "52209ee8c19bf1a8ecf8341da878398cbe4bbe9ed77292a216ce0ef5f476f4a4",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-08",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Linh hoạt trỏ – giữa phải H, J, K",
+  "kind": "TEXT",
+  "promptText": "hjk kjh hkj jhkj khjk hjkh jhjh khkh jhkh khjk hjhk jhk kjhj khk jhjk kjh hjkk jhhj khhj",
+  "locale": "vi-VN",
+  "allowedChars": " hjk",
+  "difficulty": 1,
+  "objectives": [
+   "Linh hoạt trỏ – giữa phải H, J, K"
+  ],
+  "estimatedCharacters": 88,
+  "contentVersion": "v2",
+  "contentHash": "620d9b16f140f5a88f3dbd90180ebb8ac867400c567f19b38293860d56543617",
+  "structured": true
+ },
+ {
+  "id": "C1-B2-09",
+  "title": "Độc lập gân ngón tay & Khóa cổ tay: Tổng hợp độ độc lập 8 ngón",
+  "kind": "TEXT",
+  "promptText": "as;l dfkj sldk a;fj gfhj dks; l;as fjdg h;kl sf;a kjdg ;lfa dskh jg;a flds k;jh asdf jkl;",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Tổng hợp độ độc lập 8 ngón"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "c55c23a84c5fd596a814207dd7d6fd45dda0c6fe11217726727ec01a1ed69ef9",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-01",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Cuộn ngón vào trong tay trái",
+  "kind": "TEXT",
+  "promptText": "asdf asdfg sdfg asd sdf dfg aasdf ssdfg asdf sdfg asdfg asdf dfg sdfg asdf asdfg sdf dfga",
+  "locale": "vi-VN",
+  "allowedChars": " adfgs",
+  "difficulty": 1,
+  "objectives": [
+   "Cuộn ngón vào trong tay trái"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "0b3beeb27e99a0cc8023ac929687fd166e5f6faeca0d897ba3119a3eeccca65e",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-02",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Cuộn ngón vào trong tay phải",
+  "kind": "TEXT",
+  "promptText": ";lkj ;lkjh lkjh ;lk lkj kjh ;;lkj llkjh ;lkj lkjh ;lkjh ;lkj kjh lkjh ;lkj ;lkjh lkj kjh;",
+  "locale": "vi-VN",
+  "allowedChars": " ;hjkl",
+  "difficulty": 1,
+  "objectives": [
+   "Cuộn ngón vào trong tay phải"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "42b32a4427b84068edc337ba6536473048f4703c48e5056fe74d594c7a0d5163",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-03",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Cuộn ngón ra ngoài hai tay",
+  "kind": "TEXT",
+  "promptText": "fdsa jkl; gfdsa hjkl; fds jkl dsa kl; gfds hjkl fdsa jkl; gfdsa hjkl; fdsa kl; gfds hjkl",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Cuộn ngón ra ngoài hai tay"
+  ],
+  "estimatedCharacters": 88,
+  "contentVersion": "v2",
+  "contentHash": "c14193f588cdef06a57837ad43747dc30c487b31184f9368a5edf2ae01cfa77e",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-04",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Luân phiên đối xứng cùng ngón",
+  "kind": "TEXT",
+  "promptText": "fjfj dkdk slsl a;a; ghgh jfjf kdkd lsls ;a;a hghg fjdk sla; jfdk lsa; ghfj hgf; dks; alfj",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Luân phiên đối xứng cùng ngón"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "41a77344e8fe213c7e5e386e87189a442d89cb2cc5ed558cd3a16f7ab0b38007",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-05",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Luân phiên chéo ngón",
+  "kind": "TEXT",
+  "promptText": "fkfk djdj s;s; alal kfkf jdjd ;s;s lala fkdj s;al kfdj ;sal fks; djal kfs; jdal fk;s djl;",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Luân phiên chéo ngón"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "0ea535e93a1d62efc972d89cb759e4eb42fcd864d76619e5c0787596dca2a14e",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-06",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Luân phiên kèm vươn trục giữa G, H",
+  "kind": "TEXT",
+  "promptText": "gjgj fhfh ghgh jgjg hfhf hghg gjfh fhg; jgfh hfgj gfhj hgfj gjhk fhgl jgkd hfsl gjfh ghjk",
+  "locale": "vi-VN",
+  "allowedChars": " ;dfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Luân phiên kèm vươn trục giữa G, H"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "cd69b166fff623e9261dcb1a95b8431ee75d9268ed8e577bbeec8522736963b7",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-07",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Đổi tay hoàn toàn",
+  "kind": "TEXT",
+  "promptText": "fjdk alsk gjfh dls; kajf h;gs slaj kdfh ;gja flds k;ah gjsf dkal ;hfg sjkl a;df ghjk l;sa",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Đổi tay hoàn toàn"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "de6a1fbe07707cd62320b282fd0a6743546438f73aee381f867cf528d8920dee",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-08",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Chuyển đổi cuộn cùng tay và đổi tay",
+  "kind": "TEXT",
+  "promptText": "asdf fjdk ;lkj sla; sdfg ghfj lkjh dks; fdsa kajf jkl; h;gs asdfg ;lkjh fjdk sla; ghfj dks",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Chuyển đổi cuộn cùng tay và đổi tay"
+  ],
+  "estimatedCharacters": 90,
+  "contentVersion": "v2",
+  "contentHash": "3dc67467b63d00ad7b87964d374bc193c5cbd0e27a9d736f459fcfb2c5794731",
+  "structured": true
+ },
+ {
+  "id": "C1-B3-09",
+  "title": "Kỹ thuật cuộn ngón & Luân phiên hai tay: Tổng hợp luân phiên hai tay",
+  "kind": "TEXT",
+  "promptText": "a;sl dkfj ghfj kl;a fdsa jkl; ;ajs dklf gshk fjal s;al fkjd glh; ajsd kfl; dls; kajf h;gs",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Tổng hợp luân phiên hai tay"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "c45bf6bf8a07ec48ea3dab2f4aa76d2bc739f2f0fe3e80b0f1ffc372fd033102",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-01",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Phím lặp có chủ đích tay trái",
+  "kind": "TEXT",
+  "promptText": "aa ss dd ff gg aass ddff ssdd ffgg aadd ssff ggaa ffdd ssaa ggff ddss aaff ggdd aass ggff",
+  "locale": "vi-VN",
+  "allowedChars": " adfgs",
+  "difficulty": 1,
+  "objectives": [
+   "Phím lặp có chủ đích tay trái"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "d70167925a5712c69ac343ed2d754b01f09a54c9714ade031bb759c331544e88",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-02",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Phím lặp có chủ đích tay phải",
+  "kind": "TEXT",
+  "promptText": "hh jj kk ll ;; hhjj kkll jjkk ll;; hhkk jjll ;;hh llkk jjhh ;;ll kkjj hhll ;;kk hhjj ll;;",
+  "locale": "vi-VN",
+  "allowedChars": " ;hjkl",
+  "difficulty": 1,
+  "objectives": [
+   "Phím lặp có chủ đích tay phải"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "6bc95b9f35b9f0e5049529a419962b56df90bf889c3f7e27ca18a1cba6665139",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-03",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Chống đảo cặp phím liền kề",
+  "kind": "TEXT",
+  "promptText": "fd df jk kj sa as l; ;l fddf jkkj saas l;;l dfjk kjfd asl; ;lsa fdjk dfkj sal; as;l fdkj",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Chống đảo cặp phím liền kề"
+  ],
+  "estimatedCharacters": 88,
+  "contentVersion": "v2",
+  "contentHash": "751767796fb2a4c88278a0a9b44acbe8e08df6208d101a6f7e4917dcf16b92c4",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-04",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Chống nhầm cặp trục giữa",
+  "kind": "TEXT",
+  "promptText": "fg gf jh hj gh hg fggf jhhj ghhg fghj hgfj gfhj jhfg dfgh hjgf fghk jhgf gfhj hgf; dfgh",
+  "locale": "vi-VN",
+  "allowedChars": " ;dfghjk",
+  "difficulty": 1,
+  "objectives": [
+   "Chống nhầm cặp trục giữa"
+  ],
+  "estimatedCharacters": 87,
+  "contentVersion": "v2",
+  "contentHash": "481612e79c3709c4305350fb80b9c3147efdfedcda9d83356ad0d9ed3acd5dea",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-05",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Chuỗi không lặp phím ngắn",
+  "kind": "TEXT",
+  "promptText": "ajs dkl fgh ;la skd jfh gla ;ks daj hfl skg ;jd fal hks gda ;lj fsh kda gl; jaf shk dgl",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Chuỗi không lặp phím ngắn"
+  ],
+  "estimatedCharacters": 87,
+  "contentVersion": "v2",
+  "contentHash": "658be65a5aa0f214103969e4e3cbe82ebb6808f00004772088b7ae8ce12a5f70",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-06",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Chuỗi không lặp phím dài",
+  "kind": "TEXT",
+  "promptText": "ajshd klfg; dksla fjgh; slajk dfgh; ;akdj fghls gjfhd ksla; hfjdl skag; ldjka fghs; fjdks",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Chuỗi không lặp phím dài"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "5b66c69d29b098e0aa76f883441f71cc399f8560a15cd618c0138e7b7e0d0096",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-07",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Chuỗi lệch lực ngón mạnh – yếu",
+  "kind": "TEXT",
+  "promptText": "af;j slfk a;dj sf;k alfj s;dk ag;h slfj a;gk sf;h algh s;fk af;l sjda ;fka lsd; aj;f sk;l",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Chuỗi lệch lực ngón mạnh – yếu"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "bbb4fc62946bd045e4cdafb73b9a0ab3d317e6124ce44eb04f46641d853a62c6",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-08",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Quét phản xạ toàn hàng",
+  "kind": "TEXT",
+  "promptText": "k;ag fdh; jksa ;fgh ld;a kgfj ;alg fsjh k;da glsa h;fk jdag sl;h fakg ;jds lgah k;fs dajl",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Quét phản xạ toàn hàng"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "97d45368bc0a06a3ec2a13409322e4cd05a0b243a84787ada1618f69b0803223",
+  "structured": true
+ },
+ {
+  "id": "C1-B4-09",
+  "title": "Kiểm soát phản xạ & Chống lỗi quán tính: Tổng hợp kiểm soát lỗi hàng cơ sở",
+  "kind": "TEXT",
+  "promptText": "ffjk ddsl ;;ag hhfj kks; llfa ddgh jj;a sskl aafg hhd; kkfa lljg ;;sd ffhl ddka ssgj aahk",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Tổng hợp kiểm soát lỗi hàng cơ sở"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "8791cbbd8eb97e20df080f565330522d449eb0b55667ff0b88761208796022e9",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-01",
+  "title": "Nhịp điệu Space & Tốc độ nền: Nhịp đều cụm 2 phím",
+  "kind": "TEXT",
+  "promptText": "fj dk sl a; gh jf kd ls ;a hg af jl sd kj fg hj fa lj ds jk gf hk as l; df jk gh fa dl ks",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Nhịp đều cụm 2 phím"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "67496a81a295934c9e6dd456d19e77c9dfa54ff5c63c8722f3792b4fc89de697",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-02",
+  "title": "Nhịp điệu Space & Tốc độ nền: Nhịp đều cụm 3 phím",
+  "kind": "TEXT",
+  "promptText": "asd jkl fgh ;lk dsa lkj gfh kl; afd j;l sga h;k fgd l;j sgd j;a fkl h;d adf l;s gda k;j",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Nhịp đều cụm 3 phím"
+  ],
+  "estimatedCharacters": 87,
+  "contentVersion": "v2",
+  "contentHash": "7431fb5a1ec57a99d9b4287c2895918728044d2bec55328ea8508f1542d36d64",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-03",
+  "title": "Nhịp điệu Space & Tốc độ nền: Nhịp đều cụm 4 phím",
+  "kind": "TEXT",
+  "promptText": "asdf jkl; dfgh hjkl sadf l;kj fgad h;jl sfda klhj agdf j;sk fjdk sla; ghfj dks; l;af j;ls",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Nhịp đều cụm 4 phím"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "0522d998c03dfb016c64d649f86af3fcb9d6e6cd39fcc5994f2421063e707afc",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-04",
+  "title": "Nhịp điệu Space & Tốc độ nền: Nhịp đều cụm 5 phím",
+  "kind": "TEXT",
+  "promptText": "asdfg hjkl; gfdsa ;lkjh sdfga lkj;h dfgas kj;hl fgasd j;hlk gasdf ;hlkj asdfg ;lkjh gfdsa",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Nhịp đều cụm 5 phím"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "933965e7578bc7cd28be6d782420ac916e32dc02314fbb30dfe847d9444780d9",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-05",
+  "title": "Nhịp điệu Space & Tốc độ nền: Biến thiên nhịp 2–3 phím",
+  "kind": "TEXT",
+  "promptText": "fj asd dk jkl sl fgh a; ;lk gh dsa jf lkj kd gfh ls kl; ;a afd hg j;l fk sga dj h;k sl fgd",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Biến thiên nhịp 2–3 phím"
+  ],
+  "estimatedCharacters": 90,
+  "contentVersion": "v2",
+  "contentHash": "5f5aa78def3a6b2e7e77c0ea966d463dbbbea387f11e91159ada9473cc2cd07e",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-06",
+  "title": "Nhịp điệu Space & Tốc độ nền: Biến thiên nhịp 3–4 phím",
+  "kind": "TEXT",
+  "promptText": "asd jkl; fgh sadf ;lk fgad dsa klhj lkj agdf gfh fjdk kl; sla; afd ghfj j;l dks; sga l;af",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Biến thiên nhịp 3–4 phím"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "3d65df2343b76c474a22fdbc6f33f4284a4389dc19b0e8b8c989c3bcf002246d",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-07",
+  "title": "Nhịp điệu Space & Tốc độ nền: Nhịp cùng tay nối Space",
+  "kind": "TEXT",
+  "promptText": "asdf sdfg jkl; lkjh fdsa gfds hjkl ;lkj asdg dsf; hklj j;lk sdfa gafd kl;j ;jhl fags kh;j",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Nhịp cùng tay nối Space"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "69f8992b690b27713e9c88fedc81e69ae1c4d9c3c76987e081ec262d18c5d24a",
+  "structured": true
+ },
+ {
+  "id": "C1-B5-08",
+  "title": "Nhịp điệu Space & Tốc độ nền: Tiếng không dấu thuần hàng cơ sở",
+  "kind": "TEXT",
+  "promptText": "da la ga sa ha kha la da da ga ha sa kha la ga da sa ha da la ga ha sa kha la da ha ga sa la",
+  "locale": "vi-VN",
+  "allowedChars": " adghkls",
+  "difficulty": 1,
+  "objectives": [
+   "Tiếng không dấu thuần hàng cơ sở"
+  ],
+  "estimatedCharacters": 92,
+  "contentVersion": "v2",
+  "contentHash": "1d5f452080872f9514e40c3e251b96412f0a35a73e3317c57ae6b121dabf3bde"
+ },
+ {
+  "id": "C1-B5-09",
+  "title": "Nhịp điệu Space & Tốc độ nền: Tổng duyệt nhịp và độ đều hàng cơ sở",
+  "kind": "TEXT",
+  "promptText": "daha gala saka laha khad ;alg fsjh k;da glsa h;fk jdag sl;h fakg ;jds lgah k;fs dajl gh;s flka",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "Tổng duyệt nhịp và độ đều hàng cơ sở"
+  ],
+  "estimatedCharacters": 94,
+  "contentVersion": "v2",
+  "contentHash": "f5404acee5791f1686b9a77e3c278c9b6da49c1009cf9353a0375dd8e0d5ce05",
+  "structured": true
+ }
+]

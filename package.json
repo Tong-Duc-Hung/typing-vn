@@ -1,0 +1,52 @@
+{
+  "name": "typing-vn",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:check": "tsx scripts/db.ts check",
+    "db:migrate": "tsx scripts/db.ts migrate",
+    "db:generate": "tsx scripts/db.ts generate",
+    "test:unit": "tsx --test tests/unit/date-range.test.ts tests/unit/game-words.test.ts tests/unit/typing-core.test.ts tests/unit/assessment-rules.test.ts",
+    "typecheck": "tsc --noEmit",
+    "audit:content": "tsx scripts/audit-content.ts --version v1",
+    "audit:words": "tsx scripts/audit-game-words.ts",
+    "sim:words": "tsx scripts/simulate-game-words.ts",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui",
+    "postinstall": "node scripts/postinstall.mjs"
+  },
+  "dependencies": {
+    "@node-rs/argon2": "^2.2.2",
+    "@prisma/adapter-pg": "^7.10.1",
+    "@prisma/client": "^7.10.1",
+    "@tailwindcss/postcss": "^4.3.3",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "mammoth": "^1.13.0",
+    "next": "^15.5.28",
+    "pdfjs-dist": "^6.4.299",
+    "pdfkit": "^0.21.0",
+    "pg": "^8.23.1",
+    "postcss": "^8.5.30",
+    "prisma": "^7.10.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "^5.9.3",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.5",
+    "@types/pdfkit": "^0.17.7",
+    "tsx": "^4.23.15"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

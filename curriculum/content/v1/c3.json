@@ -1,0 +1,677 @@
+[
+ {
+  "id": "C3-B1-01",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tạo dấu mũ â",
+  "kind": "TEXT",
+  "promptText": "cân chân sân thân vân râu nâu câu lâu tâm ngâm mâm nâng lâng dân gân hâm phân tân xâm châu sâu thâu bân câm hân lân nhân dâng vâng bâng khuâng mân trâu nâu",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghklmnprstuvxâ",
+  "difficulty": 3,
+  "objectives": [
+   "Tạo dấu mũ â"
+  ],
+  "estimatedCharacters": 155,
+  "contentVersion": "v2",
+  "contentHash": "4565aadcda9a12ae8079b4ee294a0ef345831787d5e4049f34784765bb07cc26"
+ },
+ {
+  "id": "C3-B1-02",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tạo dấu mũ ê",
+  "kind": "TEXT",
+  "promptText": "bên tên nên lên mên êm thêm xem kênh chênh vênh nêm rêu bê chê ghê kê lê mê phê quê trên rên sên hên phên thêu nêu kêu trêu nghêu lêu bêu hêu sêu thênh",
+  "locale": "vi-VN",
+  "allowedChars": " bceghklmnpqrstuvxê",
+  "difficulty": 3,
+  "objectives": [
+   "Tạo dấu mũ ê"
+  ],
+  "estimatedCharacters": 151,
+  "contentVersion": "v2",
+  "contentHash": "e714795ac418e3f6b8f37e1a9512665576d3cd23f10f9c43636d9b2d9d179dc7"
+ },
+ {
+  "id": "C3-B1-03",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tạo dấu mũ ô",
+  "kind": "TEXT",
+  "promptText": "tôn sông bông ông công nông không hông thôn môn hôn xôn bô cô hô khô lô ngô phô tô trông bôn côn gôn lôn nhô gô chô khôn chôn rôn mông nôi sôi thôi trôi",
+  "locale": "vi-VN",
+  "allowedChars": " bcghiklmnprstxô",
+  "difficulty": 3,
+  "objectives": [
+   "Tạo dấu mũ ô"
+  ],
+  "estimatedCharacters": 152,
+  "contentVersion": "v2",
+  "contentHash": "6366c7b81a0b8c7beb782c0a7149f8312923317bf2c4a37a2c956b192dcaf6f2"
+ },
+ {
+  "id": "C3-B1-04",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tạo chữ đ",
+  "kind": "TEXT",
+  "promptText": "đi đo đâu đêm đông đen đan đê đôn đao đay đâm đinh đong đung đun đanh đe đua đui đai đam đem đô điêu đoan đom đang đeo đôi đuôi đau đây đong đung đan đê",
+  "locale": "vi-VN",
+  "allowedChars": " aeghimnouyâêôđ",
+  "difficulty": 3,
+  "objectives": [
+   "Tạo chữ đ"
+  ],
+  "estimatedCharacters": 152,
+  "contentVersion": "v2",
+  "contentHash": "05637a1b52847bdd5c10bfb2f7f6a0580631b59afe1a7fa769313fe0c85aac34"
+ },
+ {
+  "id": "C3-B1-05",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tạo dấu trăng ă",
+  "kind": "TEXT",
+  "promptText": "ăn năm trăm khăn lăn văn măng căng tăng răng trăng xăng băng săn chăn ngăn căn găng hăng nhăn phăng thăn văng chăm xăm băm tăm găm dăng năng lăng săn trăn",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghklmnprstvxă",
+  "difficulty": 3,
+  "objectives": [
+   "Tạo dấu trăng ă"
+  ],
+  "estimatedCharacters": 154,
+  "contentVersion": "v2",
+  "contentHash": "ec1312788155081c654013d3bc6aaf2841c3cc32ab2b9024fe0cac9fba1e7ca0"
+ },
+ {
+  "id": "C3-B1-06",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tạo dấu móc ơ",
+  "kind": "TEXT",
+  "promptText": "mơ nơi bơ cơ thơ tơ rơi chơi phơi hơi sơ lơ ngơ chơ bơm rơm thơm nơ bơi khơi vơi tơi xơi dơ gơ hơ cơn hơn sơn trơn đơn đơm cơm thơm rơm bơm phơi hơi",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghiklmnprstvxđơ",
+  "difficulty": 3,
+  "objectives": [
+   "Tạo dấu móc ơ"
+  ],
+  "estimatedCharacters": 148,
+  "contentVersion": "v2",
+  "contentHash": "d717953a8e3ef6d91eebdfeccf2e4cd369531af13312519ec56aa2205db90535"
+ },
+ {
+  "id": "C3-B1-07",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tạo dấu móc ư",
+  "kind": "TEXT",
+  "promptText": "mưa thư dư hư tư lưng sưng trưng bưng hưng rưng sư cưng xưng cưa thưa xưa chưa ưa dưa lưa nưa sưa trưa ngư cư như ưu mưu sưu lưu hưu ngưu trưng sưng lưng",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghlmnrstuxư",
+  "difficulty": 3,
+  "objectives": [
+   "Tạo dấu móc ư"
+  ],
+  "estimatedCharacters": 153,
+  "contentVersion": "v2",
+  "contentHash": "387715eaf9775456a65612e0dc085d791f47afe96a4f784f7cc3e8e4e1211beb"
+ },
+ {
+  "id": "C3-B1-08",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Chuỗi kép ươ và hai dấu phụ",
+  "kind": "TEXT",
+  "promptText": "thương hương sương gương dương đương mương trương phương vương tương lương nương cương chương vươn lươn trươn ươm tươm đơm đơn đăm đâm đưng đêm đông đê đôn đưa đương",
+  "locale": "vi-VN",
+  "allowedChars": " acdghlmnprstvâêôăđơư",
+  "difficulty": 3,
+  "objectives": [
+   "Chuỗi kép ươ và hai dấu phụ"
+  ],
+  "estimatedCharacters": 165,
+  "contentVersion": "v2",
+  "contentHash": "10fe8437826724533535454974b5357f5c822b9c468903cbf4891261d9f51058"
+ },
+ {
+  "id": "C3-B1-09",
+  "title": "Phản xạ lớp dấu phụ (thanh ngang): Tổng hợp 7 chữ đặc thù thanh ngang",
+  "kind": "TEXT",
+  "promptText": "ăn cân bên tôn mơ mưa đi năm đêm đông trăng sương hương gương phương đương khăn sân kênh bông nơi thư đan đê đâm tăng răng chơi phơi lưng thương trương không công nông",
+  "locale": "vi-VN",
+  "allowedChars": " abcghiklmnprstâêôăđơư",
+  "difficulty": 3,
+  "objectives": [
+   "Tổng hợp 7 chữ đặc thù thanh ngang"
+  ],
+  "estimatedCharacters": 167,
+  "contentVersion": "v2",
+  "contentHash": "de496301db93b0515953be30d1e89297688078cc3f2be78c6be201b986ea791f"
+ },
+ {
+  "id": "C3-B2-01",
+  "title": "Phản xạ lớp thanh điệu: Phím thanh sắc",
+  "kind": "TEXT",
+  "promptText": "bán cá má lá sáu báo cáo táo cát mát bát thác khách sách mách bánh cánh nắng trắng khát hát lát sáng bóng nắng nóng trống vắng tiếng trống ánh sáng cánh đồng",
+  "locale": "vi-VN",
+  "allowedChars": " bcghiklmnorstuváóđắếốồ",
+  "difficulty": 3,
+  "objectives": [
+   "Phím thanh sắc"
+  ],
+  "estimatedCharacters": 157,
+  "contentVersion": "v2",
+  "contentHash": "7460556afd45e0ebf9ca6c02a9e71b3a433e4320d94103c302d40785781b1e63"
+ },
+ {
+  "id": "C3-B2-02",
+  "title": "Phản xạ lớp thanh điệu: Phím thanh huyền",
+  "kind": "TEXT",
+  "promptText": "chà cà mà là nhà trà già làm tàu bà còn lòng tòa hòa gì mì thì nhì dì màu thuyền ngày dài bài vở đồng vàng làng cầu giàu dầu bèo chèo đường dài chiều tà",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghilmnortuvyàèìòđưầềồờở",
+  "difficulty": 3,
+  "objectives": [
+   "Phím thanh huyền"
+  ],
+  "estimatedCharacters": 152,
+  "contentVersion": "v2",
+  "contentHash": "ff615743517f40ca38323a7e921a6e068f3777ad53822bf78fabd29da002c286"
+ },
+ {
+  "id": "C3-B2-03",
+  "title": "Phản xạ lớp thanh điệu: Phím thanh hỏi",
+  "kind": "TEXT",
+  "promptText": "bảo cảnh bảng mảnh sảnh thảo cảm giải hỏi khỏi mỏi nhỏ thỏ vỏ cỏ nảy chảy quả bưởi cửa sổ ngọn cỏ buổi nhỏ khoảng trống điểm thưởng quyển vở mảnh vườn",
+  "locale": "vi-VN",
+  "allowedChars": " abcghikmnoqrstuvyđưảểọỏốổờởử",
+  "difficulty": 3,
+  "objectives": [
+   "Phím thanh hỏi"
+  ],
+  "estimatedCharacters": 150,
+  "contentVersion": "v2",
+  "contentHash": "6a8db48c6a1e9bb95cf0df0c587c5186d645d6e83aa3b3caeb7f30342bc91cde"
+ },
+ {
+  "id": "C3-B2-04",
+  "title": "Phản xạ lớp thanh điệu: Phím thanh ngã",
+  "kind": "TEXT",
+  "promptText": "ngã mãi lãi dãy ngõ cõi vẽ sẽ rẽ khẽ lẽ kẽ nghĩ sĩ tĩnh mõ ngũ vũ lũ bãi biển sữa chua bữa trưa chữ viết giữa trưa giữ gìn rộn rã vững chắc kỹ năng mỹ thuật",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghiklmnrstuvyãìõăĩũưậắẽếểộữỹ",
+  "difficulty": 3,
+  "objectives": [
+   "Phím thanh ngã"
+  ],
+  "estimatedCharacters": 156,
+  "contentVersion": "v2",
+  "contentHash": "f733a1ac63645a10dca8cc1c9ee0dd4f28feec832425040a23d750145ad5e406"
+ },
+ {
+  "id": "C3-B2-05",
+  "title": "Phản xạ lớp thanh điệu: Phím thanh nặng",
+  "kind": "TEXT",
+  "promptText": "bạn mạnh gạo chạy hạt học gọi cọc lọc cụ bụi bạc vụ kẹo mẹo hẹn thẹn nhẹ lẹ mẹ gọn chọn rộng động cộng lặng nặng tặng mặn dặn thận giận nhận vận bận gặp cặp",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghiklmnoprtvyđạậặẹọộụ",
+  "difficulty": 3,
+  "objectives": [
+   "Phím thanh nặng"
+  ],
+  "estimatedCharacters": 156,
+  "contentVersion": "v2",
+  "contentHash": "6523643e183f0739092cd362bf69560d471e19230e51e349504fcca7b37420d5"
+ },
+ {
+  "id": "C3-B2-06",
+  "title": "Phản xạ lớp thanh điệu: Đổi nhanh cặp phím thanh điệu tay trái",
+  "kind": "TEXT",
+  "promptText": "sắc huyền hỏi ngã bán bàn bản bão cá cà cả cã má mà mả mã lá là lả lã tá tà tả tã có cò cỏ cõ nó nò nỏ nõ bé bè bẻ bẽ vé vè vẻ vẽ tí tì tỉ tĩ phí phì phỉ phĩ",
+  "locale": "vi-VN",
+  "allowedChars": " bcghilmnopstuvyàáãèéìíòóõĩảắẻẽềỉỏ",
+  "difficulty": 3,
+  "objectives": [
+   "Đổi nhanh cặp phím thanh điệu tay trái"
+  ],
+  "estimatedCharacters": 157,
+  "contentVersion": "v2",
+  "contentHash": "18a14740cf8c7dab15fd3d98d53d04154ca7c5c5468abfe330d2f70e7d7f0b97"
+ },
+ {
+  "id": "C3-B2-07",
+  "title": "Phản xạ lớp thanh điệu: Đổi nhanh giữa hai tay cho cả 5 thanh",
+  "kind": "TEXT",
+  "promptText": "bán bạn bàn bạn bản bạn bãi bạn cáo cạo cào cạo cảo cạo cãi cạo lá lạ là lạ lả lạ lã lạ túi tụi tùi tụi tủi tụi mũi tụi gió gọi giò gọi giỏ gọi gõ gọi",
+  "locale": "vi-VN",
+  "allowedChars": " bcgilmnotàáãòóõùúũạảọỏụủ",
+  "difficulty": 3,
+  "objectives": [
+   "Đổi nhanh giữa hai tay cho cả 5 thanh"
+  ],
+  "estimatedCharacters": 150,
+  "contentVersion": "v2",
+  "contentHash": "29bbdd7efae6524abd861091273fd1a380bfb97343341a9ee944af75065ae083"
+ },
+ {
+  "id": "C3-B2-08",
+  "title": "Phản xạ lớp thanh điệu: Cố định vần gốc, chạy đủ 6 thanh",
+  "kind": "TEXT",
+  "promptText": "ba bá bà bả bã bạ ma má mà mả mã mạ la lá là lả lã lạ ca cá cà cả cã cạ ta tá tà tả tã tạ ngô ngố ngồ ngổ ngỗ ngộ cư cứ cừ cử cũ cự mê mế mề mể mễ mệ",
+  "locale": "vi-VN",
+  "allowedChars": " abcglmntàáãêôũưạảếềểễệốồổỗộứừửự",
+  "difficulty": 3,
+  "objectives": [
+   "Cố định vần gốc, chạy đủ 6 thanh"
+  ],
+  "estimatedCharacters": 149,
+  "contentVersion": "v2",
+  "contentHash": "0f5fd1f9fecb3bfc280f194fd3c3d4baeb706705ee58c46fd9df1e1b96595325"
+ },
+ {
+  "id": "C3-B2-09",
+  "title": "Phản xạ lớp thanh điệu: Tổng hợp phản xạ 5 dấu thanh",
+  "kind": "TEXT",
+  "promptText": "buổi sớm tinh mơ giọt nước long lanh vườn cây sai quả ngõ nhỏ bình an bước chân nhẹ nhàng mái ngói rêu phong chiếc nón trắng muốt mùi cốm thơm lừng làn gió mát lành",
+  "locale": "vi-VN",
+  "allowedChars": " abcghilmnopqrstuvyàáâêìóõùơưảắẹếọỏốổớờừ",
+  "difficulty": 3,
+  "objectives": [
+   "Tổng hợp phản xạ 5 dấu thanh"
+  ],
+  "estimatedCharacters": 164,
+  "contentVersion": "v2",
+  "contentHash": "d75af546623a76578d6b63e1ba83ecc59b3edfb4fbb579cdab5220cbeb66550b"
+ },
+ {
+  "id": "C3-B3-01",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Dấu mũ â, ê, ô chồng thanh",
+  "kind": "TEXT",
+  "promptText": "đất giấc mật thất nấu nhấn mận cầu sâu trâu bầu tầng gần hầm bếp nếp kếp mến đến kết nghề khế hết chết mệt lệ lễ cổng sống động trống bốn cổ cộng chồng hồ hộp",
+  "locale": "vi-VN",
+  "allowedChars": " bcghiklmnprstuâđấầậếềễệốồổộ",
+  "difficulty": 3,
+  "objectives": [
+   "Dấu mũ â, ê, ô chồng thanh"
+  ],
+  "estimatedCharacters": 158,
+  "contentVersion": "v2",
+  "contentHash": "f9dafaaf9f2833a7dd6b22aaaf18928e62b9bf75d14846220a9b5f0f77305455"
+ },
+ {
+  "id": "C3-B3-02",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Chữ đ kết hợp thanh điệu",
+  "kind": "TEXT",
+  "promptText": "đã đầu đây đó đỏ đồ đời đúng đẹp đủ đảo đạo độ đạt đắt đầm đậm đất đậy đèn đẹp đến đêm điểm điện đỉnh định đỗ đổi đội đón đóng đố độn đờn đợn đứt đức đứng",
+  "locale": "vi-VN",
+  "allowedChars": " cghimnoptuyâãèêóúđạảấầậắẹếểệỉịỏốồổỗộờợủứ",
+  "difficulty": 3,
+  "objectives": [
+   "Chữ đ kết hợp thanh điệu"
+  ],
+  "estimatedCharacters": 154,
+  "contentVersion": "v2",
+  "contentHash": "14aeae8d6537c2e6d55ec77ba579f9072968c39ac5bccb81f2e2c4e0fbcb3d95"
+ },
+ {
+  "id": "C3-B3-03",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Dấu ă, ơ, ư chồng thanh",
+  "kind": "TEXT",
+  "promptText": "nắng lắm trắng bằng thắng rắn nặng cắt mắt bắt gắn lặng bờ bởi cờ lớn lời mới nợ nhớ phở sớm sợ rỡ mỡ bữa chữ cứ dữ giữ lửa mứt nửa nước ngừng sức lực cực",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghilmnprstưắằặớờởỡợứừửữự",
+  "difficulty": 3,
+  "objectives": [
+   "Dấu ă, ơ, ư chồng thanh"
+  ],
+  "estimatedCharacters": 154,
+  "contentVersion": "v2",
+  "contentHash": "1f0336c40a0bc40fe546183b4347700a87f583eee06550b07beb5a613e4f0725"
+ },
+ {
+  "id": "C3-B3-04",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Vần ươ chồng dấu thanh",
+  "kind": "TEXT",
+  "promptText": "đường được tưởng tượng hướng phương phượng lượng lương tường thường thưởng trưởng trương trường sườn mượn vượn lượn trượt ngược bước trước nước ước rước thước tước",
+  "locale": "vi-VN",
+  "allowedChars": " bcghlmnprstvđơướờởợ",
+  "difficulty": 3,
+  "objectives": [
+   "Vần ươ chồng dấu thanh"
+  ],
+  "estimatedCharacters": 163,
+  "contentVersion": "v2",
+  "contentHash": "8186007c190bb72d9cd8d22901ea84e8526315fabf752d1e173e627ff707573e"
+ },
+ {
+  "id": "C3-B3-05",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Nguyên âm đôi iê/yê, uô chồng thanh",
+  "kind": "TEXT",
+  "promptText": "tiếng biển chuyện quyển hiểu nhiều kiến thiết điện điểm diễn biến tiến triển hiện diện viết tiết biệt thuốc cuộc muộn buổi tuổi chuỗi xuôi muốn buồn cuốn nguồn cuộn",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghikmnqrtuvxyôđếềểễệốồổỗộ",
+  "difficulty": 3,
+  "objectives": [
+   "Nguyên âm đôi iê/yê, uô chồng thanh"
+  ],
+  "estimatedCharacters": 164,
+  "contentVersion": "v2",
+  "contentHash": "d9ab57e7349cc19a7f12dbbc26dc83fdb02a4bd3a59166d4c8308e54945b3fd3"
+ },
+ {
+  "id": "C3-B3-06",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Âm đệm uyê, oă, uâ chồng thanh",
+  "kind": "TEXT",
+  "promptText": "quyền quyết khuyên khuyến khuyết thuyết tuyên tuyến tuyển truyền chuyển chuyện huyền huyết uyển xoắn ngoằn khoảnh khoáng thoáng chuẩn tuần thuận thuần thuật luật xuất",
+  "locale": "vi-VN",
+  "allowedChars": " cghklnoqrtuxyáêảấầẩậắằếềểệ",
+  "difficulty": 3,
+  "objectives": [
+   "Âm đệm uyê, oă, uâ chồng thanh"
+  ],
+  "estimatedCharacters": 166,
+  "contentVersion": "v2",
+  "contentHash": "680b0b645f6184b14c0a4124d7c7f7bbca847e4e411adc91fb510b45d4a70eec"
+ },
+ {
+  "id": "C3-B3-07",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Tiếng dài 6–8 lần nhấn phím",
+  "kind": "TEXT",
+  "promptText": "nghiêng nghiền nghiện nghiêm nghiệm nguyên nguyện khuyến khuyết khuynh khoảng khoảnh thoáng thuyết chuyển chuyện thương thường thưởng trường trưởng phương phượng lượng",
+  "locale": "vi-VN",
+  "allowedChars": " cghiklmnoprtuyáêơưảếềểệờởợ",
+  "difficulty": 3,
+  "objectives": [
+   "Tiếng dài 6–8 lần nhấn phím"
+  ],
+  "estimatedCharacters": 167,
+  "contentVersion": "v2",
+  "contentHash": "7f274c871f96bf6dee1733285103f2e03714c6812dae70e694ad64cebbf663a0"
+ },
+ {
+  "id": "C3-B3-08",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Hai tiếng liền kề mang 2 lớp dấu",
+  "kind": "TEXT",
+  "promptText": "đường phố thương lượng chuyển nhượng tưởng tượng hướng nghiệp trưởng thành vững chắc kiểm duyệt thuyết phục tuyển chọn quyết định thực hiện thiết kế kết luận sản xuất",
+  "locale": "vi-VN",
+  "allowedChars": " cdghiklmnpqrstuvxyàđơưảấậắếểệịọốớờởợụữự",
+  "difficulty": 3,
+  "objectives": [
+   "Hai tiếng liền kề mang 2 lớp dấu"
+  ],
+  "estimatedCharacters": 166,
+  "contentVersion": "v2",
+  "contentHash": "64f1a27acbf720477a2852d77beb7ca38ef1ceabd34b07ccbbf95219b295ce6a"
+ },
+ {
+  "id": "C3-B3-09",
+  "title": "Chồng hai lớp dấu & Chuỗi đa phím: Tổng hợp gõ đa phím trên âm tiết",
+  "kind": "TEXT",
+  "promptText": "chuyển khoản thuyết trình chuyên nghiệp quyền lợi thoáng đãng nguyện vọng khuyết điểm nghiêm trọng tường thuật thưởng thức truyền thống trưởng phòng kiểm nghiệm",
+  "locale": "vi-VN",
+  "allowedChars": " cghiklmnopqrtuvyáãêìòđưảậếềểệọốờởợứ",
+  "difficulty": 3,
+  "objectives": [
+   "Tổng hợp gõ đa phím trên âm tiết"
+  ],
+  "estimatedCharacters": 160,
+  "contentVersion": "v2",
+  "contentHash": "940651a8ee3a5285e52c0f8ab3398acbfc5619f6dd71ab16e643fdacb40faceb"
+ },
+ {
+  "id": "C3-B4-01",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Điểm nghẽn ngón trỏ trái",
+  "kind": "TEXT",
+  "promptText": "trở trường trượt trực trúng trồng trăm tránh trắng trẻo trình bày trưởng thành trải nghiệm tràn ngập trật tự trục trặc trưng bày trân trọng trích dẫn triệu tập",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghimnoprtuyàáâìíúăưảẫậắặẻệọồờởợụự",
+  "difficulty": 3,
+  "objectives": [
+   "Điểm nghẽn ngón trỏ trái"
+  ],
+  "estimatedCharacters": 159,
+  "contentVersion": "v2",
+  "contentHash": "25b08eaaa7d5ac70fc88c0db3cc5adfde70bb08e5d0aa7cd0029ee7b1f0d5121"
+ },
+ {
+  "id": "C3-B4-02",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Điểm nghẽn ngón giữa trái",
+  "kind": "TEXT",
+  "promptText": "đêm đến điểm điện định đính đeo đuổi đem đi đều đặn đề xuất để ý dễ dàng dẻo dai đẹp đẽ đen đậm đền đáp xem xét xé lẻ kéo dài kẽ hở kẻ bảng kể chuyện",
+  "locale": "vi-VN",
+  "allowedChars": " abcdeghiklmnoptuxyàáéêíýđảấậặẹẻẽếềểễệịổở",
+  "difficulty": 3,
+  "objectives": [
+   "Điểm nghẽn ngón giữa trái"
+  ],
+  "estimatedCharacters": 149,
+  "contentVersion": "v2",
+  "contentHash": "35075ea1163cafa01916bb7de75d4a744da9baed1668ed10db835ec7d555ce5d"
+ },
+ {
+  "id": "C3-B4-03",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Điểm nghẽn ngón áp út và út trái",
+  "kind": "TEXT",
+  "promptText": "sức sắc sắm sáng sẵn sàng sắp xếp sản xuất sáng tạo sách vở sâu sắc sương sớm áo ấm ắt hẳn ấp ủ ấn tượng ẩn số ẩm ướt ăn uống ân cần âu yếm ầm ĩ ắng lặng",
+  "locale": "vi-VN",
+  "allowedChars": " cghlmnopstuvxyàáâăĩơưạảấầẩắẳẵặếốớởợủứ",
+  "difficulty": 3,
+  "objectives": [
+   "Điểm nghẽn ngón áp út và út trái"
+  ],
+  "estimatedCharacters": 153,
+  "contentVersion": "v2",
+  "contentHash": "73a9e8d03e61ca9946006699fce2cd053a4e46b109a342157363fc2f44787bc3"
+ },
+ {
+  "id": "C3-B4-04",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Điểm nghẽn ngón trỏ phải",
+  "kind": "TEXT",
+  "promptText": "cục cùng hưng dựng nhưng hướng hứng hụt hẫng hung hăng huyền huyệt hũ hụi những nhường nhịn nhộn nhịp nhún nhường nhức nhối mục lục trục vớt lúc lắc mực thước",
+  "locale": "vi-VN",
+  "allowedChars": " cdghilmnprtuvyùúăũưẫắềệịốộớờụứữự",
+  "difficulty": 3,
+  "objectives": [
+   "Điểm nghẽn ngón trỏ phải"
+  ],
+  "estimatedCharacters": 158,
+  "contentVersion": "v2",
+  "contentHash": "1f6d52bdb58b4119665e6feb16700a6b4d862d64739aab815adce75c270f83b5"
+ },
+ {
+  "id": "C3-B4-05",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Điểm nghẽn ngón giữa và áp út phải",
+  "kind": "TEXT",
+  "promptText": "kiểm kiến kiểu kiện kiệt kìm kẹp kính mến kín đáo kích thước hồi hộp lối đi mới mẻ nổi bật nỗi nhớ nối tiếp lỗi thời lõi gỗ lội nước lôi cuốn dõi theo chói lọi",
+  "locale": "vi-VN",
+  "allowedChars": " bcdeghiklmnoptuáìíóôõđưậẹẻếểệọốồổỗộớờ",
+  "difficulty": 3,
+  "objectives": [
+   "Điểm nghẽn ngón giữa và áp út phải"
+  ],
+  "estimatedCharacters": 159,
+  "contentVersion": "v2",
+  "contentHash": "9fc7ef44cab94989b98fc2e6a3f835c9621b0e176f2b7941be3ce70eef8a46c5"
+ },
+ {
+  "id": "C3-B4-06",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Bước nhảy cắt kéo trên – dưới",
+  "kind": "TEXT",
+  "promptText": "cực kỳ cử chỉ cơ cấu cảm xúc cân bằng cầm nắm công cụ cung cấp chuyên cần chuẩn mực chuyển biến chứng cứ chức vụ chín chắn chững chạc chiến thắng chấp nhận",
+  "locale": "vi-VN",
+  "allowedChars": " bcghikmnptuvxyâêíôúơạảấầẩậắằếểỉụứửữựỳ",
+  "difficulty": 3,
+  "objectives": [
+   "Bước nhảy cắt kéo trên – dưới"
+  ],
+  "estimatedCharacters": 155,
+  "contentVersion": "v2",
+  "contentHash": "c21dafcba2fa15b59a189a3bdc6d8ad9b0d3f6e1566637cfb565c0be724b66bc"
+ },
+ {
+  "id": "C3-B4-07",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Phụ âm lặp dễ trượt phím",
+  "kind": "TEXT",
+  "promptText": "ngoằn ngoèo khúc khuỷu khuynh hướng nghiêng ngả ngỡ ngàng ngượng ngùng chập chùng chênh vênh chập choạng lấp lánh lung linh lặng lẽ loang loáng rộn ràng rực rỡ",
+  "locale": "vi-VN",
+  "allowedChars": " acghiklnopruvyàáèêùúưạảấậằặẽộớỡợựỷ",
+  "difficulty": 3,
+  "objectives": [
+   "Phụ âm lặp dễ trượt phím"
+  ],
+  "estimatedCharacters": 159,
+  "contentVersion": "v2",
+  "contentHash": "f1b700de30ece0e032fb38dfc2efb5aecb0525df8fdf3dc270151b3400b70746"
+ },
+ {
+  "id": "C3-B4-08",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Vần cuối dài tốc độ cao",
+  "kind": "TEXT",
+  "promptText": "biết tiết viết thiết thiệt diệt kiệt liệt nhiếc diệc điếc biệt muốn buồn cuốn luôn chuồn nguồn tuôn khuôn muống buông cuống luống vươn lươn mượn sườn vương chương",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghiklmnstuvôđơưếệốồờợ",
+  "difficulty": 3,
+  "objectives": [
+   "Vần cuối dài tốc độ cao"
+  ],
+  "estimatedCharacters": 162,
+  "contentVersion": "v2",
+  "contentHash": "de8310963d0cd37972ef99ea2faefb58d7e55dbd27632b657f7a70d9e549f7c0"
+ },
+ {
+  "id": "C3-B4-09",
+  "title": "Gỡ điểm nghẽn cơ học (SFBs): Tổng hợp gỡ nút thắt cơ học bộ gõ",
+  "kind": "TEXT",
+  "promptText": "trở trường điểm điện sức lực cục bộ kiểm duyệt khúc khuỷu ngoằn ngoèo chuyển nhượng phương hướng khuyến khích nghiêm túc đứng vững dừng bước rực rỡ thực tế",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghiklmnoprstuvyèêíúđơưằếểệộớờởỡợụứừữựỷ",
+  "difficulty": 3,
+  "objectives": [
+   "Tổng hợp gỡ nút thắt cơ học bộ gõ"
+  ],
+  "estimatedCharacters": 155,
+  "contentVersion": "v2",
+  "contentHash": "8b29740536340b1c58eaf2b97a16dbf5cc9f5368fabf4cfdb4f492c8b5a049e5"
+ },
+ {
+  "id": "C3-B5-01",
+  "title": "Khối từ tần suất cao & Word Chunking: Top từ đơn tần suất cao (nhóm 1)",
+  "kind": "TEXT",
+  "promptText": "là và của có trong được cho với không này một người đã để các khi từ nhưng về như đến theo trên sau nhiều cũng sẽ còn lại chỉ mới nên rất qua làm đi ra vào",
+  "locale": "vi-VN",
+  "allowedChars": " aceghiklmnoqrstuvyàáãêòóôđũưạấẽếềểỉộớờợủừ",
+  "difficulty": 3,
+  "objectives": [
+   "Top từ đơn tần suất cao (nhóm 1)"
+  ],
+  "estimatedCharacters": 155,
+  "contentVersion": "v2",
+  "contentHash": "cf2a12ab316d745d9f73a5556fb1ca4899d952f2ea1787e669187ced7f983c0b"
+ },
+ {
+  "id": "C3-B5-02",
+  "title": "Khối từ tần suất cao & Word Chunking: Top từ đơn tần suất cao (nhóm 2)",
+  "kind": "TEXT",
+  "promptText": "nói biết thấy nghĩ muốn cần phải dùng xem nghe viết đọc học sống làm việc nhà ngày năm tháng giờ phút giây tay mắt chân đầu lòng tim trời đất nước gió lửa cây hoa",
+  "locale": "vi-VN",
+  "allowedChars": " abcdeghilmnoprstuvxyàáâòóùúăđĩưảấầắếệọốớờử",
+  "difficulty": 3,
+  "objectives": [
+   "Top từ đơn tần suất cao (nhóm 2)"
+  ],
+  "estimatedCharacters": 162,
+  "contentVersion": "v2",
+  "contentHash": "aa68626199ebe5e7bea356a3507c5196091af2cf1d69b1356911700b0e713faf"
+ },
+ {
+  "id": "C3-B5-03",
+  "title": "Khối từ tần suất cao & Word Chunking: Từ ghép 2 tiếng tần suất cao (nhóm 1)",
+  "kind": "TEXT",
+  "promptText": "thời gian công việc cuộc sống gia đình bạn bè học sinh giáo viên nhà trường thành phố đất nước con người xã hội thông tin dữ liệu hệ thống chương trình nội dung",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghilnoprstuvxàáãèêìôđơưạấệọốộớờữ",
+  "difficulty": 3,
+  "objectives": [
+   "Từ ghép 2 tiếng tần suất cao (nhóm 1)"
+  ],
+  "estimatedCharacters": 160,
+  "contentVersion": "v2",
+  "contentHash": "069aea8b4778409a3465de81fc897e2d57c0324556e98bf2ed49246934a27587"
+ },
+ {
+  "id": "C3-B5-04",
+  "title": "Khối từ tần suất cao & Word Chunking: Từ ghép 2 tiếng tần suất cao (nhóm 2)",
+  "kind": "TEXT",
+  "promptText": "kế hoạch mục tiêu kết quả quá trình phương pháp giải pháp kinh nghiệm kiến thức kỹ năng khả năng điều kiện tiêu chuẩn yêu cầu quy định nhiệm vụ trách nhiệm",
+  "locale": "vi-VN",
+  "allowedChars": " cghikmnopqrtuvyáêìăđơưạảầẩếềệịụứỹ",
+  "difficulty": 3,
+  "objectives": [
+   "Từ ghép 2 tiếng tần suất cao (nhóm 2)"
+  ],
+  "estimatedCharacters": 155,
+  "contentVersion": "v2",
+  "contentHash": "63e5213d9e6c958235e0f9eafb43b04d1ac87cba63c98bd07753acb82f91975b"
+ },
+ {
+  "id": "C3-B5-05",
+  "title": "Khối từ tần suất cao & Word Chunking: Từ ghép 2 tiếng mật độ dấu trung bình",
+  "kind": "TEXT",
+  "promptText": "phát triển xây dựng hoàn thành chuẩn bị tổ chức thực hiện kiểm tra đánh giá báo cáo tổng hợp phân tích nghiên cứu ứng dụng sáng tạo cải tiến nâng cao mở rộng",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghikmnoprstuxyàáâêíđạảẩếểệịổộởợụứự",
+  "difficulty": 3,
+  "objectives": [
+   "Từ ghép 2 tiếng mật độ dấu trung bình"
+  ],
+  "estimatedCharacters": 157,
+  "contentVersion": "v2",
+  "contentHash": "83be7874d8379aab553c59e98cd45bd0fc285eab28522cb09e7345c7e4065aec"
+ },
+ {
+  "id": "C3-B5-06",
+  "title": "Khối từ tần suất cao & Word Chunking: Từ ghép 2 tiếng mật độ dấu dày",
+  "kind": "TEXT",
+  "promptText": "hướng dẫn luyện tập rèn luyện phản xạ ổn định chính xác tốc độ nhịp điệu bền bỉ kiên nhẫn tập trung tự động linh hoạt thuận tiện hiệu quả chất lượng vượt trội",
+  "locale": "vi-VN",
+  "allowedChars": " bcdghiklnopqrtuvxyáèêíđưạảấẫậềệỉịốổộớợự",
+  "difficulty": 3,
+  "objectives": [
+   "Từ ghép 2 tiếng mật độ dấu dày"
+  ],
+  "estimatedCharacters": 158,
+  "contentVersion": "v2",
+  "contentHash": "457cc0b009c1ec4058bbae8fe716e23da69efb1f27a584c0cce948101e0a5534"
+ },
+ {
+  "id": "C3-B5-07",
+  "title": "Khối từ tần suất cao & Word Chunking: Cụm 3 tiếng nối Space liên tục",
+  "kind": "TEXT",
+  "promptText": "một cách đều đặn giữ nhịp ổn định đặt tay đúng chỗ nhìn lên màn hình không nhìn bàn phím rèn trí nhớ cơ tăng dần tốc độ giảm tỷ lệ lỗi gõ thật tự nhiên",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghiklmnprtuyàáèêìíôõúăđơảầậặềệịốổỗộớữựỷ",
+  "difficulty": 3,
+  "objectives": [
+   "Cụm 3 tiếng nối Space liên tục"
+  ],
+  "estimatedCharacters": 151,
+  "contentVersion": "v2",
+  "contentHash": "164a462c96c97311d261f30b6e89976a71c98e17c4fe78df90d9f1f019ccc023"
+ },
+ {
+  "id": "C3-B5-08",
+  "title": "Khối từ tần suất cao & Word Chunking: Cụm 4 tiếng rèn nhìn trước 1 từ",
+  "kind": "TEXT",
+  "promptText": "luyện gõ mười ngón chuẩn chính xác trước tốc độ sau duy trì tư thế ngồi thẳng thả lỏng hai cổ tay đọc trước một hai từ chuyển vùng phím thật mượt giữ phong độ đường dài",
+  "locale": "vi-VN",
+  "allowedChars": " acdghilmnoprstuvxyàáìíóõùđưảẩậẳếểệọỏốồổộớờợừữ",
+  "difficulty": 3,
+  "objectives": [
+   "Cụm 4 tiếng rèn nhìn trước 1 từ"
+  ],
+  "estimatedCharacters": 168,
+  "contentVersion": "v2",
+  "contentHash": "da4227d00cd5ecdf9a2c2e6dbb4b347b55a24dbaeab9bc861c477060a3272107"
+ },
+ {
+  "id": "C3-B5-09",
+  "title": "Khối từ tần suất cao & Word Chunking: Tổng duyệt tốc độ cấp độ từ",
+  "kind": "TEXT",
+  "promptText": "hệ thống luyện gõ máy tính chuẩn mười ngón tiếng việt hiện đại giúp người học tự động hóa phản xạ ngón tay đạt độ chính xác cao giữ nhịp gõ đều và tăng tốc bền vững",
+  "locale": "vi-VN",
+  "allowedChars": " abcghilmnoptuvxyàáíóõúăđưạảẩếềệịọốộờữự",
+  "difficulty": 3,
+  "objectives": [
+   "Tổng duyệt tốc độ cấp độ từ"
+  ],
+  "estimatedCharacters": 164,
+  "contentVersion": "v2",
+  "contentHash": "e7fe8a54c1102c420aab6d101b15078114322b4f34ebab500957620b25f807f1"
+ }
+]

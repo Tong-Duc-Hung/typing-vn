@@ -1,0 +1,701 @@
+[
+ {
+  "id": "C2-B1-01",
+  "title": "Hàng phím trên: Ngón trỏ trái R, T",
+  "kind": "TEXT",
+  "promptText": "frf ftf rfr tft frt rtf trf gtr ftr drt srt art frft rtrt ftrf gtrt drft srft arft rtfg tfrg",
+  "locale": "vi-VN",
+  "allowedChars": " adfgrst",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón trỏ trái R, T"
+  ],
+  "estimatedCharacters": 92,
+  "contentVersion": "v2",
+  "contentHash": "6787f8cecf651b9dbcef873d3d7e062605d4033db127b1da1bb23319a6781da9",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-02",
+  "title": "Hàng phím trên: Ngón trỏ phải Y, U",
+  "kind": "TEXT",
+  "promptText": "juj jyj uju yjy jyu yuj uyj hyu jyu kyu lyu ;yu juju yjyj jyuj hyuy kyuj lyuj ;yuj yujh uyjh",
+  "locale": "vi-VN",
+  "allowedChars": " ;hjkluy",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón trỏ phải Y, U"
+  ],
+  "estimatedCharacters": 92,
+  "contentVersion": "v2",
+  "contentHash": "65dc44ab9b4cfb307a9cae2ec8fc9f84a21ff98d7e2676286dbd133e1f3b9e3a",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-03",
+  "title": "Hàng phím trên: Ngón giữa E, I",
+  "kind": "TEXT",
+  "promptText": "ded kik ede iki dei kie fed jik dek kid rde uki tfe yji fei jke dke jikf fdei jkei rtie yuki",
+  "locale": "vi-VN",
+  "allowedChars": " defijkrtuy",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón giữa E, I"
+  ],
+  "estimatedCharacters": 92,
+  "contentVersion": "v2",
+  "contentHash": "c58886b51a049330e484c81304ed72432e4705863af1de0ab03dd55ed0c84e8b",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-04",
+  "title": "Hàng phím trên: Ngón áp út W, O",
+  "kind": "TEXT",
+  "promptText": "sws lol wsw olo swo low swa lo; dwo kwo gwo hwo fwo jlo rwo ulo two ylo ewo ilo wso olo; fsw",
+  "locale": "vi-VN",
+  "allowedChars": " ;adefghijklorstuwy",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón áp út W, O"
+  ],
+  "estimatedCharacters": 92,
+  "contentVersion": "v2",
+  "contentHash": "8887b6da716b0be332c5fc2445e0cd6722bcf9929f80df43e323508654d6ecd8",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-05",
+  "title": "Hàng phím trên: Ngón út Q, P",
+  "kind": "TEXT",
+  "promptText": "qaq ;p; aqa p;p qas p;l qad p;k qaf p;j qwe poi qap ;pq qwa p;o qre p;u qti p;y qer uip qaw",
+  "locale": "vi-VN",
+  "allowedChars": " ;adefijklopqrstuwy",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón út Q, P"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "5aee26aea8daa162bc31ce57f4bec7464ed4ee18bab58d8ab52a7b8563979905",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-06",
+  "title": "Hàng phím trên: Trục lên – về tay trái",
+  "kind": "TEXT",
+  "promptText": "qa ws ed rf tg aq sw de fr gt qwer asdf wert sdfg qwas edrf tgas fwer dfqt aser gtws qdfa",
+  "locale": "vi-VN",
+  "allowedChars": " adefgqrstw",
+  "difficulty": 2,
+  "objectives": [
+   "Trục lên – về tay trái"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "8b93531c1ead289a5703004f4970f34114f797b3c73b4a56ef2b8d394ea9e6df",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-07",
+  "title": "Hàng phím trên: Trục lên – về tay phải",
+  "kind": "TEXT",
+  "promptText": "yh uj ik ol p; hy ju ki lo ;p uiop jkl; yuio hjkl yhui jkop ;lyu hkop jliu ;poy khiu j;pl",
+  "locale": "vi-VN",
+  "allowedChars": " ;hijklopuy",
+  "difficulty": 2,
+  "objectives": [
+   "Trục lên – về tay phải"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "bd66631596867d939eb6559482ae6cd8a7eec75397716c1e4db2a7303ce1ccb2",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-08",
+  "title": "Hàng phím trên: Phối hợp hai tay hàng trên – cơ sở",
+  "kind": "TEXT",
+  "promptText": "ru ty ei wo qp asdf jkl; rtyu fghj ewik qpol truq yipo rdag yhkj wslf o;kd qafj uipw otyr",
+  "locale": "vi-VN",
+  "allowedChars": " ;adefghijklopqrstuwy",
+  "difficulty": 2,
+  "objectives": [
+   "Phối hợp hai tay hàng trên – cơ sở"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "aa4f90c2d405722253018e3b80608af36b1eddb8893f8ddaeb626b95f1cc0c81",
+  "structured": true
+ },
+ {
+  "id": "C2-B1-09",
+  "title": "Hàng phím trên: Cụm chữ không dấu hai hàng phím",
+  "kind": "TEXT",
+  "promptText": "qua le ghe go troi to gio lua thit kho tho the dua hau hat de ao thu phoi do pho ga suoi khuya",
+  "locale": "vi-VN",
+  "allowedChars": " adeghiklopqrstuy",
+  "difficulty": 2,
+  "objectives": [
+   "Cụm chữ không dấu hai hàng phím"
+  ],
+  "estimatedCharacters": 94,
+  "contentVersion": "v2",
+  "contentHash": "b1cb8a3e3f57e79dcf74426f17112ad0adb028c1dfd7fa226f6ca1c3e63309a4"
+ },
+ {
+  "id": "C2-B2-01",
+  "title": "Hàng phím dưới & Dấu , . /: Ngón trỏ trái V, B",
+  "kind": "TEXT",
+  "promptText": "fvf fbf vfv bfb fvb vbf bvf gvb fvb dvb svb avb rvb tvb evb fvbf vbvf gbvf dvbf svbf avbf",
+  "locale": "vi-VN",
+  "allowedChars": " abdefgrstv",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón trỏ trái V, B"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "bfe8ba0248ff8e1684b941400d93685aa5d115147717ff07a23bb8b29ae40e33",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-02",
+  "title": "Hàng phím dưới & Dấu , . /: Ngón trỏ phải N, M",
+  "kind": "TEXT",
+  "promptText": "jnj jmj njn mjm jnm nmj mnj hnm jnm knm lnm ;nm unm ynm inm jnmj nmnj hmnj knmj lnmj ;nmj",
+  "locale": "vi-VN",
+  "allowedChars": " ;hijklmnuy",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón trỏ phải N, M"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "c538c7e1b038fbbe303ca9f198822076bd1b7ea193e45939bffcaef25bc38f4e",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-03",
+  "title": "Hàng phím dưới & Dấu , . /: Ngón giữa C và dấu phẩy",
+  "kind": "TEXT",
+  "promptText": "dcd k,k cdc ,k, dc, k,c fcd j,k gcf h,j scd l,k acd ;,k rcd u,k tcd y,k ecd i,k cfd, ,jkc",
+  "locale": "vi-VN",
+  "allowedChars": " ,;acdefghijklrstuy",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón giữa C và dấu phẩy"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "1c41200e718189b040ae2e0ee17528b9292f5c4a622b94fa8db00c691dcf6313",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-04",
+  "title": "Hàng phím dưới & Dấu , . /: Ngón áp út X và dấu chấm",
+  "kind": "TEXT",
+  "promptText": "sxs l.l xsx .l. sx. l.x dxs k.l fxs j.l gxs h.l axs ;.l wxs o.l exs i.l rxs u.l xsd. .lkx",
+  "locale": "vi-VN",
+  "allowedChars": " .;adefghijklorsuwx",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón áp út X và dấu chấm"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "087335c6099f02c0fec3817cfa0f0cc3025581160e22574c4603231e32ea74ba",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-05",
+  "title": "Hàng phím dưới & Dấu , . /: Ngón út Z và dấu gạch chéo",
+  "kind": "TEXT",
+  "promptText": "zaz ;/; aza /;/ za/ /az zxc ,./ z/a x/s c/d v/f b/g n/h m/j ,/k ./l zxcv nm,/ z/x c/v b/n",
+  "locale": "vi-VN",
+  "allowedChars": " ,./;abcdfghjklmnsvxz",
+  "difficulty": 2,
+  "objectives": [
+   "Ngón út Z và dấu gạch chéo"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "c50e47c5dce1b4f7ece8973cdb3da86b38388602a8f66fc3762efbc3f4e4adc3",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-06",
+  "title": "Hàng phím dưới & Dấu , . /: Trục xuống – về tay trái",
+  "kind": "TEXT",
+  "promptText": "az sx dc fv gb za xs cd vf bg zxcv asdf xcvb sdfg azsx dcfv gbas dfzx cvfg ascv dfzb gaxc",
+  "locale": "vi-VN",
+  "allowedChars": " abcdfgsvxz",
+  "difficulty": 2,
+  "objectives": [
+   "Trục xuống – về tay trái"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "f459c47bad72ad348bed6d05612a0ca0915db57c98e2e40d0e5dfe66a1fdf3e1",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-07",
+  "title": "Hàng phím dưới & Dấu , . /: Trục xuống – về tay phải",
+  "kind": "TEXT",
+  "promptText": "hn jm k, l. ;/ nh mj ,k .l /; nm,. hjkl m,./ jkl; hnjm k,l. ;/hn jkm, l./j hnm, jk./ l;nm",
+  "locale": "vi-VN",
+  "allowedChars": " ,./;hjklmn",
+  "difficulty": 2,
+  "objectives": [
+   "Trục xuống – về tay phải"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "7acd2fb42576d8bd03554da17fc81bd3c0c1da7a962690110285f5d517b78d56",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-08",
+  "title": "Hàng phím dưới & Dấu , . /: Phối hợp hai tay hàng dưới – cơ sở",
+  "kind": "TEXT",
+  "promptText": "vn bm c, x. z/ asdf jkl; zxcv bnm, zaxc vnmb ,.l; fvbj nmcd sxa. k,zm dfcv jknm aszx l.c/",
+  "locale": "vi-VN",
+  "allowedChars": " ,./;abcdfjklmnsvxz",
+  "difficulty": 2,
+  "objectives": [
+   "Phối hợp hai tay hàng dưới – cơ sở"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "3722eb8c068e0b5a2b9477eeb96496c3db3e971c2a29bf35ca85c22138e88209",
+  "structured": true
+ },
+ {
+  "id": "C2-B2-09",
+  "title": "Hàng phím dưới & Dấu , . /: Cụm chữ không dấu ba hàng kèm , . /",
+  "kind": "TEXT",
+  "promptText": "con duong, ban cu, mua dong, buoi sang, canh cay, chiec xe, bo song, ngon nui, san truong, lop hoc.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.abcdeghilmnoprstuxy",
+  "difficulty": 2,
+  "objectives": [
+   "Cụm chữ không dấu ba hàng kèm , . /"
+  ],
+  "estimatedCharacters": 99,
+  "contentVersion": "v2",
+  "contentHash": "ac7e7b9e2445c4e7b55fe223d1dce94b30ab390d11fa0a46ec9d4ab07552b0ea"
+ },
+ {
+  "id": "C2-B3-01",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Trục dọc trên – dưới tay trái",
+  "kind": "TEXT",
+  "promptText": "qz wx ec rv tb zq xw ce vr bt qzex rvtb wxez crvb qaz wsx edc rfv tgb zaxc vbrt qwer zxcv",
+  "locale": "vi-VN",
+  "allowedChars": " abcdefgqrstvwxz",
+  "difficulty": 2,
+  "objectives": [
+   "Trục dọc trên – dưới tay trái"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "926bd5eeeea799290312553fb31db0f002b3870913a7c5de4d2c4c4ab66514c6",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-02",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Trục dọc trên – dưới tay phải",
+  "kind": "TEXT",
+  "promptText": "yn um i, o. p/ ny mu ,i .o /p ynum i,o. p/yn umi, yhn ujm ik, ol. p;/ nmyu ,.io uiop nm,.",
+  "locale": "vi-VN",
+  "allowedChars": " ,./;hijklmnopuy",
+  "difficulty": 2,
+  "objectives": [
+   "Trục dọc trên – dưới tay phải"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "27e5d67d185685403d9bba44c1cd591e60eee0e06da795e636fe13312df0b0f6",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-03",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Bước nhảy chéo ba hàng tay trái",
+  "kind": "TEXT",
+  "promptText": "qsc wdv efb rgt tza xwe crv vtb bqz asxc dfvb wsfv edcb rtaz qxev wcrb tezv qfxb zert cvqa",
+  "locale": "vi-VN",
+  "allowedChars": " abcdefgqrstvwxz",
+  "difficulty": 2,
+  "objectives": [
+   "Bước nhảy chéo ba hàng tay trái"
+  ],
+  "estimatedCharacters": 90,
+  "contentVersion": "v2",
+  "contentHash": "d475296299c08768e6ee5d665888aefd8a25423a0576ff53541d9e12616eb330",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-04",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Bước nhảy chéo ba hàng tay phải",
+  "kind": "TEXT",
+  "promptText": "y,p u.o i/n omh pjn ,iu .oy /pu hjnm kl,. yk,p ul.o ij/n ohmp y.in u/om p,jn y/km nio/ mup,",
+  "locale": "vi-VN",
+  "allowedChars": " ,./hijklmnopuy",
+  "difficulty": 2,
+  "objectives": [
+   "Bước nhảy chéo ba hàng tay phải"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "e911ad506275ca3bdf0e1aaa7b9084b23dfa73b99dd83781f4304d7563f5bf25",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-05",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Chuyển hàng liên tục tay trái",
+  "kind": "TEXT",
+  "promptText": "qaz wsx edc rfv tgb zaq xsw cde vfr bgt qsc wdx ecv rvb tgf zse xdr cft vgb bft qwe asd zxc",
+  "locale": "vi-VN",
+  "allowedChars": " abcdefgqrstvwxz",
+  "difficulty": 2,
+  "objectives": [
+   "Chuyển hàng liên tục tay trái"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "f7ee66c04bd62675aca842eb78163c1acdf5ce8545b54d893ef42c786c69016e",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-06",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Chuyển hàng liên tục tay phải",
+  "kind": "TEXT",
+  "promptText": "yhn ujm ik, ol. p;/ nhy mju ,ki .lo /;p yjm ukn il, o.p ;/n hiu jko klp mju n,i .lo uio jkl",
+  "locale": "vi-VN",
+  "allowedChars": " ,./;hijklmnopuy",
+  "difficulty": 2,
+  "objectives": [
+   "Chuyển hàng liên tục tay phải"
+  ],
+  "estimatedCharacters": 91,
+  "contentVersion": "v2",
+  "contentHash": "541ccb916320f3bbdb05eaab0972526f8b4173d7062bf2ccec60e898ef1502f9",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-07",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Đối xứng hai tay toàn 3 hàng chữ",
+  "kind": "TEXT",
+  "promptText": "qp wo ei ru ty a; sl dk fj gh z/ x. c, vm bn qz p/ wx o. ec i, rv um tb yn qpol wmik eunj",
+  "locale": "vi-VN",
+  "allowedChars": " ,./;abcdefghijklmnopqrstuvwxyz",
+  "difficulty": 2,
+  "objectives": [
+   "Đối xứng hai tay toàn 3 hàng chữ"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "63d159fa993daa63f956f97431fbd5d606fae106cc14619bf50b0f1836965dc5",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-08",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Phối hợp ba hàng tốc độ ổn định",
+  "kind": "TEXT",
+  "promptText": "qazp wsxo edci rfvu tgby nhum jik, kol. p;/z xwce vrbt nymu ,i.o /pqz ecru tbyn wmik qpol",
+  "locale": "vi-VN",
+  "allowedChars": " ,./;abcdefghijklmnopqrstuvwxyz",
+  "difficulty": 2,
+  "objectives": [
+   "Phối hợp ba hàng tốc độ ổn định"
+  ],
+  "estimatedCharacters": 89,
+  "contentVersion": "v2",
+  "contentHash": "19995b8d035f869a419c6a657cd8770a8498c057fd82a399d7c1f800107fadd6",
+  "structured": true
+ },
+ {
+  "id": "C2-B3-09",
+  "title": "Hành trình dọc ba hàng & Bước nhảy xa: Tổng hợp bản đồ 26 chữ cái",
+  "kind": "TEXT",
+  "promptText": "gio thu thoi nhe qua khu pho nho, chiec la vang khe rung tren vom cay xanh, tieng chim hot vang xa.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.aceghiklmnopqrtuvxy",
+  "difficulty": 2,
+  "objectives": [
+   "Tổng hợp bản đồ 26 chữ cái"
+  ],
+  "estimatedCharacters": 99,
+  "contentVersion": "v2",
+  "contentHash": "8537f74e4d3d098eb28c29e958af4f17c93510c767b347b11611e8280b46b8b1"
+ },
+ {
+  "id": "C2-B4-01",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Cặp nguyên âm – phụ âm cuối phổ biến",
+  "kind": "TEXT",
+  "promptText": "an am on om in un ban can dan gan han lan man bam cam dam ham lam nam bon con don hon non tin xin",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghilmnotux",
+  "difficulty": 2,
+  "objectives": [
+   "Cặp nguyên âm – phụ âm cuối phổ biến"
+  ],
+  "estimatedCharacters": 97,
+  "contentVersion": "v2",
+  "contentHash": "7cf03b86c6c4b55178b9e958e99fcd8bf468df945b65750ede2784d885c20cb6"
+ },
+ {
+  "id": "C2-B4-02",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Cặp phụ âm tốc độ cao",
+  "kind": "TEXT",
+  "promptText": "ng nh ch th kh ph tr ngang nhanh chanh thanh khanh phanh tranh chung thung khung phung trung nhung",
+  "locale": "vi-VN",
+  "allowedChars": " acghknprtu",
+  "difficulty": 2,
+  "objectives": [
+   "Cặp phụ âm tốc độ cao"
+  ],
+  "estimatedCharacters": 98,
+  "contentVersion": "v2",
+  "contentHash": "e4f52844328f00c26088d05a6730b20fd318ed66d78ef3f1ec694c10e51c2596"
+ },
+ {
+  "id": "C2-B4-03",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Tổ hợp 3 phím cuộn tay trái",
+  "kind": "TEXT",
+  "promptText": "tra tre sat dat vat cat rat bat gat dac sac vac bac rac tac xat xac tra tre sat dat vat cat rat",
+  "locale": "vi-VN",
+  "allowedChars": " abcdegrstvx",
+  "difficulty": 2,
+  "objectives": [
+   "Tổ hợp 3 phím cuộn tay trái"
+  ],
+  "estimatedCharacters": 95,
+  "contentVersion": "v2",
+  "contentHash": "8722aa33a17d99ae0d16d9e01e737bba0b542304cb183fda1812235db2ebbd43"
+ },
+ {
+  "id": "C2-B4-04",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Tổ hợp 3 phím cuộn tay phải",
+  "kind": "TEXT",
+  "promptText": "nho noi moi loi hoi khoi lon hon non mon con son don bon ton phu khu thu nhu luu huu muu cuu",
+  "locale": "vi-VN",
+  "allowedChars": " bcdhiklmnopstu",
+  "difficulty": 2,
+  "objectives": [
+   "Tổ hợp 3 phím cuộn tay phải"
+  ],
+  "estimatedCharacters": 92,
+  "contentVersion": "v2",
+  "contentHash": "00a028a0a77289824648731dc7d95fa480d3543001a3b01497ffbcf5aea68ab8"
+ },
+ {
+  "id": "C2-B4-05",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Tổ hợp đảo hai tay mượt",
+  "kind": "TEXT",
+  "promptText": "han lam nam ban dan tan van man san gan khan than chan phan tram nam lam ban dan han van san",
+  "locale": "vi-VN",
+  "allowedChars": " abcdghklmnprstv",
+  "difficulty": 2,
+  "objectives": [
+   "Tổ hợp đảo hai tay mượt"
+  ],
+  "estimatedCharacters": 92,
+  "contentVersion": "v2",
+  "contentHash": "2100877161badc3b5d31481e7f0fa245f8fb5b2c1dee2453106181dc39933dcc"
+ },
+ {
+  "id": "C2-B4-06",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Chuỗi nguyên âm đôi không dấu",
+  "kind": "TEXT",
+  "promptText": "uong ieng uyen oang ai ao au ay eo eu ia ie oa oe oi ua ue ui uo uu truong tieng chuyen thoang",
+  "locale": "vi-VN",
+  "allowedChars": " aceghinortuy",
+  "difficulty": 2,
+  "objectives": [
+   "Chuỗi nguyên âm đôi không dấu"
+  ],
+  "estimatedCharacters": 94,
+  "contentVersion": "v2",
+  "contentHash": "f374f5c88977256996ae9e89147e1742417eae1fc5bf157e34243d7918168d0d"
+ },
+ {
+  "id": "C2-B4-07",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Cụm từ không dấu 2 tiếng nối Space",
+  "kind": "TEXT",
+  "promptText": "mua xuan, nang som, gio mat, may trang, suoi trong, rung xanh, bien rong, nui cao, dong lua, vuon hoa.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.abcdeghilmnorstuvxy",
+  "difficulty": 2,
+  "objectives": [
+   "Cụm từ không dấu 2 tiếng nối Space"
+  ],
+  "estimatedCharacters": 102,
+  "contentVersion": "v2",
+  "contentHash": "956cc9fad4046ed5c02ccc2caec6c30a3d7b7317c93cbad44d21af459cca34de"
+ },
+ {
+  "id": "C2-B4-08",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Cụm từ không dấu 3 tiếng nối Space",
+  "kind": "TEXT",
+  "promptText": "lan suong som, ho nuoc xanh, nhanh phuong roi, tieng ve keu, vuon cam chin, tia nang vang, mai ngoi reu.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.aceghiklmnoprstuvx",
+  "difficulty": 2,
+  "objectives": [
+   "Cụm từ không dấu 3 tiếng nối Space"
+  ],
+  "estimatedCharacters": 104,
+  "contentVersion": "v2",
+  "contentHash": "ccf05cccc04ff31c93c90fccffc4686504cca913add6aeff7b3e53bad414bb81"
+ },
+ {
+  "id": "C2-B4-09",
+  "title": "Tổ hợp 2–3 phím tần suất cao: Tổng hợp chuỗi tổ hợp phím không dấu",
+  "kind": "TEXT",
+  "promptText": "buoi sang trong lanh, doan nguoi di bo quanh bo ho, ngam hang cay xanh muot va lang nghe tieng gio.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.abcdeghilmnoqrstuvxy",
+  "difficulty": 2,
+  "objectives": [
+   "Tổng hợp chuỗi tổ hợp phím không dấu"
+  ],
+  "estimatedCharacters": 99,
+  "contentVersion": "v2",
+  "contentHash": "b2766a229f407e8e9222237c0e7489c273915a86a8994158dfda27619f84af41"
+ },
+ {
+  "id": "C2-B5-01",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Shift trái + cụm trỏ/giữa phải",
+  "kind": "TEXT",
+  "promptText": "Ha Noi, Hue, Hai Hung, Nam Ha, Ninh Hoa, Khanh Hoa, Hung Nhan, Kien Minh, Mai Yen, Uong Nhu, In Muc, Y Nam.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.HIKMNUYaceghimnou",
+  "difficulty": 2,
+  "objectives": [
+   "Shift trái + cụm trỏ/giữa phải"
+  ],
+  "estimatedCharacters": 107,
+  "contentVersion": "v2",
+  "contentHash": "6b807e9261a0361a8c7ee1fdf9566fb1cb078e1b5b5dae3df151f6cea332dd4c"
+ },
+ {
+  "id": "C2-B5-02",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Shift trái + cụm áp út/út phải",
+  "kind": "TEXT",
+  "promptText": "Phu Yen, Phong Nha, O Mon, Long My, Long Khanh, Lam Ha, Phu Loc, Phu Ly, Linh Nam, Ong Noi, Phuc Loi, O Lau.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.HKLMNOPYaceghimnouy",
+  "difficulty": 2,
+  "objectives": [
+   "Shift trái + cụm áp út/út phải"
+  ],
+  "estimatedCharacters": 108,
+  "contentVersion": "v2",
+  "contentHash": "83b86360bb58c4cd8d75d3dc3bf9f4971b2c2ae5082c12ec68880948dd64f464"
+ },
+ {
+  "id": "C2-B5-03",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Shift phải + cụm trỏ/giữa trái",
+  "kind": "TEXT",
+  "promptText": "Can Tho, Da Bac, Bac Giang, Tra Vinh, Vung Tau, Gia Vien, Ba Ria, Tam Diep, Cho Gao, Ben Tre, Da Teh, Duc Trong.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCDGRTVaceghimnopru",
+  "difficulty": 2,
+  "objectives": [
+   "Shift phải + cụm trỏ/giữa trái"
+  ],
+  "estimatedCharacters": 112,
+  "contentVersion": "v2",
+  "contentHash": "a729823265aa10188e5d065ecf1bbe64e660c49fc4ed15657346acdc3efd62f2"
+ },
+ {
+  "id": "C2-B5-04",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Shift phải + cụm áp út/út trái",
+  "kind": "TEXT",
+  "promptText": "Quang Tri, Soc Son, An Dien, Xuan Dai, Sa Dec, Quang Binh, An Giang, Song Cau, Quang Duc, An Bien, Soc Trang, Xuan Truong.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.ABCDGQSTXaceghinoru",
+  "difficulty": 2,
+  "objectives": [
+   "Shift phải + cụm áp út/út trái"
+  ],
+  "estimatedCharacters": 122,
+  "contentVersion": "v2",
+  "contentHash": "40189ccff22a0c538db64099f430343353a0b634984cd891f65931ac2b3b7550"
+ },
+ {
+  "id": "C2-B5-05",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Đảo Shift trái – phải xen kẽ liên tục",
+  "kind": "TEXT",
+  "promptText": "Ha Noi, Da Nang, Hue, Can Tho, Hai Phong, Quy Nhon, Nam Dinh, Vung Tau, Phu Yen, Soc Trang, Long An, Ca Mau.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.ACDHLMNPQSTVYaceghimnoruy",
+  "difficulty": 2,
+  "objectives": [
+   "Đảo Shift trái – phải xen kẽ liên tục"
+  ],
+  "estimatedCharacters": 108,
+  "contentVersion": "v2",
+  "contentHash": "43a5302c541805471894fe7f73f31bb6d9645cba41fd8a50fc6f0880890ea4cd"
+ },
+ {
+  "id": "C2-B5-06",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Giữ Shift viết hoa liên tiếp (viết tắt)",
+  "kind": "TEXT",
+  "promptText": "UBND, THPT, THCS, BGD, HQ, VN, HN, DN, CT, HP, QN, VT, HTX, CLB, BQL, NXB, TDTT, CNTT, KHTC, BTV.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCDGHKLNPQSTUVX",
+  "difficulty": 2,
+  "objectives": [
+   "Giữ Shift viết hoa liên tiếp (viết tắt)"
+  ],
+  "estimatedCharacters": 97,
+  "contentVersion": "v2",
+  "contentHash": "21635a24306d68893b0bcdeb4a1de0f751e1000b7a68aeacf8f67d6f015f29cf"
+ },
+ {
+  "id": "C2-B5-07",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Nhả Shift tức thì chuyển chữ thường",
+  "kind": "TEXT",
+  "promptText": "Mua thu ve, la vang roi day san. Troi xanh trong, may trang troi cham. Anh Minh, chi Lan va bac Hung ra cong.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.AHLMTabcdeghilmnorstuvxy",
+  "difficulty": 2,
+  "objectives": [
+   "Nhả Shift tức thì chuyển chữ thường"
+  ],
+  "estimatedCharacters": 109,
+  "contentVersion": "v2",
+  "contentHash": "63909af00be2c062fad28bb8971c3ef4b5e81f863c1d634dc862c8dbff445298"
+ },
+ {
+  "id": "C2-B5-08",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Shift kết hợp ngắt dấu phẩy và chấm",
+  "kind": "TEXT",
+  "promptText": "Sang thu Bay, lop em ghe Da Lat, Nha Trang, Hue. Co Thu, thay Nam, ban Quan va ban Vy deu rat phan khoi.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCDHLNQSTVabdeghiklmnoprtuvy",
+  "difficulty": 2,
+  "objectives": [
+   "Shift kết hợp ngắt dấu phẩy và chấm"
+  ],
+  "estimatedCharacters": 104,
+  "contentVersion": "v2",
+  "contentHash": "943c1dca856bbac7ef418ddcc454701f64ff89086f2187f17331169101dc7be8"
+ },
+ {
+  "id": "C2-B5-09",
+  "title": "Kỹ thuật Shift đối tay chuẩn: Tổng duyệt toàn vùng chữ cái và Shift đối tay",
+  "kind": "TEXT",
+  "promptText": "Doan hoc sinh THPT Ha Noi di tham quan Phu Quoc, Hoi An, Can Tho va Da Nang. Ai cung ghi chep day du vao so tay.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.ACDHNPQTacdeghimnopqstuvy",
+  "difficulty": 2,
+  "objectives": [
+   "Tổng duyệt toàn vùng chữ cái và Shift đối tay"
+  ],
+  "estimatedCharacters": 112,
+  "contentVersion": "v2",
+  "contentHash": "0fe8f3619ef1a792ffcbeb45283d153520dfccd5ac3fbf25b1df90550f24e15a"
+ }
+]

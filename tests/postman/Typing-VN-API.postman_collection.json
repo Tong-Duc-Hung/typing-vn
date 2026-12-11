@@ -1,0 +1,962 @@
+{
+  "info": {
+    "_postman_id": "bd1f9584-6f7a-4a9b-8cef-49d5a58e0b48",
+    "name": "Typing VN API",
+    "description": "Bộ kiểm thử API cho toàn bộ 22 route (25 HTTP handler) của GõViệt (typing-vn). Bao phủ luồng chính, phân quyền/bảo mật (401, 403 CSRF, 409, 422 ticket/thời lượng, 400 JSON lỗi/biên), mở khóa cấp độ, từ yếu, 2 trò chơi + bảng xếp hạng, thống kê và xuất PDF. Chạy được trên cả local lẫn Vercel bằng cách đổi biến baseUrl, và tự xóa tài khoản thử nghiệm ở bước cuối.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://127.0.0.1:3000" },
+    { "key": "email", "value": "" },
+    { "key": "oldPassword", "value": "Test1234!" },
+    { "key": "password", "value": "Test1234!" },
+    { "key": "newPassword", "value": "Test5678!" },
+    { "key": "speedTextIds", "value": "[]" },
+    { "key": "exercisePromptText", "value": "" },
+    { "key": "exerciseContentVersion", "value": "" },
+    { "key": "exercisePayload", "value": "{}" },
+    { "key": "assessmentPromptText", "value": "" },
+    { "key": "assessmentContentVersion", "value": "" },
+    { "key": "assessmentTicket", "value": "" },
+    { "key": "assessmentTMs", "value": "60000" },
+    { "key": "assessmentPayload", "value": "{}" },
+    { "key": "weakWord", "value": "tiếng" },
+    { "key": "passwordChangePayload", "value": "{}" },
+    { "key": "expectedStatus", "value": "" }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const baseUrl = pm.variables.replaceIn('{{baseUrl}}');",
+          "try { new URL(baseUrl); } catch (error) { console.warn('Collection stopped: baseUrl must be a valid absolute URL.'); pm.execution.setNextRequest(null); pm.execution.skipRequest(); }"
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const expected = Number(pm.collectionVariables.get('expectedStatus') || 200);",
+          "pm.test('HTTP status is ' + expected, function () { pm.response.to.have.status(expected); });",
+          "pm.collectionVariables.unset('expectedStatus');"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "01 - Public, Guardrails & Guest Speed Test",
+      "item": [
+        {
+          "name": "Reject unauthenticated GET /api/profile",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '401');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns UNAUTHENTICATED', function () { pm.expect(pm.response.json().error.code).to.eql('UNAUTHENTICATED'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/profile" }
+        },
+        {
+          "name": "Reject unauthenticated POST /api/results/exercises",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '401');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Blocks unauthenticated result submission', function () { pm.expect(pm.response.json().error.code).to.eql('UNAUTHENTICATED'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/exercises"
+          }
+        },
+        {
+          "name": "Reject cross-origin mutating request (CSRF)",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '403');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns BAD_ORIGIN', function () { pm.expect(pm.response.json().error.code).to.eql('BAD_ORIGIN'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "https://evil.example" }],
+            "body": { "mode": "raw", "raw": "{}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Reject malformed JSON body (400 instead of 500)",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '400');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns INVALID for syntax error JSON', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{bad-json", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Reject invalid speed-test type",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '400');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns INVALID error code', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/speed/prepare?type=INVALID" }
+        },
+        {
+          "name": "Reject out-of-range speed-test duration",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '400');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Rejects excessive duration query', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/speed/prepare?type=TIMED_60&duration=99999" }
+        },
+        {
+          "name": "Prepare leveled speed exam (TIMED_60)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.collectionVariables.set('speedTextIds', JSON.stringify(data.textIds));",
+                  "pm.test('Returns text, textIds, limitMs and signed ticket', function () {",
+                  "  pm.expect(data.text).to.be.a('string').that.is.not.empty;",
+                  "  pm.expect(data.textIds).to.be.an('array').that.is.not.empty;",
+                  "  pm.expect(data.limitMs).to.be.a('number').and.above(0);",
+                  "  pm.expect(data.ticket).to.be.a('string').that.includes('.');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/speed/prepare?type=TIMED_60&assessment=speed&level=1" }
+        },
+        {
+          "name": "Prepare leveled text exam (FIXED_LONG)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns text exam payload with rules', function () {",
+                  "  pm.expect(data.text).to.be.a('string').that.is.not.empty;",
+                  "  pm.expect(data.textIds).to.be.an('array').that.is.not.empty;",
+                  "  pm.expect(data.ticket).to.be.a('string').that.includes('.');",
+                  "  pm.expect(data.rules).to.be.an('object');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/speed/prepare?type=FIXED_LONG&assessment=text&level=1" }
+        },
+        {
+          "name": "Submit guest speed result (not persisted)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Guest speed result is scored without saving', function () {",
+                  "  pm.expect(data.saved).to.eql(false);",
+                  "  pm.expect(data.noInput).to.eql(true);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"testType\":\"TIMED_60\",\"textIds\":{{speedTextIds}},\"timeUp\":true,\"commitLog\":[]}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/speed"
+          }
+        }
+      ]
+    },
+    {
+      "name": "02 - Authentication & Profile",
+      "item": [
+        {
+          "name": "Reject registration with weak password",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '400');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Rejects password failing policy', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"weak@example.com\",\"password\":\"123456\",\"passwordConfirm\":\"123456\",\"displayName\":\"Weak Pass\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/register"
+          }
+        },
+        {
+          "name": "Register disposable test account",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["const suffix = Date.now() + '.' + Math.random().toString(36).slice(2, 8);", "pm.collectionVariables.set('email', 'postman.' + suffix + '@example.com');", "pm.collectionVariables.set('password', pm.collectionVariables.get('oldPassword'));"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["const data = pm.response.json();", "pm.test('Creates user and returns sanitized profile', function () { pm.expect(data.user.email).to.eql(pm.collectionVariables.get('email')); pm.expect(data.user.passwordHash).to.be.undefined; });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\",\"passwordConfirm\":\"{{password}}\",\"displayName\":\"Postman Test User\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/register"
+          }
+        },
+        {
+          "name": "Reject duplicate email registration",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '409');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns EMAIL_TAKEN', function () { pm.expect(pm.response.json().error.code).to.eql('EMAIL_TAKEN'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\",\"passwordConfirm\":\"{{password}}\",\"displayName\":\"Duplicate User\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/register"
+          }
+        },
+        {
+          "name": "Reject login with wrong password",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '401');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns BAD_CREDENTIALS', function () { pm.expect(pm.response.json().error.code).to.eql('BAD_CREDENTIALS'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"{{email}}\",\"password\":\"WrongPass1!\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Login with valid credentials",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Logs in and returns user', function () { pm.expect(pm.response.json().user.email).to.eql(pm.collectionVariables.get('email')); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Get current session user",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["const user = pm.response.json().user;", "pm.test('Returns active session user', function () { pm.expect(user).to.be.an('object'); pm.expect(user.email).to.eql(pm.collectionVariables.get('email')); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/auth/me" }
+        },
+        {
+          "name": "Get profile",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["const user = pm.response.json().user;", "pm.test('Returns profile fields', function () { pm.expect(user.displayName).to.eql('Postman Test User'); pm.expect(user.theme).to.be.oneOf(['LIGHT', 'DARK', 'SYSTEM']); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/profile" }
+        },
+        {
+          "name": "Reject invalid theme on profile update",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '400');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Rejects unknown theme enum', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID'); });"] } }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"theme\":\"NEON\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/profile"
+          }
+        },
+        {
+          "name": "Update profile (displayName and theme)",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["const user = pm.response.json().user;", "pm.test('Persists displayName and theme update', function () { pm.expect(user.displayName).to.eql('Postman Updated'); pm.expect(user.theme).to.eql('DARK'); });"] } }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"displayName\":\"Postman Updated\",\"theme\":\"DARK\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/profile"
+          }
+        }
+      ]
+    },
+    {
+      "name": "03 - Curriculum, Exercises & Level Assessments",
+      "item": [
+        {
+          "name": "Get curriculum outline and initial progress",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns 6 levels with level 1 unlocked and level 2 locked', function () {",
+                  "  pm.expect(data.levels).to.be.an('array').with.lengthOf(6);",
+                  "  pm.expect(data.progress.unlocked['1']).to.eql(true);",
+                  "  pm.expect(data.progress.unlocked['2']).to.eql(false);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/curriculum" }
+        },
+        {
+          "name": "Reject locked level 2 assessment before passing level 1",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '403');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns LEVEL_LOCKED', function () { pm.expect(pm.response.json().error.code).to.eql('LEVEL_LOCKED'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/curriculum/assessment/2" }
+        },
+        {
+          "name": "Get C1 exercise (C1-B1-01)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const ex = pm.response.json().exercise;",
+                  "pm.collectionVariables.set('exercisePromptText', ex.promptText);",
+                  "pm.collectionVariables.set('exerciseContentVersion', ex.contentVersion);",
+                  "pm.test('Returns exercise prompt and version', function () {",
+                  "  pm.expect(ex.id).to.eql('C1-B1-01');",
+                  "  pm.expect(ex.promptText).to.be.a('string').that.is.not.empty;",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/curriculum/exercise/C1-B1-01" }
+        },
+        {
+          "name": "Reject exercise with implausible duration",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('expectedStatus', '422');",
+                  "const text = pm.collectionVariables.get('exercisePromptText');",
+                  "pm.collectionVariables.set('exercisePayload', JSON.stringify({ exerciseId: 'C1-B1-01', contentVersion: pm.collectionVariables.get('exerciseContentVersion'), durationMs: 50, commitLog: [text], finalText: text }));"
+                ]
+              }
+            },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Rejects duration below minimum threshold', function () { pm.expect(pm.response.json().error.code).to.eql('BAD_DURATION'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{{exercisePayload}}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/exercises"
+          }
+        },
+        {
+          "name": "Submit C1 exercise result (pass)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const text = pm.collectionVariables.get('exercisePromptText');",
+                  "const durationMs = Math.max(5000, Math.ceil((text.length / 5 / 45) * 60000));",
+                  "pm.collectionVariables.set('exercisePayload', JSON.stringify({ exerciseId: 'C1-B1-01', contentVersion: pm.collectionVariables.get('exerciseContentVersion'), durationMs: durationMs, commitLog: [text], finalText: text }));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Exercise passes with 100% accuracy and 0 errors', function () {",
+                  "  pm.expect(data.isPassed).to.eql(true);",
+                  "  pm.expect(data.accuracy).to.eql(100);",
+                  "  pm.expect(data.errorCount).to.eql(0);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{{exercisePayload}}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/exercises"
+          }
+        },
+        {
+          "name": "Get level 1 assessment",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.collectionVariables.set('assessmentPromptText', data.exercise.promptText);",
+                  "pm.collectionVariables.set('assessmentContentVersion', data.exercise.contentVersion);",
+                  "pm.collectionVariables.set('assessmentTicket', data.assessmentTicket);",
+                  "pm.collectionVariables.set('assessmentTMs', String(data.tMs));",
+                  "pm.test('Returns single-line level 1 assessment and ticket', function () {",
+                  "  pm.expect(data.exercise.promptText).to.be.a('string').and.not.include('\\n');",
+                  "  pm.expect(data.assessmentTicket).to.be.a('string').that.includes('.');",
+                  "  pm.expect(data.tMs).to.be.a('number').and.above(0);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/curriculum/assessment/1" }
+        },
+        {
+          "name": "Reject tampered assessment ticket",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.collectionVariables.set('expectedStatus', '422');",
+                  "const text = pm.collectionVariables.get('assessmentPromptText');",
+                  "pm.collectionVariables.set('assessmentPayload', JSON.stringify({ level: 1, contentVersion: pm.collectionVariables.get('assessmentContentVersion'), assessmentTicket: 'tampered.ticket', durationMs: 20000, commitLog: [text], finalText: text }));"
+                ]
+              }
+            },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Rejects invalid ticket signature', function () { pm.expect(pm.response.json().error.code).to.eql('BAD_ASSESSMENT_TICKET'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{{assessmentPayload}}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/assessments"
+          }
+        },
+        {
+          "name": "Submit failing level 1 assessment (too slow -> 0 stars, keeps level 2 locked)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const text = pm.collectionVariables.get('assessmentPromptText');",
+                  "const tMs = Number(pm.collectionVariables.get('assessmentTMs'));",
+                  "const slowDuration = Math.max(tMs + 60000, 180000);",
+                  "pm.collectionVariables.set('assessmentPayload', JSON.stringify({ level: 1, contentVersion: pm.collectionVariables.get('assessmentContentVersion'), assessmentTicket: pm.collectionVariables.get('assessmentTicket'), durationMs: slowDuration, commitLog: [text], finalText: text }));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Slow attempt awards fewer than 2 stars', function () {",
+                  "  pm.expect(data.stars).to.be.below(2);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{{assessmentPayload}}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/assessments"
+          }
+        },
+        {
+          "name": "Verify level 2 remains locked after failing attempt",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '403');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Level 2 stays locked when stars < 2', function () { pm.expect(pm.response.json().error.code).to.eql('LEVEL_LOCKED'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/curriculum/assessment/2" }
+        },
+        {
+          "name": "Submit passing level 1 assessment (unlock level 2)",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const text = pm.collectionVariables.get('assessmentPromptText');",
+                  "const tMs = Number(pm.collectionVariables.get('assessmentTMs'));",
+                  "const durationMs = Math.max(5000, Math.floor(tMs * 0.55));",
+                  "pm.collectionVariables.set('assessmentPayload', JSON.stringify({ level: 1, contentVersion: pm.collectionVariables.get('assessmentContentVersion'), assessmentTicket: pm.collectionVariables.get('assessmentTicket'), durationMs: durationMs, commitLog: [text], finalText: text }));"
+                ]
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Awards >= 2 stars and returns errors array', function () {",
+                  "  pm.expect(data.stars).to.be.at.least(2);",
+                  "  pm.expect(data.errors).to.be.an('array');",
+                  "  pm.expect(data.conditions.kind).to.eql('assessment');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{{assessmentPayload}}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/assessments"
+          }
+        },
+        {
+          "name": "Verify level 2 assessment is now unlocked",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Level 2 unlocks after passing level 1 with >= 2 stars', function () {",
+                  "  pm.expect(data.exercise.promptText).to.be.a('string').that.is.not.empty;",
+                  "  pm.expect(data.assessmentTicket).to.be.a('string');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/curriculum/assessment/2" }
+        }
+      ]
+    },
+    {
+      "name": "04 - Practice & Weak Words",
+      "item": [
+        {
+          "name": "Submit custom text practice with an intentional typo",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Saves practice result and records typing error', function () {",
+                  "  pm.expect(data.id).to.be.a('string');",
+                  "  pm.expect(data.errorCount).to.be.at.least(1);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"mode\":\"CUSTOM_TEXT\",\"content\":\"luyện gõ tiếng việt\",\"durationMs\":8000,\"commitLog\":[\"luyện \",\"luyện gõ \",\"luyện gõ tieng \",\"luyện gõ tieng việt\"],\"finalText\":\"luyện gõ tieng việt\"}",
+              "options": { "raw": { "language": "json" } }
+            },
+            "url": "{{baseUrl}}/api/results/practice"
+          }
+        },
+        {
+          "name": "Get weak words list (with search filter)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns recorded weak word from practice', function () {",
+                  "  pm.expect(data.words).to.be.an('array').that.is.not.empty;",
+                  "  const found = data.words.find(function (w) { return w.word === 'tiếng'; });",
+                  "  pm.expect(found).to.be.an('object');",
+                  "  pm.collectionVariables.set('weakWord', found.word);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/practice/weakness?page=1&pageSize=30&q=ti%E1%BA%BFng" }
+        },
+        {
+          "name": "Hide weak word",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Marks weak word as hidden', function () { pm.expect(pm.response.json().hidden).to.eql(true); });"] } }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"words\":[\"{{weakWord}}\"],\"hidden\":true}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/practice/weakness"
+          }
+        },
+        {
+          "name": "Restore hidden weak word",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Restores weak word', function () { pm.expect(pm.response.json().restored).to.eql(true); });"] } }
+          ],
+          "request": {
+            "method": "PATCH",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"words\":[\"{{weakWord}}\"]}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/practice/weakness"
+          }
+        }
+      ]
+    },
+    {
+      "name": "05 - Speed Test & Games",
+      "item": [
+        {
+          "name": "Submit authenticated speed result (persisted)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Authenticated speed result is persisted', function () {",
+                  "  pm.expect(data.saved).to.eql(true);",
+                  "  pm.expect(data.id).to.be.a('string');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"testType\":\"TIMED_60\",\"textIds\":{{speedTextIds}},\"timeUp\":true,\"commitLog\":[]}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/speed"
+          }
+        },
+        {
+          "name": "Reject game score exceeding stage limit",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '400');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Rejects implausible game score', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"game\":\"TYPING_DEFENSE\",\"difficulty\":\"EASY\",\"stage\":1,\"accuracy\":100,\"score\":999999,\"won\":true}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/games"
+          }
+        },
+        {
+          "name": "Submit Typing Defense result",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Saves Typing Defense result', function () { pm.expect(pm.response.json().id).to.be.a('string'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"game\":\"TYPING_DEFENSE\",\"difficulty\":\"EASY\",\"stage\":1,\"accuracy\":96.5,\"score\":1250,\"won\":true}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/games"
+          }
+        },
+        {
+          "name": "Submit Typing Survival result",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Saves Typing Survival result', function () { pm.expect(pm.response.json().id).to.be.a('string'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"game\":\"TYPING_SURVIVAL\",\"difficulty\":\"NORMAL\",\"stage\":2,\"accuracy\":94.0,\"score\":2400,\"won\":true}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/results/games"
+          }
+        },
+        {
+          "name": "Get game history (filtered by Typing Defense)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns only Typing Defense runs', function () {",
+                  "  pm.expect(data.rows).to.be.an('array').with.lengthOf(1);",
+                  "  pm.expect(data.rows[0].gameType).to.eql('TYPING_DEFENSE');",
+                  "  pm.expect(data.rows[0].score).to.eql(1250);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/games/history?game=TYPING_DEFENSE" }
+        },
+        {
+          "name": "Get personalized game error words",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns words array and total count', function () {",
+                  "  pm.expect(data.words).to.be.an('array');",
+                  "  pm.expect(data.total).to.be.a('number');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/games/words" }
+        },
+        {
+          "name": "Get leaderboard (Typing Survival · Normal · Stage 2)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns ranked leaderboard for Typing Survival', function () {",
+                  "  pm.expect(data.rows).to.be.an('array').that.is.not.empty;",
+                  "  pm.expect(data.myRank).to.be.an('object');",
+                  "  pm.expect(data.myRank.score).to.eql(2400);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/leaderboard?gameType=TYPING_SURVIVAL&difficulty=NORMAL&level=2" }
+        },
+        {
+          "name": "Get aggregated leaderboard (ALL games · ALL stages)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Aggregates total record score across both games (1250 + 2400 = 3650)', function () {",
+                  "  pm.expect(data.myRank).to.be.an('object');",
+                  "  pm.expect(data.myRank.score).to.eql(3650);",
+                  "  pm.expect(data.myRank.stagesCleared).to.eql(2);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/leaderboard?gameType=ALL&difficulty=ALL&level=ALL" }
+        }
+      ]
+    },
+    {
+      "name": "06 - Stats, Speed History & PDF Export",
+      "item": [
+        {
+          "name": "Get stats (30d)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Aggregates exact counts across all 5 sources', function () {",
+                  "  pm.expect(data.exercises.attempts).to.eql(3);",
+                  "  pm.expect(data.exercises.bestWpm).to.be.above(0);",
+                  "  pm.expect(data.practice.attempts).to.eql(1);",
+                  "  pm.expect(data.speed.attempts).to.eql(1);",
+                  "  pm.expect(data.games.attempts).to.eql(2);",
+                  "  pm.expect(Object.keys(data.errors.byCode).length).to.be.at.least(1);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/stats?range=30d" }
+        },
+        {
+          "name": "Get recent activity",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns recent activity items with Vietnamese labels', function () {",
+                  "  pm.expect(data.items).to.be.an('array').that.is.not.empty;",
+                  "  pm.expect(data.items[0].detail).to.not.include('TIMED_');",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/stats?recent=1" }
+        },
+        {
+          "name": "Get speed-test history (page 1)",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "const data = pm.response.json();",
+                  "pm.test('Returns saved speed-test history rows', function () {",
+                  "  pm.expect(data.rows).to.be.an('array').with.lengthOf(1);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/stats/speed-history?range=30d&page=1" }
+        },
+        {
+          "name": "Reject invalid speed-test history page (page=0)",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '400');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns INVALID_PAGE', function () { pm.expect(pm.response.json().error.code).to.eql('INVALID_PAGE'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/stats/speed-history?range=30d&page=0" }
+        },
+        {
+          "name": "Export personal report as PDF",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Returns valid PDF binary with attachment header', function () {",
+                  "  pm.expect(pm.response.headers.get('Content-Type')).to.include('application/pdf');",
+                  "  pm.expect(pm.response.headers.get('Content-Disposition')).to.include('.pdf');",
+                  "  const text = pm.response.text();",
+                  "  pm.expect(text.slice(0, 5)).to.eql('%PDF-');",
+                  "  pm.expect(pm.response.responseSize).to.be.above(1000);",
+                  "});"
+                ]
+              }
+            }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/profile/export" }
+        }
+      ]
+    },
+    {
+      "name": "07 - Password, Logout & Account Cleanup",
+      "item": [
+        {
+          "name": "Reject password change with wrong current password",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '403');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Returns BAD_PASSWORD', function () { pm.expect(pm.response.json().error.code).to.eql('BAD_PASSWORD'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"currentPassword\":\"WrongOld1!\",\"newPassword\":\"{{newPassword}}\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/profile/password"
+          }
+        },
+        {
+          "name": "Change password (rotates session token)",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('passwordChangePayload', JSON.stringify({ currentPassword: pm.collectionVariables.get('password'), newPassword: pm.collectionVariables.get('newPassword') }));"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('password', pm.collectionVariables.get('newPassword'));", "pm.test('Password changed successfully', function () { pm.expect(pm.response.json().ok).to.eql(true); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{{passwordChangePayload}}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/profile/password"
+          }
+        },
+        {
+          "name": "Logout",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Logout returns ok=true', function () { pm.expect(pm.response.json().ok).to.eql(true); });"] } }
+          ],
+          "request": { "method": "POST", "header": [{ "key": "Origin", "value": "{{baseUrl}}" }], "url": "{{baseUrl}}/api/auth/logout" }
+        },
+        {
+          "name": "Verify session is cleared after logout",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '401');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Session cookie is no longer valid', function () { pm.expect(pm.response.json().error.code).to.eql('UNAUTHENTICATED'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/auth/me" }
+        },
+        {
+          "name": "Verify old password no longer works",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '401');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Old password is rejected', function () { pm.expect(pm.response.json().error.code).to.eql('BAD_CREDENTIALS'); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"{{email}}\",\"password\":\"{{oldPassword}}\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Login with updated password",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Logs in with new password', function () { pm.expect(pm.response.json().user.email).to.eql(pm.collectionVariables.get('email')); });"] } }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"email\":\"{{email}}\",\"password\":\"{{password}}\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/auth/login"
+          }
+        },
+        {
+          "name": "Delete disposable test account",
+          "event": [
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Account deletion returns ok=true', function () { pm.expect(pm.response.json().ok).to.eql(true); });"] } }
+          ],
+          "request": {
+            "method": "DELETE",
+            "header": [{ "key": "Content-Type", "value": "application/json" }, { "key": "Origin", "value": "{{baseUrl}}" }],
+            "body": { "mode": "raw", "raw": "{\"password\":\"{{password}}\"}", "options": { "raw": { "language": "json" } } },
+            "url": "{{baseUrl}}/api/profile"
+          }
+        },
+        {
+          "name": "Verify deleted account session is invalid",
+          "event": [
+            { "listen": "prerequest", "script": { "type": "text/javascript", "exec": ["pm.collectionVariables.set('expectedStatus', '401');"] } },
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Deleted account cannot access API', function () { pm.expect(pm.response.json().error.code).to.eql('UNAUTHENTICATED'); });"] } }
+          ],
+          "request": { "method": "GET", "url": "{{baseUrl}}/api/auth/me" }
+        }
+      ]
+    }
+  ]
+}

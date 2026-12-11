@@ -1,0 +1,273 @@
+[
+ {
+  "id": "C1-AS",
+  "title": "Tổng kết cấp 1",
+  "kind": "TEXT",
+  "promptText": "fjal; ghsd k;fa djsl g;ha fkls ;daj hgkf ls;d afhj ;gkd slfa j;hg kdaf ;slj hgaf dk;s jlah fg;d skja l;hf",
+  "locale": "vi-VN",
+  "allowedChars": " ;adfghjkls",
+  "difficulty": 1,
+  "objectives": [
+   "hàng cơ sở và phím cách"
+  ],
+  "estimatedCharacters": 105,
+  "contentVersion": "v2",
+  "contentHash": "5cffbf458598bc01f743f63c8afec62d9c193a6f1712953934748da24de89755",
+  "structured": true
+ },
+ {
+  "id": "C2-AS",
+  "title": "Tổng kết cấp 2",
+  "kind": "TEXT",
+  "promptText": "Me Huong moi thim Loan, di Nga, cha Thai den Ben Tre, Binh Dinh, Lao Cai, Phan Thiet, Cao Bang, Dak Lak, Bao Loc. Nhom nguoi hao huc, mung ro.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCDHLMNPTacdeghikmnortu",
+  "difficulty": 2,
+  "objectives": [
+   "ba hàng chữ cái và kỹ thuật Shift đối tay"
+  ],
+  "estimatedCharacters": 142,
+  "contentVersion": "v2",
+  "contentHash": "08917f3ae20306742494e3c0058901eaeca809a1f91d75d30251be5b85aea662"
+ },
+ {
+  "id": "C3-AS",
+  "title": "Tổng kết cấp 3",
+  "kind": "TEXT",
+  "promptText": "hoa sen nở rộ búp mơn mởn mặt đầm phảng lặng cò chao liệng sườn thoai thoải nhánh trúc bến đò trong vắt chòi tranh vách nứa võng kẽo kẹt trưa oi bức ruộng bậc thang bươm bướm lượn lờ lũy tre ngà giàn mướp trổ nụ",
+  "locale": "vi-VN",
+  "allowedChars": " abceghiklmnoprstuvyàáòõúđũơưảầậắặẹẽếệổộớờởợụứ",
+  "difficulty": 3,
+  "objectives": [
+   "bộ gõ tiếng Việt và gõ từ chuẩn"
+  ],
+  "estimatedCharacters": 211,
+  "contentVersion": "v2",
+  "contentHash": "bdfde108b98837a720a6773397e4b63f549bc1997abe0ccdfc12646125d27982"
+ },
+ {
+  "id": "C4-AS-V1",
+  "title": "Tổng kết cấp 4",
+  "kind": "TEXT",
+  "promptText": "Sáng thứ Bảy ngày 14/03/2026, đoàn học sinh khối 5 của Trường Tiểu học Bình Minh rời Quy Nhơn để lên Pleiku tham quan. Bầu trời trong xanh, gió núi mát rượi. Xe lăn bánh êm ru từ 06:15. Cô Thảo nhắc nhở: \"Các em nhớ thắt dây an toàn và giữ gìn vệ sinh chung!\" Bạn Lâm quay sang hỏi: \"Đoàn mình đi qua mấy con đèo vậy cô?\" Cô mỉm cười đáp: \"Hai con đèo lớn, trong đó đèo An Khê dài gần 12 km đấy.\" Quãng đường toàn tuyến khoảng 165 km; giữa chặng, xe dừng nghỉ 25 phút tại trạm dừng chân (mỗi nhóm được phát 12 chai nước suối và bánh ngọt). Trong ba lô của từng bạn đều có mũ rộng vành, áo khoác mỏng, sổ ghi chép, bút bi và khăn giấy. Tới nơi lúc 10:40, thầy Quang cùng bác Bình đón đoàn vào thăm Biển Hồ. Vé tham quan niêm yết 25.000 đồng, còn mã thẻ đoàn là DL-108; ai cần hỗ trợ xin gọi trực tiếp số 0269 382 415. Thật là một chuyến đi đáng nhớ!",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),-./012345689:;?ABCDHKLMNPQSTVXabcdeghiklmnopqrstuvxyàáâãèéêìòóôùúăĐđũơưạảấầậắặẻếềểệỉọỏốồổỗộớờởợủứừữự",
+  "difficulty": 4,
+  "objectives": [
+   "câu hoàn chỉnh, dấu câu chuẩn và hàng số"
+  ],
+  "estimatedCharacters": 848,
+  "contentVersion": "v2",
+  "contentHash": "4960dd66325c435616b39ba8f8d82ccdf06805fff07f2ca3f20e3000274f51a9"
+ },
+ {
+  "id": "C4-AS-V2",
+  "title": "Tổng kết cấp 4",
+  "kind": "TEXT",
+  "promptText": "Chiều chủ nhật ngày 22/03/2026, Nhà Văn hóa Thiếu nhi ở Mỹ Tho tổ chức ngày hội sáng tạo thủ công cho thiếu niên toàn thành phố. Hội trường rộng rãi, ánh sáng chan hòa. Ban tổ chức kê 40 chiếc bàn dài thành bốn dãy thẳng tắp. Chú Dũng hướng dẫn: \"Các cháu cứ mạnh dạn phối màu theo ý thích nhé!\" Bé Ngọc reo lên: \"Chú ơi, con làm lồng đèn giấy kính màu đỏ được không ạ?\" Chú gật đầu: \"Được quá đi chứ, bộ dụng cụ của con đã có đủ nan tre, hồ dán, kéo thủ công và dây cước rồi.\" Chương trình diễn ra từ 14:00 đến 17:30; mỗi gian hàng trưng bày khoảng 35 sản phẩm mẫu (kích thước trung bình 20 cm). Phí vật liệu chỉ 18.000 đồng mỗi túi, riêng trẻ em dưới 10 tuổi được tặng kèm hộp bút chì màu trị giá 30.000 đồng. Mã phiếu dự thi ghi rõ TC-409; phụ huynh có thể tra cứu lịch trao giải tại bảng tin sảnh chính hoặc liên hệ số 0273 387 629. Không khí buổi chiều rộn ràng tiếng cười!",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),-./0123456789:;?BCDHKMNPTVabcdeghiklmnopqrstuvyàáâãèéêìíòóôõúýăĐđũơưạảấầẩẫậắẳặẻếềểễệỉịọỏốồổỗộớờởợụủứừựỹ",
+  "difficulty": 4,
+  "objectives": [
+   "câu hoàn chỉnh, dấu câu chuẩn và hàng số"
+  ],
+  "estimatedCharacters": 878,
+  "contentVersion": "v2",
+  "contentHash": "95a1251bfad4843d72cddeab677cbe8601963178ffcb065f69ac5fdc02c57e99"
+ },
+ {
+  "id": "C4-AS-V3",
+  "title": "Tổng kết cấp 4",
+  "kind": "TEXT",
+  "promptText": "Sáng sớm ngày 09/04/2026, phiên chợ gốm ven sông tại Lái Thiêu đã tấp nập kẻ bán người mua. Nắng lên nhẹ, mùi đất nung thoang thoảng dọc bến thuyền. Ông Bảy lau từng chiếc bình hoa men xanh bóng loáng. Bà Tư bày la liệt chén đĩa, ấm trà, hũ muối, chậu cảnh và ống đựng đũa ngay trước hiên. Một vị khách từ Biên Hòa hỏi: \"Bộ ấm chén vẽ trúc này giá bao nhiêu hả ông?\" Ông Bảy vui vẻ trả lời: \"185.000 đồng một bộ; nếu cô lấy luôn 3 bộ thì tôi tính gọn 520.000 đồng.\" Khách hàng trầm trồ khen: \"Nước men mịn và sắc nét quá!\" Chợ mở cửa từ 05:30 tới 11:45 hằng ngày; những kiện hàng gửi đi xa đều được bọc rơm cẩn thận (mỗi thùng nặng tầm 14 kg). Xưởng Gốm Nam Bộ ghi mã lô xuất xưởng là GM-712, kèm phiếu bảo hành đổi mới trong 7 ngày. Du khách muốn đặt trước mẫu vẽ riêng có thể ghé quầy số 6 hoặc gọi số 0274 375 804. Ai ra về cũng ôm theo món đồ ưng ý!",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),-./0123456789:;?ABCDGHKLMNSTXabcdeghiklmnopqrstuvxyÔàáãèéêìíòóôùúýđĩũơưạảấầẩẫậắằặẹẻẽếềểệịọỏốồổỗộớờởợừửữự",
+  "difficulty": 4,
+  "objectives": [
+   "câu hoàn chỉnh, dấu câu chuẩn và hàng số"
+  ],
+  "estimatedCharacters": 853,
+  "contentVersion": "v2",
+  "contentHash": "9d5d96aef492197ef9e0cae639c3d9ecfb7b8f8d8180ee8084c2b11b608301cf"
+ },
+ {
+  "id": "C4-AS-V4",
+  "title": "Tổng kết cấp 4",
+  "kind": "TEXT",
+  "promptText": "Chiều thứ Sáu ngày 17/04/2026, sân vận động quận Hải Châu ở Đà Nẵng sôi động hẳn lên nhờ giải chạy tiếp sức học đường. Đường chạy đỏ thắm, cờ phướn bay phần phật trong gió biển. Trọng tài kiểm tra vạch xuất phát rất kỹ. Thầy Tuấn cầm loa dặn dò: \"Các vận động viên khởi động khớp cổ chân thật đều trước khi vào lượt!\" Bạn Khang hỏi nhỏ: \"Mỗi lượt chạy dài bao nhiêu mét vậy thầy?\" Thầy đáp gọn: \"Đúng 400 m; cả tổ bốn người hoàn thành trọn vòng 1.600 m sẽ bấm giờ chốt hạng.\" Giải đấu quy tụ 24 đội đến từ tám trường trung học; lượt chung kết khai mạc lúc 15:45 (dự kiến trao huy chương lúc 17:20). Ban hậu cần chuẩn bị sẵn khăn lạnh, chuối chín, bình điện giải, băng dán thể thao và túi chườm đá. Áo thi đấu đồng phục có giá 95.000 đồng, mang số báo danh dạng TT-205. Khán giả cần nhận sơ đồ khán đài xin gặp tổ trực cổng số 3 hoặc gọi 0236 384 519. Tiếng cổ vũ vang dội khắp bốn khán đài!",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),-./0123456789:;?BCGHKMNSTabcdghiklmnopqrstuvxyÁàáâéêìíòóôúăĐđũơưạảấầẩậắẳẵặẽếềểệịọỏốồổỗộớờởợụứừựỹ",
+  "difficulty": 4,
+  "objectives": [
+   "câu hoàn chỉnh, dấu câu chuẩn và hàng số"
+  ],
+  "estimatedCharacters": 890,
+  "contentVersion": "v2",
+  "contentHash": "46746e5775be64a3bbc9ab0bf98b68f0d92c96eaeba6e32906fc4baf43318c7d"
+ },
+ {
+  "id": "C4-AS-V5",
+  "title": "Tổng kết cấp 4",
+  "kind": "TEXT",
+  "promptText": "Sáng cuối tuần ngày 26/04/2026, câu lạc bộ Yêu Cây Xanh ở Buôn Ma Thuột phát động buổi trồng cây bóng mát dọc tuyến đường mới. Đất bazan ẩm mềm, bầu không khí cao nguyên trong lành dễ chịu. Chị Hạnh phân phát cuốc xẻng cho từng tổ. Anh Việt nhắc lớn: \"Mọi người đào hố sâu đúng 45 cm để rễ cây bám chắc nhé!\" Bạn Tùng thắc mắc: \"Trồng xong thì mình tưới ngay bao nhiêu lít nước ạ?\" Chị Hạnh giải thích: \"Mỗi gốc tưới khoảng 5 lít, rồi cắm ba cọc tre buộc dây mềm giữ thân khỏi nghiêng.\" Tổng cộng 180 cây sao đen và muồng hoàng yến đã được xuống giống từ 06:20 đến 10:15; mỗi tổ phụ trách một đoạn dài 250 m (có biển đánh số rõ ràng). Quỹ mua cây giống hết 2.700.000 đồng, tương đương 15.000 đồng một bầu cây khỏe mạnh. Mã khu vực chăm sóc ký hiệu CX-318; tình nguyện viên đăng ký đợt tưới tháng 5 vui lòng gọi số 0262 381 736. Hàng cây non hứa hẹn tỏa bóng mát lâu dài!",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),-./012345678:;?ABCHMQSTVXYabcdeghiklmnoprstuvxyzàáâãéêìíòóôõùúýăĐđơưạảấầẩắẹẻếềểễệịọỏốồổỗộớờởợụứừữựỹ",
+  "difficulty": 4,
+  "objectives": [
+   "câu hoàn chỉnh, dấu câu chuẩn và hàng số"
+  ],
+  "estimatedCharacters": 870,
+  "contentVersion": "v2",
+  "contentHash": "02e71759ba14cc329d370381e95b64056d1c46c04f5faaa83c4004c0f370bf9c"
+ },
+ {
+  "id": "C5-AS-V1",
+  "title": "Tổng kết cấp 5",
+  "kind": "TEXT",
+  "promptText": "THÔNG BÁO KẾ HOẠCH DÃ NGOẠI KHỐI 10\nKính gửi toàn thể học sinh và phụ huynh khối 10,\n\nNhằm giúp các em thư giãn sau kỳ kiểm tra giữa học kỳ hai, nhà trường tổ chức chuyến tham quan học tập tại Vườn Quốc gia Cúc Phương vào thứ Bảy ngày 09/05/2026. Thời tiết đầu hạ thường có nắng dịu buổi sáng và mưa rào nhẹ về chiều, vì vậy học sinh cần mang sẵn trang phục gọn nhẹ.\n\n1. Thời gian và lịch trình di chuyển:\n- 06:00: Tập trung điểm danh tại sân cờ theo từng chi đoàn.\n- 06:30: Lên xe khách khởi hành từ cổng chính, quãng đường dài khoảng 120 km.\n- 09:00: Thăm trung tâm cứu hộ linh trưởng và nghe thuyết minh hệ sinh thái rừng.\n- 11:45: Nghỉ trưa, dùng cơm hộp và sinh hoạt trò chơi tập thể.\n- 14:00: Đi bộ dọc tuyến đường mòn thăm cây chò ngàn năm.\n- 16:15: Kiểm tra quân số, thu gom rác sạch sẽ và lên xe trở về trường.\n\n2. Hành trang bắt buộc mang theo:\n- Giày thể thao đế bám tốt, mũ lưỡi trai và áo mưa gấp gọn.\n- 2 chai nước lọc (tổng dung tích 1 lít), khăn mặt cùng thuốc chống côn trùng.\n- Sổ tay nhỏ và bút chì để ghi chép bài thu hoạch thực tế.\n\n3. Kinh phí và hướng dẫn đăng ký:\nMức đóng góp trọn gói là 210.000 đồng mỗi học sinh, bao gồm tiền xe khứ hồi, vé vào cổng và bữa ăn trưa. Riêng học sinh thuộc diện chính sách được nhà trường hỗ trợ giảm 60.000 đồng.\n\nLưu ý quan trọng: Các em tuyệt đối không tách khỏi đội hình, không bẻ cành hay cho động vật hoang dã ăn thức ăn lạ. Phụ huynh cần trao đổi thêm về thực đơn hoặc sức khỏe của con em vui lòng nộp phiếu tại văn phòng Đoàn trường trước 16:30 ngày 06/05/2026 hoặc gọi cô phụ trách số 0914 228 510.\n\nTrân trọng thông báo!\nBan tổ chức hoạt động ngoại khóa",
+  "locale": "vi-VN",
+  "allowedChars": "\n !(),-./012345689:BCDGHIKLMNOPQRSTVabcdeghiklmnopqrstuvxyÁÃÔàáâãéêìíòóôùúýăĐđũơưẠạảấầẫậắằẵặẹẻẽẾếềểệỉịọỏỐốồổỗộớờởỡợụủứừửữựỳ",
+  "difficulty": 5,
+  "objectives": [
+   "đoạn văn, bố cục nhiều dòng và văn bản ứng dụng"
+  ],
+  "estimatedCharacters": 1620,
+  "contentVersion": "v2",
+  "contentHash": "f2fa6d9807dcb6185f3ca44edaf6b2f2d16c900c3b68fe084c1c938e7c83d075"
+ },
+ {
+  "id": "C5-AS-V2",
+  "title": "Tổng kết cấp 5",
+  "kind": "TEXT",
+  "promptText": "THƯ MỜI THAM DỰ NGÀY HỘI KHOA HỌC TRẺ\nThân gửi các thầy cô giáo cùng các bạn đội viên Trường THCS Nguyễn Trường Tộ,\n\nVới mong muốn khơi dậy niềm say mê tìm tòi và sáng tạo kỹ thuật trong lứa tuổi học đường, Câu lạc bộ Sáng tạo Trẻ trân trọng kính mời mọi người tới tham dự triển lãm mô hình ứng dụng năm 2026. Sự kiện mở cửa từ 07:30 đến 11:30 vào chủ nhật ngày 17/05/2026 tại nhà đa năng tầng một.\n\nNội dung chương trình gồm bốn khu vực trải nghiệm chính:\n- Gian số 1: Trưng bày 15 mô hình máy lọc nước mini làm từ cát thạch anh, than hoạt tính và sỏi cuội.\n- Gian số 2: Trình diễn xe chạy bằng năng lượng ánh sáng do học sinh lớp 8 thiết kế.\n- Gian số 3: Góc thí nghiệm vui về áp suất không khí, sức căng mặt nước và nam châm điện.\n- Gian số 4: Bàn trao đổi sách khoa học phổ thông cũ giữa các lớp.\n\nQuy trình tham gia bình chọn mô hình ấn tượng:\n1. Nhận phiếu chấm điểm màu xanh tại bàn lễ tân ngay cửa vào.\n2. Tham quan lần lượt bốn gian trưng bày và nghe nhóm tác giả trình bày trong 3 phút.\n3. Ghi rõ mã số của hai sản phẩm yêu thích nhất rồi bỏ phiếu vào thùng gỗ đặt giữa sân khấu.\n\nGhi chú hậu cần cho các nhóm dự thi:\nTổ kỹ thuật do bạn Hoàng phụ trách bố trí ổ điện an toàn; tổ truyền thông do bạn Trâm phụ trách quay tư liệu và dẫn chương trình. Kinh phí in bảng tên cùng vật tư trưng bày dự kiến hết 450.000 đồng, trích từ quỹ khuyến học của trường.\n\nKính mong quý thầy cô và các bạn học sinh đến dự đông đủ, cổ vũ tinh thần cho các tác giả nhí. Thắc mắc liên quan kích thước bàn bày mẫu xin liên hệ thầy cố vấn qua số điện thoại 0983 412 609 trước tối thứ Năm.\n\nHẹn gặp lại mọi người tại ngày hội!\nChủ nhiệm Câu lạc bộ Sáng tạo Trẻ",
+  "locale": "vi-VN",
+  "allowedChars": "\n !,-./0123456789:;ABCDGHIKMNOQRSTVYabcdeghiklmnopqrstuvxyÀàáâãêìíòóôõùúýăđũơƯưạảấầẩẫậắằặẹẺẻếềểễệỌọỏốồổỗỘộớỜờởợụủứừửữỰựỹ",
+  "difficulty": 5,
+  "objectives": [
+   "đoạn văn, bố cục nhiều dòng và văn bản ứng dụng"
+  ],
+  "estimatedCharacters": 1645,
+  "contentVersion": "v2",
+  "contentHash": "dd1a46273b21ceb4894f2123a12b2a983fc26e9750a9b8df58aebd91ab9001e8"
+ },
+ {
+  "id": "C5-AS-V3",
+  "title": "Tổng kết cấp 5",
+  "kind": "TEXT",
+  "promptText": "BIÊN BẢN HỌP TỔ DÂN PHỐ SỐ 14\nThời gian: 19:00 ngày 12/05/2026\nĐịa điểm: Nhà sinh hoạt cộng đồng khu phố Tân Lập\nThành phần: 32 đại diện hộ gia đình cùng ban điều hành khu phố\n\n1. Đánh giá tình hình vệ sinh và an ninh tháng tư:\nTrong tháng vừa qua, tuyến ngõ chính đã được lắp thêm 8 bóng đèn chiếu sáng tiết kiệm điện, giúp bà con đi lại buổi tối an toàn hơn. Tuy nhiên, khu vực góc ngã ba gần trạm biến áp vẫn còn tình trạng để túi rác quá giờ quy định, gây mất mỹ quan chung.\n\n2. Kế hoạch chỉnh trang khu phố trong tháng năm:\n- Chủ nhật ngày 24/05/2026, toàn khu phố tổ chức tổng vệ sinh khơi thông cống rãnh bắt đầu lúc 06:30 tới 09:00.\n- Trồng mới 20 chậu hoa giấy dọc hàng rào nhà sinh hoạt cộng đồng.\n- Thay thế hai bảng tin cũ bằng khung kính chống thấm có kích thước rộng 150 cm và cao 100 cm.\n\n3. Phân công nhiệm vụ và dự trù đóng góp:\n- Bác Mạnh liên hệ xưởng cơ khí đặt làm khung bảng tin với chi phí 1.350.000 đồng.\n- Cô Hằng mua cây giống, đất sạch và phân bón hữu cơ hết 640.000 đồng.\n- Anh Sơn kiểm tra lại hệ thống loa phát thanh và lập danh sách hộ tham gia trực cổng.\nMỗi gia đình tự nguyện đóng góp 50.000 đồng vào quỹ cải tạo chung; hộ có người cao tuổi neo đơn được miễn toàn bộ khoản này.\n\n4. Ý kiến đóng góp của cư dân:\nBà Lộc đề nghị xe thu gom rác bấm chuông báo trước 10 phút để các hộ trong ngõ sâu kịp mang rác ra điểm tập kết. Đề xuất đã được đa số thành viên tán thành và đưa vào kiến nghị gửi công ty môi trường.\n\nCuộc họp kết thúc lúc 20:45 cùng ngày. Biên bản được đọc lại công khai và lưu hồ sơ tại tủ trực nhà văn hóa; bà con cần xem bản sao vui lòng liên hệ số 0905 718 234.\n\nThư ký ghi chép\nNguyễn Văn Tín",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,-./0123456789:;ABCDHIKLMNPSTVabcdeghiklmnopqrstuvxyÂÊÝàáâãèéêìíòóôõùúýăĐđũơưạẢảấầẫậắằặếềểễệỉịỌọỐốồỔổỗộớờởợụủứừửữựỹ",
+  "difficulty": 5,
+  "objectives": [
+   "đoạn văn, bố cục nhiều dòng và văn bản ứng dụng"
+  ],
+  "estimatedCharacters": 1643,
+  "contentVersion": "v2",
+  "contentHash": "10c58dbaf2f56f13b6d58e1454a7c95cbc45a912e08c23f3e034359a906eddf4"
+ },
+ {
+  "id": "C5-AS-V4",
+  "title": "Tổng kết cấp 5",
+  "kind": "TEXT",
+  "promptText": "HƯỚNG DẪN CHĂM SÓC VƯỜN RAU SẠCH TẠI BAN CÔNG\nTài liệu phổ biến của Nhóm Nông nghiệp Đô thị Hà Nội\n\nTự trồng vài khay rau xanh ngay tại khoảng ban công nhỏ không chỉ cung cấp nguồn thực phẩm tươi ngon cho bữa cơm gia đình, mà còn mang lại góc thư giãn xanh mát sau giờ làm việc căng thẳng. Để vườn rau phát triển khỏe mạnh, người mới bắt đầu nên áp dụng đúng quy trình bốn bước dưới đây.\n\nBước 1: Chọn vị trí và chuẩn bị giá thể trồng\nĐặt khay nhựa ở nơi đón được ít nhất 4 giờ nắng trực tiếp mỗi ngày. Trộn hỗn hợp đất thịt nhẹ, phân trùn quế và xơ dừa theo tỷ lệ 5 phần đất, 3 phần phân, 2 phần xơ dừa để rễ cây luôn tơi xốp và thoát nước nhanh.\n\nBước 2: Lựa chọn giống rau phù hợp theo mùa\n- Mùa mát: Ưu tiên rau cải ngọt, xà lách xoăn, rau mùi và hành lá vì nảy mầm nhanh sau 3 ngày.\n- Mùa nóng: Chọn rau muống, mồng tơi, rau dền đỏ hoặc húng quế chịu nắng tốt.\n\nBước 3: Gieo hạt và điều chỉnh lịch tưới\nNgâm hạt giống trong nước ấm khoảng 4 giờ trước khi gieo đều lên mặt khay. Phủ một lớp đất mỏng dày 1 cm rồi dùng bình phun sương tưới ẩm hai lần vào 06:30 sáng và 17:00 chiều. Tuyệt đối không tưới nước lạnh giữa trưa nắng gắt vì dễ làm héo lá non.\n\nBước 4: Thu hoạch và cải tạo đất sau mỗi lứa\nSau 25 đến 30 ngày chăm sóc, cắt rau cách gốc 3 cm vào buổi sáng sớm để giữ trọn độ giòn ngọt. Chi phí đầu tư ban đầu cho 6 khay nhựa, 2 bao đất sạch nặng 20 kg và hạt giống chỉ khoảng 380.000 đồng.\n\nMẹo nhỏ: Hãy phơi đất dưới nắng to 2 ngày rồi bổ sung thêm phân hữu cơ trước khi gieo vụ mới. Gia đình muốn nhận thêm cẩm nang trồng cây gia vị vui lòng ghé tiệm hạt giống số 48 đường Láng hoặc gọi 0962 504 188.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,-.0123456789:ABCDGHILMNPRSTUVabcdeghiklmnopqrstuvxyÓÔàáâãéêìíòóôùúĂăĐđơƯưẠạảấầẩẪậắẳặẹếềểễệỉịọỏốồổỗộỚớỜờởợụủứừữựỷ",
+  "difficulty": 5,
+  "objectives": [
+   "đoạn văn, bố cục nhiều dòng và văn bản ứng dụng"
+  ],
+  "estimatedCharacters": 1614,
+  "contentVersion": "v2",
+  "contentHash": "6e194cfe7d3004273451f7a817ba34aa665dea501bcc6eb40be70201e714d969"
+ },
+ {
+  "id": "C5-AS-V5",
+  "title": "Tổng kết cấp 5",
+  "kind": "TEXT",
+  "promptText": "BÁO CÁO TỔNG KẾT TỦ SÁCH CỘNG ĐỒNG QUÝ HAI\nBộ phận biên soạn: Ban Điều hành Tủ sách Ánh Sao\nThời điểm thống kê: 30/06/2026\n\nKính gửi lãnh đạo phường cùng các nhà hảo tâm,\nSau ba tháng đi vào hoạt động tại khuôn viên công viên hồ điều hòa, Tủ sách Ánh Sao đã trở thành điểm dừng chân quen thuộc của đông đảo bạn đọc nhỏ tuổi và người cao tuổi trong khu vực. Nhóm điều hành xin trình bày vắn tắt kết quả đạt được trong quý hai vừa qua.\n\n1. Số lượng đầu sách và lượt mượn đọc:\n- Tổng số sách hiện có: 1.480 cuốn, tăng thêm 320 cuốn so với cuối tháng ba nhờ nguồn quyên góp của 18 hộ gia đình.\n- Phân nhóm nổi bật gồm truyện thiếu nhi (540 cuốn), sách kỹ năng sống (310 cuốn), văn học Việt Nam (420 cuốn) và sách phổ biến kiến thức (210 cuốn).\n- Trung bình mỗi tuần tủ sách phục vụ khoảng 260 lượt đọc tại chỗ và 95 lượt mượn mang về nhà.\n\n2. Các buổi sinh hoạt chuyên đề đã tổ chức:\n- Ngày 19/04: Buổi kể chuyện sách lịch sử thu hút 65 em học sinh tiểu học tham dự.\n- Ngày 24/05: Phiên đổi sách cũ lấy cây sen đá giúp luân chuyển gần 190 đầu sách hay.\n- Ngày 14/06: Tọa đàm hướng dẫn phương pháp ghi chép tóm tắt sau khi đọc xong một tác phẩm dài.\n\n3. Tình hình thu chi và bảo quản:\nTổng kinh phí mua kệ gỗ mới, bọc bìa ni lông chống ẩm và in thẻ bạn đọc hết 2.850.000 đồng, hoàn toàn từ nguồn đóng góp xã hội hóa. Quỹ dự phòng còn lại là 1.150.000 đồng sẽ dành để mua thêm bàn ghế thấp cho khu vực thiếu nhi.\n\nTrong quý ba tới, tủ sách dự kiến mở thêm khung giờ tối thứ Bảy từ 19:00 đến 21:00. Quý độc giả muốn tặng sách cũ còn nguyên vẹn xin gửi tại quầy trực cổng công viên hoặc gọi anh Minh số 0938 614 922.\n\nXin chân thành tri ân tấm lòng ủng hộ của quý vị!\nĐại diện Ban Điều hành",
+  "locale": "vi-VN",
+  "allowedChars": "\n !(),-./012345689:ABCGHIKMNOPQSTUVXabcdeghiklmnopqrstuvxyÁÝàáâãéêìíòóôùúýăĐđũơưạảấầẩẫậắặẹẻẽẾếềểệịọỏốỒồỔổỗỘộớờởợụỦủứừửựỹ",
+  "difficulty": 5,
+  "objectives": [
+   "đoạn văn, bố cục nhiều dòng và văn bản ứng dụng"
+  ],
+  "estimatedCharacters": 1682,
+  "contentVersion": "v2",
+  "contentHash": "d7d83e6a141db73b9f5ad0eaf1ea4a903e63e46b8a646fc6c2fdfcb8d07e4643"
+ },
+ {
+  "id": "C6-AS-V1",
+  "title": "Tổng kết cấp 6",
+  "kind": "TEXT",
+  "promptText": "[Hồ sơ #DA01] Chiều cuối thu, sương bảng lảng trôi ngang mặt đầm sen ngoại ô, nơi tiếng chuông gió bằng gốm khẽ leng keng dưới mái hiên rêu phủ. Trong gian phòng trưng bày sáng sủa, những bức ảnh chụp đời sống làng nghề vùng Bắc Bộ được treo ngay ngắn theo từng chặng thời gian. Có người dừng thật lâu trước khung ảnh lò gạch cũ bên sông Đuống, có bạn trẻ chăm chú ghi chép từng chi tiết ánh sáng vào cuốn sổ da nhỏ. Không gian tĩnh mịch nhưng ấm cúng khiến ai ghé qua cũng thong thả dạo bước để cảm nhận nhịp sống hiền hòa của quê hương.\n\nTheo Quyết định số 42/QĐ-VH của Ban Di sản & Bảo tồn, triển lãm ảnh nghệ thuật \"Sắc màu Quê Việt\" mở cửa từ 08:30 đến 17:00 ngày 23/11/2026 tại Nhà Triển lãm trung tâm, Hà Nội. Ba giám tuyển gồm ông Trịnh Quốc Khánh, bà Đỗ Thanh Nhàn và họa sĩ Vũ Hoài Nam trực tiếp dẫn chuyện cho 90 lượt khách mỗi buổi. Kinh phí in tập ảnh kỷ niệm gồm 65.000đ * 40 = 2.600.000đ và hộp gỗ bảo quản (+300.000đ), tổng tròn 2.900.000đ; riêng sinh viên ngành mỹ thuật được giảm 25% khi xuất trình thẻ. Bạn Minh Châu thắc mắc: \"Ảnh tráng rọi thủ công có giữ màu lâu không ạ?\" Ông Khánh mỉm cười đáp: \"Nếu bảo quản nơi khô thoáng thì bền hàng chục năm đấy cháu.\"\n\nQuy định đăng ký tham quan theo đoàn: trưởng nhóm kê khai {Tên đơn vị}, {Số lượng khách} trong tệp dang_ky_trien_lam_2026 rồi gửi về hộp thư disan_hn@baoton.vn trước 48 giờ (máy lẻ tiếp nhận: 0243 825 419).\n\nMỗi tấm ảnh lưu giữ một lát cắt thời gian quý giá. Khi bước ra khỏi phòng trưng bày giữa làn gió heo may se lạnh, nhiều du khách vẫn ngoái nhìn lại như muốn mang theo trọn vẹn vẻ đẹp mộc mạc ấy về phố thị.",
+  "locale": "vi-VN",
+  "allowedChars": "\n \"#%&()*+,-./0123456789:;=?@ABCDHKMNQSTV[]_abcdeghiklmnopqrstuvxy{}ÔàáâãéêìíòóôùúýăĐđĩũơưạẢảấầẫậắằặẹẻẽếềểệỉịọỏốồổỗộớờởợụủứừửữựỷỹ",
+  "difficulty": 6,
+  "objectives": [
+   "toàn bàn phím: ký hiệu khó, nhịp độ và sức bền"
+  ],
+  "estimatedCharacters": 1595,
+  "contentVersion": "v2",
+  "contentHash": "d319cdd842dff8599bc07d3cbd5806f14aeb182873536121d2cbb2bd85e8a1ac"
+ },
+ {
+  "id": "C6-AS-V2",
+  "title": "Tổng kết cấp 6",
+  "kind": "TEXT",
+  "promptText": "[Hồ sơ #NN02] Rạng sáng trên cao nguyên Mộc Châu, những đồi chè xanh mướt uốn lượn như dải lụa mềm dưới màn mây trắng đục. Từng nhóm công nhân đeo gùi mây bước thoăn thoắt giữa các luống cây còn đẫm sương đêm, đôi tay khéo léo hái đúng phần búp một tôm hai lá. Tiếng cười nói rộn ràng hòa cùng tiếng chim hót từ rặng đào ven sườn đồi tạo nên bản nhạc sớm mai đầy sức sống. Khi mặt trời ló rạng sau đỉnh núi, cả nông trường bừng sáng trong sắc vàng mật ong dịu nhẹ.\n\nCăn cứ Phiếu xuất số 76/PX-NN của Hợp tác xã Nông sản & Chế biến Thảo Nguyên, đợt thu hoạch ngày 21/10/2026 tại Sơn La đạt sản lượng 480 kg chè tươi loại đặc biệt. Tổ kiểm định gồm chị Lò Thị Hương, anh Bùi Tiến Dũng và kỹ sư Ngô Minh Tuấn hoàn tất phân loại lúc 10:15. Đơn giao 12 thùng chè sao khô tính 190.000đ * 12 = 2.280.000đ, thêm cước đóng gói hút chân không +120.000đ nên đạt 2.400.000đ; khách đặt định kỳ hưởng mức chiết khấu 15% tổng đơn. Một thương lái hỏi: \"Mẻ chè đầu vụ này hương cốm có đậm không chị?\" Chị Hương đáp: \"Đậm vị lắm, pha tới tuần nước thứ ba vẫn thơm ngọt hậu.\"\n\nThủ tục đặt mua sỉ: đối tác điền mẫu {Họ tên người nhận}, {Địa chỉ giao hàng} vào tệp don_hang_che_moc_chau rồi gửi qua địa chỉ nongsan_sl@thaonguyen.vn, đường dây nóng 0212 386 742 sẵn sàng hỗ trợ.\n\nMùa sương muối vùng cao đôi khi gây trở ngại cho việc sao sấy truyền thống, nhưng nhờ xưởng mới đầu tư lò điện điều nhiệt chuẩn xác nên chất lượng từng mẻ chè luôn đồng đều quanh năm.",
+  "locale": "vi-VN",
+  "allowedChars": "\n \"#%&*+,-./0123456789:;=?@BCDHKLMNPRSTX[]_abcdeghiklmnopqrstuvxy{}àáâãèéêíòóôùúăĐđũơưạảấầẩẫậắẵặẹẻếềểệỉịọỏốồổỗộớờởợụủứừửữỳỹ",
+  "difficulty": 6,
+  "objectives": [
+   "toàn bàn phím: ký hiệu khó, nhịp độ và sức bền"
+  ],
+  "estimatedCharacters": 1441,
+  "contentVersion": "v2",
+  "contentHash": "6088d80a633556b0ad6d6834797023ccb26b5bb0951732332686cd9a185c9deb"
+ },
+ {
+  "id": "C6-AS-V3",
+  "title": "Tổng kết cấp 6",
+  "kind": "TEXT",
+  "promptText": "[Hồ sơ #YT03] Sáng thứ Năm, phòng khám lưu động dựng ngay sân đình xã ven biển đã đón hàng chục cụ ông cụ bà tới đo huyết áp và kiểm tra thị lực. Dưới tán đa cổ thụ tỏa bóng mát rượi, các y bác sĩ trẻ ân cần hỏi han từng thói quen ăn uống, giấc ngủ rồi giải thích rõ ràng cách dùng thuốc an toàn. Một cụ bà ngoài tám mươi nắm chặt tay cô điều dưỡng, giọng run run xúc động vì đã lâu lắm rồi mới có đoàn thầy thuốc về tận xóm chài thăm khám miễn phí.\n\nThực hiện Phương án số 53/PA-YT của Đội Thầy thuốc Trẻ & Cộng đồng tỉnh Quảng Ngãi, chiến dịch chăm sóc sức khỏe diễn ra lúc 07:00 tới 16:00 ngày 05/12/2026 với sự tham gia của bác sĩ Lê Văn Hiếu, dược sĩ Phạm Hồng Ánh cùng 14 tình nguyện viên. Toàn đợt phát 180 phần thuốc bổ cơ bản (50.000đ * 180 = 9.000.000đ), dự trù thêm +500.000đ in sổ theo dõi nên tổng nguồn chi là 9.500.000đ, trong đó 60% kinh phí do doanh nghiệp địa phương tài trợ. Ông Năm hỏi: \"Tôi uống viên bổ mắt sau bữa ăn tối có được không bác sĩ?\" Bác sĩ Hiếu dặn: \"Rất tốt ạ, nhưng cụ nhớ uống thêm một cốc nước ấm nhé.\"\n\nQuy trình tổng hợp hồ sơ khám: tổ nhập liệu điền đủ {Mã bệnh nhân}, {Ghi chú chỉ số} vào tệp so_kham_cong_dong_q4, gửi thẳng tới yte_qng@congdong.org.vn và xác nhận qua tổng đài 0255 382 930.\n\nChiều muộn, khi chuyến xe y tế rời bến phà trở về trung tâm tỉnh, ánh hoàng hôn nhuộm đỏ mặt biển lặng sóng. Niềm vui hiện rõ trên khuôn mặt mệt nhoài nhưng rạng rỡ của cả đoàn tình nguyện.",
+  "locale": "vi-VN",
+  "allowedChars": "\n \"#%&()*+,-./0123456789:=?@ABCDGHLMNPQRSTVY[]_abcdeghiklmnopqrstuvxy{}ÁÔàáâãéêìíòóôõùúăĐđĩơưạảấầậắẳặẻếềểễệỉịọỏốồổộớờởỡợụủứừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "toàn bàn phím: ký hiệu khó, nhịp độ và sức bền"
+  ],
+  "estimatedCharacters": 1424,
+  "contentVersion": "v2",
+  "contentHash": "f8077294dbbdf34212b2022c9664bcda4b651f820d083b65b7967ac871973436"
+ },
+ {
+  "id": "C6-AS-V4",
+  "title": "Tổng kết cấp 6",
+  "kind": "TEXT",
+  "promptText": "[Hồ sơ #CN04] Trong xưởng thực hành kỹ thuật của trường cao đẳng nghề, tiếng máy cắt gọt kim loại và mùi gỗ thông mới xẻ hòa quyện tạo nên bầu không khí lao động hăng say. Từng nhóm sinh viên năm cuối cúi đầu kiểm tra bản vẽ mạch điện tự động tưới cây, cẩn thận siết từng con ốc nhỏ rồi chạy thử cảm biến độ ẩm ngay trên chậu đất mẫu. Khi chiếc van nước bật mở đúng ngưỡng cài đặt, cả nhóm reo lên mừng rỡ rồi vội vàng ghi thông số thực nghiệm vào sổ nhật ký dự án.\n\nDựa theo Điều khoản số 91/ĐK-KT của Hội đồng Đánh giá & Nghiệm thu, buổi bảo vệ đồ án tốt nghiệp khai mạc lúc 08:15 ngày 16/12/2026 tại cơ sở Cần Thơ với 36 sản phẩm ứng dụng. Ba giảng viên chấm phản biện gồm thầy Dương Công Thành, cô Huỳnh Ngọc Mai và kỹ sư Võ Tấn Phát. Quỹ hỗ trợ linh kiện cho 8 nhóm tiêu biểu gồm 350.000đ * 8 = 2.800.000đ cùng mục in áp phích +400.000đ, tổng cộng 3.200.000đ; các sản phẩm đạt điểm xuất sắc có cơ hội nhận học bổng trị giá 50% học phí kỳ cuối. Bạn Quốc Bảo hỏi: \"Nhóm em có được trình chiếu đoạn quay thử nghiệm thực tế không thầy?\" Thầy Thành đáp: \"Hoàn toàn được, miễn là gói gọn trong vòng 7 phút.\"\n\nHướng dẫn nộp hồ sơ nghiệm thu: sinh viên hoàn thiện các trường {Tên đề tài}, {Nhóm thực hiện} trong tệp ho_so_do_an_2026, đính kèm thư gửi về kythuat_ct@caodang.edu.vn (số văn phòng khoa: 0292 383 651).\n\nDù trải qua nhiều đêm thức trắng sửa lỗi mạch điều khiển, mỗi sinh viên đều trưởng thành rõ rệt nhờ rèn được tác phong kỷ luật và tinh thần làm việc nhóm bền bỉ.",
+  "locale": "vi-VN",
+  "allowedChars": "\n \"#%&()*+,-./0123456789:;=?@BCDHKMNPQTV[]_abcdeghiklmnopqrstuvxy{}àáâèêìíòóôõùúýăĐđơưạảấầẩẫậắẳặẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửựỳỷỹ",
+  "difficulty": 6,
+  "objectives": [
+   "toàn bàn phím: ký hiệu khó, nhịp độ và sức bền"
+  ],
+  "estimatedCharacters": 1474,
+  "contentVersion": "v2",
+  "contentHash": "39bc9c9e1e6443b9142182d33e7e7e1be1a23c9cd9fba078993fe771a0c25279"
+ },
+ {
+  "id": "C6-AS-V5",
+  "title": "Tổng kết cấp 6",
+  "kind": "TEXT",
+  "promptText": "[Hồ sơ #MT05] Buổi sớm mùa nước nổi ở vùng Đồng Tháp Mười, mặt ruộng mênh mông phản chiếu nền trời xanh biếc cùng từng đàn cò trắng chao nghiêng tìm mồi. Trên chiếc xuồng gỗ nhỏ lướt nhẹ qua rừng tràm bát ngát, các cán bộ kiểm lâm cẩn thận kiểm tra mật độ cây tái sinh và đo độ trong của dòng kênh nội đồng. Hương hoa tràm dịu ngọt lan tỏa khắp không gian yên ả, thỉnh thoảng chỉ vang lên tiếng mái chèo khua nước đều nhịp và tiếng cá quẫy đuôi dưới đám bông súng tím.\n\nTheo Chương trình số 64/CT-MT của Trung tâm Sinh thái & Bảo vệ Rừng, đợt khảo sát thực địa bắt đầu từ 06:45 đến 15:30 ngày 11/11/2026 tại khu bảo tồn đất ngập nước. Đoàn chuyên môn do ông Phan Thế Vinh, bà Tạ Mỹ Linh và anh Trần Hữu Nghĩa dẫn đầu đã đặt 24 trạm đo chất lượng nước dọc tuyến kênh chính. Ngân sách sắm bộ dụng cụ lấy mẫu là 175.000đ * 24 = 4.200.000đ; phần thuê xuồng máy chiếm +800.000đ, nâng tổng mức chi lên 5.000.000đ. Số liệu thực tế ghi nhận độ phủ thảm thực vật tăng 18% so với mùa lũ hai năm trước. Một sinh viên thực tập hỏi: \"Loài chim nước quý hiếm thường quay về làm tổ vào tháng mấy ạ?\" Ông Vinh đáp: \"Từ cuối tháng mười dương lịch, khi nước bắt đầu rút dần em nhé.\"\n\nQuy chuẩn nộp nhật ký thực địa: thành viên điền rõ {Tọa độ trạm đo}, {Người ghi nhận} vào tệp bao_cao_sinh_thai_2026 rồi chuyển qua hộp thư sinhthai_dt@baove.gov.vn; trực ban theo số 0277 385 219.\n\nGiữ gìn vùng đất ngập nước không chỉ bảo vệ mái nhà chung của hàng trăm loài sinh vật, mà còn gìn giữ sinh kế bền vững cho người dân miền Tây qua bao thế hệ.",
+  "locale": "vi-VN",
+  "allowedChars": "\n \"#%&*+,-./0123456789:;=?@BCGHLMNPQRSTV[]_abcdeghiklmnopqrstuvxy{}ÔàáâãèéêìíòôõùúýăĐđĩũơưạảấầẩẫậắặẹếềểệỉịọỏốồổỗộớờởợụủứừữựỹ",
+  "difficulty": 6,
+  "objectives": [
+   "toàn bàn phím: ký hiệu khó, nhịp độ và sức bền"
+  ],
+  "estimatedCharacters": 1521,
+  "contentVersion": "v2",
+  "contentHash": "62c101495d619c65981f8ad9fc60bb67e023cf9a17d9b70ecdb33a93dca947a9"
+ }
+]

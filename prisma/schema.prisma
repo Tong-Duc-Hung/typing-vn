@@ -1,0 +1,237 @@
+                                                                           
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum Theme {
+  LIGHT
+  DARK
+  SYSTEM
+}
+
+enum ErrorCode {
+  E01
+  E02
+  E03
+  E04
+  E05
+  E06
+}
+
+enum PracticeMode {
+  CUSTOM_TEXT
+  WEAKNESS
+}
+
+enum SpeedTestType {
+  TIMED_30
+  TIMED_60
+  TIMED_120
+  FIXED_SHORT
+  FIXED_MEDIUM
+  FIXED_LONG
+}
+
+enum GameType {
+  TYPING_DEFENSE
+  TYPING_SURVIVAL
+}
+
+enum Difficulty {
+  EASY
+  NORMAL
+  HARD
+}
+
+enum AssessmentAttemptStatus {
+  IN_PROGRESS
+  COMPLETED
+}
+
+                                     
+
+model User {
+  id           String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  email        String   @unique
+  passwordHash String
+  displayName  String
+  avatarUrl    String?
+  theme        Theme    @default(SYSTEM)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  exerciseResults   ExerciseResult[]
+  assessmentResults AssessmentResult[]
+  assessmentProgress AssessmentProgress[]
+  practiceResults   PracticeResult[]
+  speedTestResults  SpeedTestResult[]
+  gameResults       GameResult[]
+  sessions          AuthSession[]
+  weaknessWords     WeaknessWordState[]
+}
+
+model WeaknessWordState {
+  userId    String   @db.Uuid
+  word      String
+  hidden    Boolean  @default(false)
+  updatedAt DateTime @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, word])
+  @@index([userId, hidden])
+}
+
+model ExerciseResult {
+  id         String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId     String   @db.Uuid
+  exerciseId String
+  durationMs Int
+  wpm        Float
+  accuracy   Float
+  errorCount Int
+  isPassed   Boolean
+  createdAt  DateTime @default(now())
+
+  user   User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  errors TypingError[]
+
+  @@index([userId, createdAt])
+  @@index([userId, exerciseId])
+}
+
+model TypingError {
+  id                 String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  exerciseResultId   String?   @db.Uuid
+  assessmentResultId String?   @db.Uuid
+  practiceResultId   String?   @db.Uuid
+  speedTestResultId  String?   @db.Uuid
+  errorCode          ErrorCode
+  expectedWord       String
+  actualWord         String
+  position           Int       @default(0)
+  createdAt          DateTime  @default(now())
+
+  exerciseResult   ExerciseResult?   @relation(fields: [exerciseResultId], references: [id], onDelete: Cascade)
+  assessmentResult AssessmentResult? @relation(fields: [assessmentResultId], references: [id], onDelete: Cascade)
+  practiceResult   PracticeResult?   @relation(fields: [practiceResultId], references: [id], onDelete: Cascade)
+  speedTestResult  SpeedTestResult?  @relation(fields: [speedTestResultId], references: [id], onDelete: Cascade)
+
+  @@index([exerciseResultId])
+  @@index([assessmentResultId])
+  @@index([practiceResultId])
+  @@index([speedTestResultId])
+  @@index([errorCode])
+}
+
+model AssessmentResult {
+  id         String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId     String   @db.Uuid
+  levelId    Int
+  assessmentId String?
+  durationMs Int
+  wpm        Float
+  accuracy   Float
+  errorCount Int
+  stars      Int
+  createdAt  DateTime @default(now())
+
+  user   User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  errors TypingError[]
+
+  @@index([userId, createdAt])
+  @@index([userId, levelId])
+  @@index([userId, levelId, assessmentId])
+}
+
+model AssessmentProgress {
+  userId       String                  @db.Uuid
+  levelId      Int
+  assessmentId String
+  status       AssessmentAttemptStatus @default(IN_PROGRESS)
+  updatedAt    DateTime                @updatedAt
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, levelId])
+}
+
+model PracticeResult {
+  id         String       @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId     String       @db.Uuid
+  mode       PracticeMode
+  content    String
+  wpm        Float
+  accuracy   Float
+  errorCount Int
+  createdAt  DateTime     @default(now())
+
+  user   User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  errors TypingError[]
+
+  @@index([userId, createdAt])
+  @@index([userId, mode])
+}
+
+model SpeedTestResult {
+  id         String        @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId     String        @db.Uuid
+  testType   SpeedTestType
+  level      Int?
+  passed     Boolean?
+  wpm        Float
+  accuracy   Float
+  errorCount Int
+  createdAt  DateTime      @default(now())
+
+  user   User          @relation(fields: [userId], references: [id], onDelete: Cascade)
+  errors TypingError[]
+
+  @@index([userId, createdAt])
+  @@index([userId, testType])
+}
+
+model GameResult {
+  id         String     @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId     String     @db.Uuid
+  gameType   GameType
+  difficulty Difficulty
+  level      Int
+  accuracy   Float
+  score      Int
+  won        Boolean    @default(false)
+  createdAt  DateTime   @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, createdAt])
+  @@index([gameType, difficulty, level, score(sort: Desc)])
+}
+
+                                                                              
+
+model AuthSession {
+  id         String   @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  userId     String   @db.Uuid
+  tokenHash  String   @unique
+  createdAt  DateTime @default(now())
+  expiresAt  DateTime
+  lastSeenAt DateTime @default(now())
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+}
+
+model AuthThrottle {
+  key             String    @id
+  failureCount    Int       @default(0)
+  windowStartedAt DateTime  @default(now())
+  lockedUntil     DateTime?
+}

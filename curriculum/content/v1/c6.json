@@ -1,0 +1,677 @@
+[
+ {
+  "id": "C6-B1-01",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Shift phải + hàng số trái (@)",
+  "kind": "TEXT",
+  "promptText": "Để thuận tiện tiếp nhận phản hồi từ phụ huynh và học sinh, nhà trường công bố hệ thống hộp thư điện tử theo từng bộ phận chuyên môn. Mọi đơn xin chuyển lớp hoặc xác nhận học bạ xin gửi về giaovu@truonghoc.edu.vn; đề xuất phong trào đoàn thể chuyển tới doantruong@truonghoc.edu.vn; câu hỏi về học phí liên hệ ketoan@truonghoc.edu.vn. Riêng thư viện mở địa chỉ thuvien@truonghoc.edu.vn và phòng y tế dùng yte@truonghoc.edu.vn. Nhân viên trực ban sẽ giải đáp đầy đủ trong vòng 24 giờ làm việc kể từ khi nhận được thư hợp lệ.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.24;@MNRabcdeghiklmnoprstuvxyàáâêíòôùĐđơưạảấầậặẽếềểệỉịọỏốồộớờởợụủừửự",
+  "difficulty": 6,
+  "objectives": [
+   "Shift phải + hàng số trái (@)"
+  ],
+  "estimatedCharacters": 521,
+  "contentVersion": "v2",
+  "contentHash": "8cae823ab3b56cb537c551827aa73a1a0a7da75089f6767a7335c9adb0649436"
+ },
+ {
+  "id": "C6-B1-02",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Shift phải + hàng số trái (#)",
+  "kind": "TEXT",
+  "promptText": "Từ đầu quý bốn, trung tâm hành chính áp dụng mã phân loại bắt đầu bằng dấu thăng giúp nhân viên lọc nhanh nhóm yêu cầu ngay trên màn hình tiếp nhận. Cụ thể, hồ sơ cấp lại thẻ đọc mang mã #TD104 hoặc #TD105; phiếu đăng ký mượn phòng hội thảo mang mã #PH208; phiếu bảo trì trang thiết bị gắn mã #SC312. Khi nộp giấy tờ trực tiếp tại quầy, người dân chỉ cần đọc đúng mã hồ sơ như #HS0419 hay #HS0527 để cán bộ tra cứu tiến độ xử lý chỉ trong vài giây.",
+  "locale": "vi-VN",
+  "allowedChars": " #,.012345789;CDHKPSTabcdghiklmnopqrstuvxyàáâãêìíòóúýăđơưạảấầậắằặẻếểỉịọốồộờợụứừửự",
+  "difficulty": 6,
+  "objectives": [
+   "Shift phải + hàng số trái (#)"
+  ],
+  "estimatedCharacters": 448,
+  "contentVersion": "v2",
+  "contentHash": "844d5c1c0d5c6d645cb77a46adb9e4140dae98de197296a816a1d81669e8e01a"
+ },
+ {
+  "id": "C6-B1-03",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Shift phải + hàng số trái (%)",
+  "kind": "TEXT",
+  "promptText": "Báo cáo khảo sát thói quen đọc sách tại các trường trung học cho thấy 78,5% học sinh duy trì đọc ít nhất 20 phút mỗi ngày, tăng 12,4% so với năm học cũ. Trong đó, nhóm truyện văn xuôi trong nước chiếm 42%, sách tìm hiểu tự nhiên chiếm 31,5%, còn lại 26,5% thuộc nhóm kỹ năng sống và lịch sử. Nhờ chính sách giảm 20% giá sách giáo khoa và 15% giá sách tham khảo tại hội sách đầu năm, lượng sách bán ra trong tháng chín tăng vọt 35% so với mức trung bình nhiều năm.",
+  "locale": "vi-VN",
+  "allowedChars": " %,.012345678BNTabcdeghiklmnopqrstuvxyàáêìíòóôúăđũưạảấầếềểệịọốỗộớờợứửựỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Shift phải + hàng số trái (%)"
+  ],
+  "estimatedCharacters": 463,
+  "contentVersion": "v2",
+  "contentHash": "78423196cb49e8ec57db5b18809795e2b4f0cda4862993bec9da54814d15a7ae"
+ },
+ {
+  "id": "C6-B1-04",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Shift trái + hàng số phải (&)",
+  "kind": "TEXT",
+  "promptText": "Hội chợ Sách & Tri thức năm nay do Sở Văn hóa & Thể thao phối hợp cùng Ban Nghiên cứu & Ứng dụng tổ chức tại công viên trung tâm. Sự kiện chia thành bốn khu vực chính: Văn học & Nghệ thuật, Lịch sử & Địa lý, Hỏi & Đáp cùng chuyên gia, và góc trải nghiệm Thủ công & Sáng tạo dành cho thiếu nhi. Bên cạnh đó, nhóm Hậu cần & An ninh cũng túc trực liên tục để hướng dẫn lối vào & lối ra thông thoáng cho hàng nghìn lượt khách ghé thăm mỗi ngày.",
+  "locale": "vi-VN",
+  "allowedChars": " &,.:ABHLNSTVabcdghiklmnoprstuvyàáâéêìíóôùúýăĐđũưạảầẫậếểệịọỏốổỗộớởợụủỨứửự",
+  "difficulty": 6,
+  "objectives": [
+   "Shift trái + hàng số phải (&)"
+  ],
+  "estimatedCharacters": 440,
+  "contentVersion": "v2",
+  "contentHash": "ef659712dd6349804f53405459f11360c1ff76bef1b211fcdd68924624b7c452"
+ },
+ {
+  "id": "C6-B1-05",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Shift trái + hàng số phải (*)",
+  "kind": "TEXT",
+  "promptText": "Trước thềm năm học mới, nhà trường lập bảng dự trù đặt in sổ liên lạc và phù hiệu cho toàn bộ học sinh. Với đơn giá 12.000đ một cuốn, lô 350 cuốn sổ tính thành 12.000đ * 350 = 4.200.000đ; phù hiệu áo đồng phục giá 8.000đ một chiếc cho 400 học sinh tính thành 8.000đ * 400 = 3.200.000đ. Ngoài ra, 15 bộ phấn không bụi giá 24.000đ một hộp hết 24.000đ * 15 = 360.000đ. Kế toán kiểm tra kỹ từng phép nhân để đảm bảo hóa đơn khớp tuyệt đối trước khi thanh toán.",
+  "locale": "vi-VN",
+  "allowedChars": " *,.01234568;=KNTVabcdghiklmnoprstuvyàáâéêíóôùăđơưạảấậặếềểệọốồổộớờụừựỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Shift trái + hàng số phải (*)"
+  ],
+  "estimatedCharacters": 456,
+  "contentVersion": "v2",
+  "contentHash": "bd909fb68b283217f44ef7f8a8d1eb9012ab7acd329a8737ac8e4c85ec91cc6f"
+ },
+ {
+  "id": "C6-B1-06",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Góc ngón út phải (+ và =)",
+  "kind": "TEXT",
+  "promptText": "Bảng quyết toán chi phí tổ chức triển lãm sách được công khai minh bạch để các lớp cùng đối chiếu. Cụ thể, tiền thuê âm thanh là 1.200.000đ, tiền in phông nền là 650.000đ và tiền mua nước uống là 450.000đ; tổng cộng 1.200.000đ + 650.000đ + 450.000đ = 2.300.000đ. So với ngân sách ban đầu, quỹ tài trợ tăng thêm +400.000đ nên số dư chuyển sang hoạt động quý sau là 2.700.000đ - 2.300.000đ = 400.000đ. Nhờ ghi rõ từng khoản cộng dồn, thủ quỹ chốt sổ rất nhanh và chính xác.",
+  "locale": "vi-VN",
+  "allowedChars": " +,-.01234567;=BCNSabcdghiklmnopqrstuvxyàáâãêíôõùýăđưạảấầếềểốồổộớờợụủứừỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Góc ngón út phải (+ và =)"
+  ],
+  "estimatedCharacters": 471,
+  "contentVersion": "v2",
+  "contentHash": "4561b1f4e221ce8460d4cbf5f709c0cab73d73754258da86e8c3d6ea9d66515f"
+ },
+ {
+  "id": "C6-B1-07",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Góc ngón út phải (_)",
+  "kind": "TEXT",
+  "promptText": "Nhằm tránh lỗi hiển thị khi chia sẻ tài liệu qua nhiều hệ thống máy tính khác nhau, bộ phận lưu trữ yêu cầu đặt tên tệp tiếng Việt không dấu nối bằng dấu gạch dưới. Ví dụ, biên bản họp giao ban đặt là bien_ban_giao_ban_thang_11; danh sách điểm danh đặt là danh_sach_diem_danh_lop_12a2; bảng tổng hợp thiết bị lưu với tên bang_tong_hop_thiet_bi_2026. Toàn bộ tệp sau khi duyệt sẽ sắp xếp gọn gàng trong thư mục luu_tru_noi_bo/nam_2026/quy_4 để mọi thành viên dễ dàng tra cứu lại khi cần đối chiếu.",
+  "locale": "vi-VN",
+  "allowedChars": " ,./01246;NTV_abcdeghiklmnopqrstuvxyàáêíôđưạảấầậắằặẻẽếềểễệịọốổỗộớợụứữ",
+  "difficulty": 6,
+  "objectives": [
+   "Góc ngón út phải (_)"
+  ],
+  "estimatedCharacters": 496,
+  "contentVersion": "v2",
+  "contentHash": "ad88b474f1ef7b3162283b77bcc777966ab50290d66258a4b9bd604d87232bc9"
+ },
+ {
+  "id": "C6-B1-08",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Góc ngón út phải ([ ] và { })",
+  "kind": "TEXT",
+  "promptText": "[Thông báo] Nhằm chuẩn hóa mẫu văn bản điện tử, mọi tiêu đề thư nội bộ cần gắn nhãn phân loại rõ ràng ở đầu dòng như [Khẩn], [Bản lưu], [Dự thảo] hoặc [Đã duyệt]. Khi soạn giấy mời tự động, người nhập liệu giữ nguyên các ô kê khai đóng khung trong ngoặc nhọn gồm {Họ và tên}, {Chức vụ}, {Cơ quan công tác} và {Ngày tham dự}. Ví dụ: Kính mời ông/bà {Họ và tên} đại diện {Cơ quan công tác} tới dự hội nghị tổng kết. Việc dùng đúng [ ] và { } giúp hệ thống trộn thư hoạt động trơn tru không lỗi.",
+  "locale": "vi-VN",
+  "allowedChars": " ,./:BCDHKNTV[]abcdghiklmnopqrstuvy{}àáâãêíòóôõùúăĐđơưạảấầẩẫậắằặếềệịọốồổỗộớờởụứửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Góc ngón út phải ([ ] và { })"
+  ],
+  "estimatedCharacters": 492,
+  "contentVersion": "v2",
+  "contentHash": "09dc660da3a04e3deab448375a98edb8d1df931f552f9237908b83b6b1b6ea5a"
+ },
+ {
+  "id": "C6-B1-09",
+  "title": "Ký hiệu tầm vươn xa theo vùng ngón: Tổng hợp trọn bộ 12 ký hiệu và mã /",
+  "kind": "TEXT",
+  "promptText": "[Tổng duyệt] Thực hiện Quyết định số 86/QĐ-KHTC, Hội nghị Khoa học & Công nghệ sinh viên năm 2026 mở đăng ký trực tuyến đến 17:30 ngày 30/11/2026. Tác giả nộp tệp mang tên bai_viet_nghien_cuu_2026 qua hộp thư hoinghi@daihoc.edu.vn kèm mã đề tài #KH086. Biểu mẫu chuẩn yêu cầu điền đủ {Họ và tên}, {Mã sinh viên} và {Tên đề tài}. Dự toán in kỷ yếu gồm 45.000đ * 200 = 9.000.000đ, cộng phụ phí đóng bìa +600.000đ = 9.600.000đ; quỹ khuyến học hỗ trợ 40% tổng kinh phí. Nhóm biên tập do cô Phạm Thùy Dương và thầy Vũ Đức Nghĩa phụ trách sẽ thông báo kết quả duyệt bản thảo trong vòng 5 ngày làm việc.",
+  "locale": "vi-VN",
+  "allowedChars": " #%&*+,-./0123456789:;=@BCDHKMNPQTV[]_abcdeghiklmnopqrstuvy{}àáãèêìíòóôùýăĐđĩũơưạảầẩẫậẽếềểệịọốồổỗộởợụủứựỷỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Tổng hợp trọn bộ 12 ký hiệu và mã /"
+  ],
+  "estimatedCharacters": 596,
+  "contentVersion": "v2",
+  "contentHash": "dc22f64206301c7a72b783d668e79fd694efaf0fc90f0840e2475b96d10fc300"
+ },
+ {
+  "id": "C6-B2-01",
+  "title": "Độ chính xác dưới áp lực cao: Mật độ chữ 2 lớp dấu cực cao",
+  "kind": "TEXT",
+  "promptText": "Giữa buổi chiều muộn, con đường khúc khuỷu dẫn lên bản nhỏ bỗng trở nên tĩnh lặng dưới làn sương mỏng bảng lảng. Những mái nhà gỗ cũ kỹ nghiêng nghiêng bên sườn dốc, khói bếp uốn lượn thoang thoảng mùi củi khô. Thầy giáo trẻ Nguyễn Hữu Quyết kiên nhẫn hướng dẫn từng em nhỏ luyện viết những từ ghép khó như chuyển nhượng, thương lượng, khuynh hướng, tưởng tượng và khuyến khích. Dù điều kiện học tập còn thiếu thốn, ánh mắt háo hức của lũ trẻ khiến thầy vững tin hơn vào con đường hướng nghiệp mình đã lựa chọn. Tiếng đọc bài vang vọng đều đặn, hòa cùng tiếng suối róc rách chảy qua ghềnh đá ngoằn ngoèo suốt buổi chiều sương xuống.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.DGHNQTabcdeghiklmnopqrstuvxyàáãèéêìíòóôùúđĩũơưảầẫậắằặẻếềểễệọỏốổỗộớờởợủứừữựỷỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Mật độ chữ 2 lớp dấu cực cao"
+  ],
+  "estimatedCharacters": 632,
+  "contentVersion": "v2",
+  "contentHash": "7fd158ef6749f46e96ad6689a031fc5eb161cc1ad9f691ad3d698e6415b315c1"
+ },
+ {
+  "id": "C6-B2-02",
+  "title": "Độ chính xác dưới áp lực cao: Mật độ nút thắt cùng ngón (SFBs) cao",
+  "kind": "TEXT",
+  "promptText": "Trong phòng thí nghiệm, nhà nghiên cứu Trương Thị Quỳnh Như kiểm tra từng thông số của chiếc kính hiển vi điện tử vừa được lắp đặt. Chuyên viên kỹ thuật giải thích rằng thiết bị này có khả năng phóng đại hàng trăm nghìn lần, rất thích hợp để quan sát cấu trúc của vật liệu siêu nhỏ. Kết quả thu được sẽ giúp các nhà khoa học đánh giá khả năng chống ăn mòn của hợp kim, từ đó cải thiện chất lượng sản phẩm. Việc chuẩn hóa dữ liệu đòi hỏi mỗi phép đo phải được lặp lại nhiều lần, để kết quả cuối cùng thật đáng tin cậy. Bộ phận quản lý chất lượng yêu cầu mọi quy trình phải được ghi chép đầy đủ, minh bạch, để khi cần có thể truy xuất ngược. Cuối ngày, nhóm họp ngắn nhằm tổng kết tiến độ, nhận xét những điểm chưa hoàn thiện và thống nhất kế hoạch cho tuần tiếp theo.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCKNQTVabcdeghiklmnopqrstuvxyàáéêìíòóôùúýăđơưạảấầẩậắằặẽếềểệịọỏốổỗộợủứừửữỳỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Mật độ nút thắt cùng ngón (SFBs) cao"
+  ],
+  "estimatedCharacters": 766,
+  "contentVersion": "v2",
+  "contentHash": "03cec1fc530992c5e551d84778fe76dd7439d39b596df54adb25e53b3525af2f"
+ },
+ {
+  "id": "C6-B2-03",
+  "title": "Độ chính xác dưới áp lực cao: Mật độ phụ âm lặp và từ láy khó",
+  "kind": "TEXT",
+  "promptText": "Buổi sáng ở bến sông, tiếng xuồng máy nổ giòn tan giữa làn sương mỏng. Những chiếc ghe chở dưa hấu, bưởi da xanh và sầu riêng cập sát mép nước, người bán xếp hàng ngay ngắn như một cuộc diễu hành. Bà Bảy đã ngoài bảy mươi nhưng vẫn nhanh nhẹn, bà chọn từng trái chín đều rồi gói cẩn thận bằng lá chuối. Cậu bé tên Siêu đứng xem say mê, cậu muốn biết vì sao nước sông lúc xuôi lúc ngược. Ông lái đò vui tính giải thích rằng thủy triều lên xuống theo chu kỳ của mặt trăng, ai sống ở đây lâu cũng thuộc lòng. Khi nắng lên, chợ nổi trở nên rộn ràng: tiếng rao hàng, tiếng cười, tiếng chuông xe đạp trên cầu cứ vang suốt đến trưa. Xế chiều, mọi người thu dọn, hẹn nhau sáng mai lại gặp trên con nước đầy.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.:BCKNSXabcdeghiklmnoprstuvxyÔàáâãéêìíòóôúăđũơưạảấầẩẫậắằặẹếềễọỏốồổộớờởợủứừữỳ",
+  "difficulty": 6,
+  "objectives": [
+   "Mật độ phụ âm lặp và từ láy khó"
+  ],
+  "estimatedCharacters": 699,
+  "contentVersion": "v2",
+  "contentHash": "d5507fb86c91524cd0151679e0868a6403e322c1d5f44217a6212d61625b7b0e"
+ },
+ {
+  "id": "C6-B2-04",
+  "title": "Độ chính xác dưới áp lực cao: Mật độ Shift liên tục trên tên riêng",
+  "kind": "TEXT",
+  "promptText": "Đoàn thanh tra của Sở Giáo dục xuất phát từ Huế vào sáng thứ Ba, đi qua Quảng Trị, Quảng Bình rồi dừng chân tại Hà Tĩnh. Trưởng đoàn là ông Nguyễn Văn Thành, đi cùng bà Lê Thị Thu Hà và anh Trần Quốc Bảo. Tại mỗi điểm trường, đoàn làm việc với Ban Giám hiệu Trường Trung học Cơ sở Nguyễn Du và Trường Tiểu học Lê Lợi để nắm tình hình dạy học. Cuối chuyến đi, thầy Hoàng Minh Đức đại diện địa phương gửi lời tri ân sâu sắc tới cả đoàn công tác.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCDGHLMNQSTVabcdghilmnopqrstuvxyàáâêìôùăĐđĩơưạảấầắếểễệịọốồỗớờởợụủứừử",
+  "difficulty": 6,
+  "objectives": [
+   "Mật độ Shift liên tục trên tên riêng"
+  ],
+  "estimatedCharacters": 443,
+  "contentVersion": "v2",
+  "contentHash": "01a3d8253dfa679f571f5ce2afff86d828d038b3049e54f250ae23f75db6574d"
+ },
+ {
+  "id": "C6-B2-05",
+  "title": "Độ chính xác dưới áp lực cao: Mật độ viết tắt toàn hoa xen ký hiệu",
+  "kind": "TEXT",
+  "promptText": "[Lịch công tác] Từ ngày 14/10/2026 đến 18/10/2026, đoàn khảo sát của Bộ Giáo dục & Đào tạo gồm ông Nguyễn Quốc Cường, bà Trần Thị Bích Phượng và ông Đặng Minh Triết sẽ làm việc tại TP.HCM, Đà Nẵng, Thừa Thiên Huế và Cần Thơ. Đoàn mang theo Giấy giới thiệu số 204/CV-BGD, phối hợp UBND các quận kiểm tra 100% thư viện trường điểm và rà soát 85% kho sách tham khảo. Mọi biên bản mã #KS2026 được đặt tên theo mẫu khao_sat_dia_phuong và gửi về vanphong@bgddt.gov.vn. Tại mỗi điểm dừng, đại diện Trường THPT Lê Quý Đôn và Trường THCS Chu Văn An đều chuẩn bị đầy đủ bảng biểu đối chiếu.",
+  "locale": "vi-VN",
+  "allowedChars": " #%&,-./0124568@ABCDGHKLMNPQSTUV[]_abcdeghiklmnopqrstuvyàáãêíôýăĐđơưạảấầẩẫậẵặẽếềểễệịọốồỗộớờợụủừử",
+  "difficulty": 6,
+  "objectives": [
+   "Mật độ viết tắt toàn hoa xen ký hiệu"
+  ],
+  "estimatedCharacters": 580,
+  "contentVersion": "v2",
+  "contentHash": "a63b6c864a33cf64de752304f0ad2b066f3bd4c3a5ea1738b20b2b6467b352ae"
+ },
+ {
+  "id": "C6-B2-06",
+  "title": "Độ chính xác dưới áp lực cao: Mật độ dấu câu lồng ghép phức hợp",
+  "kind": "TEXT",
+  "promptText": "Ban tổ chức thông báo: \"Cuộc thi nấu ăn sẽ bắt đầu lúc 8 giờ sáng; mỗi đội gồm ba người.\" Chị Thảo hỏi lại: \"Vậy nguyên liệu do ai chuẩn bị?\" Anh trưởng ban đáp: \"Ban tổ chức lo rau, thịt, gia vị; còn dụng cụ riêng thì các đội tự mang.\" Cả sân bật cười, có người reo lên: \"Tuyệt quá!\" Thể lệ gồm ba phần: khởi động, nấu chính, trình bày. Điểm được chấm theo bốn tiêu chí (hương vị, màu sắc, vệ sinh, trình bày); đội nào thiếu tiêu chí nào sẽ bị trừ điểm tương ứng. Một thí sinh thắc mắc, giọng hơi lo lắng: \"Nếu hết giờ mà món chưa xong thì sao?\" Ban giám khảo trả lời bình tĩnh, rõ ràng: \"Món chưa hoàn thành vẫn được chấm, nhưng sẽ không có điểm trình bày.\" Mọi người gật đầu, rồi lặng lẽ trở về bếp của mình.",
+  "locale": "vi-VN",
+  "allowedChars": " !\"(),.8:;?ABCMNTVabcdeghiklmnopqrstuvxyàáâêìíòóôõúăĐđĩơưạảấầẩẫậắặẽếềểệịọỏốồổỗộờởợụủứừự",
+  "difficulty": 6,
+  "objectives": [
+   "Mật độ dấu câu lồng ghép phức hợp"
+  ],
+  "estimatedCharacters": 711,
+  "contentVersion": "v2",
+  "contentHash": "9a562c7e8a49388eed860eb90c07880503c6882914d50d2dfad20694b9503cbf"
+ },
+ {
+  "id": "C6-B2-07",
+  "title": "Độ chính xác dưới áp lực cao: Chuyển đổi Shift hoa và Shift ký hiệu",
+  "kind": "TEXT",
+  "promptText": "[Biên bản #KT09] Tại Sở Tài chính & Kế hoạch tỉnh Khánh Hòa, đoàn kiểm kê gồm ông Đỗ Quang Huy (TP.HCM) và bà Nguyễn Bích Ngọc (Đà Nẵng) đã chốt tỷ lệ giải ngân đạt 94,2% (tăng +6,5% vượt mức dự kiến quý ba). Tệp tổng hợp mang tên quyet_toan_khanh_hoa_2026 được gửi về phong_tc@khanhhoa.gov.vn kèm mẫu xác nhận {Họ và tên} của đại diện UBND các phường.",
+  "locale": "vi-VN",
+  "allowedChars": " #%&()+,.024569@BCDHKMNPQSTU[]_abcdeghiklmnopqtuvxy{}àáâãèêíòôýăĐđưạảẫậẵếềểễệỉọốồổỗờởợủứửựỷ",
+  "difficulty": 6,
+  "objectives": [
+   "Chuyển đổi Shift hoa và Shift ký hiệu"
+  ],
+  "estimatedCharacters": 352,
+  "contentVersion": "v2",
+  "contentHash": "4cf5fedd3baa3ddc014c7ecc96d0bbc049de3b1820dd23ce110010d8ae849edb"
+ },
+ {
+  "id": "C6-B2-08",
+  "title": "Độ chính xác dưới áp lực cao: Văn bản tài chính dày @ # % & * + = _",
+  "kind": "TEXT",
+  "promptText": "Chuyên mục Văn hóa & Đời sống cùng Ban Hỏi & Đáp vừa công bố bảng dự toán ngân sách sao chụp giáo trình cho hội thảo cuối năm. Cụ thể, sổ tay đại biểu tính theo công thức 35.000đ * 120 = 4.200.000đ; bộ tài liệu màu tính 28.000đ * 120 = 3.360.000đ; khoản đóng gáy cộng thêm 440.000đ nên tổng tạm tính là 4.200.000đ + 3.360.000đ + 440.000đ = 8.000.000đ. Ngoài ra, mục Quà tặng & Lưu niệm dự kiến tăng +500.000đ cho 50 thẻ đeo mới (10.000đ * 50 = 500.000đ). Nhóm Văn nghệ & Thể dục phụ trách rà soát chứng từ đầu vào & đầu ra trước khi chốt sổ.",
+  "locale": "vi-VN",
+  "allowedChars": " &()*+,.01234568;=BCHLNQTVabcdeghiklmnoprstuvyàáâêìíóôùăĐđưạảầặẻếểệỏốổộớờụứừự",
+  "difficulty": 6,
+  "objectives": [
+   "Văn bản tài chính dày @ # % & * + = _"
+  ],
+  "estimatedCharacters": 541,
+  "contentVersion": "v2",
+  "contentHash": "7cb9689539479dc5600772a8ffa7439d4e2ea9f6429992357cab46ba33857e3f"
+ },
+ {
+  "id": "C6-B2-09",
+  "title": "Độ chính xác dưới áp lực cao: Tổng duyệt độ chính xác cực đại",
+  "kind": "TEXT",
+  "promptText": "Những lỗi hay gặp nhất không nằm ở chữ khó mà ở chữ quen. Ví dụ, nhiều người gõ nhầm \"sử dụng\" thành \"xử dụng\", \"chắc chắn\" thành \"chắt chắn\", hay quên dấu ở những tiếng như \"nghỉ ngơi\", \"sẵn sàng\", \"giữ gìn\". Cặp \"dành\" và \"giành\", \"rao\" và \"dao\" tuy nghe giống nhau nhưng nghĩa khác hẳn. Hãy chú ý các vần dễ lẫn: \"tiếng\" với \"tiếc\", \"cuộn\" với \"cuống\", \"chiến\" với \"chiếc\". Với thanh điệu, hỏi và ngã là cặp khó nhất: \"nghĩ\" khác \"nghỉ\", \"đã\" khác \"đả\", \"mãi\" khác \"mải\". Còn phụ âm đầu thì nên nhớ: ngày, nghề, ghế, gà, cá, kẻ, quả, chợ, trời, sáng, xanh, rộng, giỏi, dạy. Khi đọc lại bản gõ, đừng chỉ nhìn tổng thể; hãy lướt từng chữ như đang soi gương. Sai một dấu thôi, nghĩa của cả câu có thể đổi theo hướng khác hẳn mình định nói.",
+  "locale": "vi-VN",
+  "allowedChars": " \",.:;CHKNSVabcdeghiklmnopqrstuvxyàáâãêìíòóôõúýđĩơưạảấầẫắằẳẵặẻếềểễệỉịọỏốổỗộớờởợụủừửữ",
+  "difficulty": 6,
+  "objectives": [
+   "Tổng duyệt độ chính xác cực đại"
+  ],
+  "estimatedCharacters": 739,
+  "contentVersion": "v2",
+  "contentHash": "aa2576376cf402247b19f8e3429862794356c315a20599e73c1ce9b740364396"
+ },
+ {
+  "id": "C6-B3-01",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Chuỗi từ tần suất siêu cao",
+  "kind": "TEXT",
+  "promptText": "Trời vừa sáng, gà đã gáy từ lâu. Em dậy đánh răng rồi chạy ra bếp, nơi mẹ đang múc bát cháo còn nóng hổi. Em thổi cho nguội, vừa ăn vừa nhìn chị chải tóc trước gương. Ba đã đi làm từ sớm. Cặp sách để trên bàn, đôi giày nằm ngay cửa. Ngoài ngõ có tiếng xe, rồi bạn Hòa gọi em đi học. Hai đứa cùng đi bộ trên con đường vắng người, lá me rơi lả tả. Cổng trường đã mở, cô bảo vệ chào từng bạn. Khoảng sân thoáng đãng và sạch tinh tươm. Chuông reo vang ba hồi, cả lớp vào chỗ ngồi. Cô giáo bước vào, ai cũng đứng dậy chào. Tiết đầu là môn toán, em mở vở ra chép bài, bút chạy đều trên giấy. Tiết hai là môn văn, cô đọc một bài thơ ngắn và cả lớp nghe rất chăm chú. Giờ ra chơi, em ra sân đá cầu, mồ hôi ướt cả áo. Bạn Hòa mang nước cho em, em uống một hơi hết sạch. Trống lại điểm, các bạn chạy ùa vào lớp. Buổi học trôi qua thật nhanh. Chiều về, trời nổi gió.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCEGHKNTabcdeghilmnopqrstuvxyàáâãéêìòóôõùúăđũơưạảấầậắằặẹếềểệịọốồổỗộớờởứừử",
+  "difficulty": 6,
+  "objectives": [
+   "Chuỗi từ tần suất siêu cao"
+  ],
+  "estimatedCharacters": 855,
+  "contentVersion": "v2",
+  "contentHash": "2d598468509ba12904bc0cb44a2031bcbaefe3ce6eab9ab06a3ce40370292b13"
+ },
+ {
+  "id": "C6-B3-02",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Đoạn tối ưu luân phiên hai tay",
+  "kind": "TEXT",
+  "promptText": "Mùa gặt trên cánh đồng quê luôn là khoảng thời gian nhộn nhịp nhất trong năm. Từ lúc sương sớm còn đọng trên ngọn cỏ, bà con nông dân đã mang theo liềm, bao tải và bình nước mát ra đồng gặt lúa. Tiếng máy gặt đập liên hợp rền vang hòa cùng tiếng cười nói rôm rả khắp các bờ ruộng. Đến trưa, từng xe thóc vàng óng được chở về phơi kín sân đình và dọc hai bên đường làng. Chiều muộn, mùi rơm khô quyện trong gió đồng, báo hiệu một vụ mùa bội thu mang lại niềm vui no ấm cho mọi gia đình.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CMTabcdeghiklmnopqrstuvxyàáâãêìíòóôùúăĐđơưạảấậắặếềệịọỏồộớờởợụừ",
+  "difficulty": 6,
+  "objectives": [
+   "Đoạn tối ưu luân phiên hai tay"
+  ],
+  "estimatedCharacters": 485,
+  "contentVersion": "v2",
+  "contentHash": "5f93561bf759a176cb47bfe511f6749dcffd3ebb7e8e8cd98e61ea6f4ded8131"
+ },
+ {
+  "id": "C6-B3-03",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Nhịp câu ngắn dồn dập tốc độ cao",
+  "kind": "TEXT",
+  "promptText": "Trời vừa hửng sáng. Gà trống cất tiếng gáy vang. Dọc con ngõ nhỏ vang tiếng bước chân vội vã. Bác Tư mở cửa tiệm sớm. Mùi bánh mì nóng lan khắp góc phố. Mẹ nhóm lửa nấu bữa sáng. Cả nhà ngồi quanh chiếc bàn gỗ nhỏ. Ba đọc nhanh tờ báo mới. Chị chuẩn bị cặp sách đi học. Tôi kiểm tra lại đồng hồ treo tường. Chuông báo vang lên đúng bảy giờ. Hai anh em dắt xe ra cổng. Nắng ban mai rải vàng mặt đường. Lá bàng khẽ rung trong gió nhẹ. Tiếng nói cười rộn rã trước sân trường. Trống vào lớp điểm ba hồi giòn giã. Cả lớp đứng dậy chào cô giáo. Một ngày học mới lại bắt đầu thật hào hứng.",
+  "locale": "vi-VN",
+  "allowedChars": " .BCDGHLMNTabcdeghiklmnopqrstuvxyàáâãêìòóôõùúđưạảấầẩậắặẹẽếểệịọỏốồổỗộớờởứừửữ",
+  "difficulty": 6,
+  "objectives": [
+   "Nhịp câu ngắn dồn dập tốc độ cao"
+  ],
+  "estimatedCharacters": 582,
+  "contentVersion": "v2",
+  "contentHash": "2cc78e3c62f53a50af53fe431c12752422842377991da609b64d9ce37e355b3c"
+ },
+ {
+  "id": "C6-B3-04",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Đoạn độ khó trung bình đẩy tốc độ",
+  "kind": "TEXT",
+  "promptText": "Dạo gần đây, bác Hưng bắt đầu trồng rau trên sân thượng. Bác kê vài chiếc thùng xốp cũ, đổ đất trộn phân hữu cơ rồi gieo hạt cải, rau muống và húng quế. Mỗi sáng, bác tưới nước bằng bình nhỏ và nhổ cỏ dại. Sau hai tuần, những mầm xanh nhú lên khiến cả nhà reo mừng. Chị Thanh nhận phần hái rau, còn cháu Bi chịu trách nhiệm đếm xem mỗi ngày có thêm bao nhiêu lá. Bác Hưng bảo rằng làm vườn dạy con người biết kiên nhẫn: không thể kéo mầm cây lớn nhanh hơn, chỉ có thể chăm sóc đều đặn mà chờ đợi. Cuối tháng, bữa cơm nhà bác có thêm đĩa rau tự trồng. Hàng xóm thấy vậy cũng xin vài hạt giống về thử, rồi cả dãy nhà bắt đầu thi nhau trồng. Mỗi dịp cuối tuần, mọi người ghé nhà bác trao đổi kinh nghiệm: chỗ nào nên đặt chậu, loại phân nào dùng tốt, lúc nào cần che nắng. Sân thượng ngày nào chỉ phơi quần áo, nay đã thành một khu vườn nhỏ xanh mát.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.:BCDHMSTabcdeghiklmnopqrstuvxyàáâãéêìòóôùúăđĩũơưạảấầẫậắằặếềểệỉịọỏốồổỗộớờợừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Đoạn độ khó trung bình đẩy tốc độ"
+  ],
+  "estimatedCharacters": 847,
+  "contentVersion": "v2",
+  "contentHash": "0ef06a41dd6a7f8e686827551c6584afe7e80f2cb2eb8f9cc5915f421bd85f9e"
+ },
+ {
+  "id": "C6-B3-05",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Giữ tốc độ khi mật độ dấu tăng dần",
+  "kind": "TEXT",
+  "promptText": "Chiều qua, tôi ghé tiệm sách cũ ở đầu phố: một căn nhà hẹp, cao, chất đầy sách từ sàn đến trần. Ông chủ tiệm, dáng gầy, tóc bạc, đang ngồi sắp lại mấy chồng truyện; thấy tôi bước vào, ông chỉ gật đầu. Tôi lần theo từng kệ, tìm cuốn \"Dế Mèn phiêu lưu ký\" bản cũ, nhưng chẳng thấy. Ông bỗng lên tiếng: \"Cháu tìm gì thế?\" Tôi đáp: \"Dạ, một quyển truyện cũ ạ.\" Ông mỉm cười, kéo ngăn tủ thấp nhất và lôi ra đúng quyển ấy, bìa đã sờn, giấy ngả vàng. Tôi trả tiền, cảm ơn ông, rồi ôm quyển sách về nhà như ôm một báu vật. Từ hôm ấy, mỗi cuối tuần tôi lại đến tiệm sách một lần. Ông chủ không nói nhiều, nhưng lần nào cũng để dành cho tôi một quyển hay. Có khi là tập thơ mỏng, có khi là cuốn truyện thiếu nhi in từ rất lâu. Tôi thích mùi giấy cũ, thích cả tiếng chuông gió leng keng mỗi khi có người đẩy cửa bước vào.",
+  "locale": "vi-VN",
+  "allowedChars": " \",.:;?CDMTabcdeghiklmnopqrstuvyÔàáâãèéêìíóôùúýăđũơưạảấầẩậắẳẹếềểệỉỏốồỗộớờởủừử",
+  "difficulty": 6,
+  "objectives": [
+   "Giữ tốc độ khi mật độ dấu tăng dần"
+  ],
+  "estimatedCharacters": 811,
+  "contentVersion": "v2",
+  "contentHash": "b49762bdc3138127072c13c9e4a69d4aa4be320e19f776b57501b8b15c4187aa"
+ },
+ {
+  "id": "C6-B3-06",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Chuyển đột ngột dễ sang dày dấu",
+  "kind": "TEXT",
+  "promptText": "Thứ Bảy này, thành phố có hai việc đáng chú ý. Thứ nhất, hội thi diều truyền thống sẽ diễn ra ở bãi cát ven sông, với hơn năm mươi chiếc diều đủ hình thù. Thứ hai, chợ phiên nông sản mở cửa suốt buổi sáng tại sân vận động cũ. Còn về thời tiết, dự báo cho biết trời sẽ nhiều mây và có gió nhẹ, rất hợp để thả diều. Nhắc đến diều, ông Năm kể rằng hồi nhỏ ông thường tự làm diều từ tre và giấy báo, rồi thi xem ai thả cao nhất xóm. Bây giờ, trẻ con thích diều làm sẵn hơn. Dù vậy, tiếng sáo diều trên trời vẫn khiến người lớn nhớ về một thời xa lắm. Cuối cùng, chị Lụa trong xóm tôi nhắn rằng sẽ mang theo máy ảnh để chụp những khoảnh khắc đáng nhớ. Nếu bạn rảnh, hãy ghé qua xem thử, biết đâu lại gặp được vài người bạn mới đang ngước nhìn bầu trời.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCDLNTabcdeghiklmnopqrstuvxyàáâãéêìíòóôùúýăđũơưạảấầẫậắằẵặẹẻẽếềểễệịỏốồổộớờởợụủứừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Chuyển đột ngột dễ sang dày dấu"
+  ],
+  "estimatedCharacters": 747,
+  "contentVersion": "v2",
+  "contentHash": "dd2409411447a4614ac9492e7e6d66eca19b099a973b1ee61efe6124c6d07ed3"
+ },
+ {
+  "id": "C6-B3-07",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Kéo dài đoạn văn không tụt WPM",
+  "kind": "TEXT",
+  "promptText": "Bảo tàng thành phố vừa mở cửa lại sau thời gian dài tu sửa. Khu trưng bày chính được sắp xếp theo trình tự thời gian, từ những hiện vật bằng đá thô sơ đến các món đồ gốm tinh xảo của vài trăm năm trước. Ở tầng hai, một phòng nhỏ dành cho trẻ em giới thiệu cách người xưa nấu ăn, dệt vải và làm nông bằng công cụ thủ công. Hướng dẫn viên kiên nhẫn trả lời từng câu hỏi của các em, từ chuyện cái nồi đất đun bằng gì đến việc người xưa đi lại ra sao. Khi buổi tham quan kết thúc, nhiều bạn xin được quay lại vào cuối tuần để xem thêm. Ban quản lý cho biết sẽ mở thêm một khu mới vào mùa xuân năm tới, nơi du khách có thể xem nghệ nhân trình diễn nghề làm đèn lồng. Trước lúc ra về, một bạn nhỏ hỏi liệu có thể sờ vào chiếc bình gốm không. Hướng dẫn viên dịu dàng bảo rằng hiện vật cổ cần được giữ gìn, nhưng em có thể sờ thử những bản sao bằng gỗ đặt ở khu trải nghiệm.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BHKTabcdeghiklmnopqrstuvxyàáâèêìíòóôùúýăđơưạảấầẫậắằặẻẽếềểễệịỏốồổỗộớờỞởợụủừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Kéo dài đoạn văn không tụt WPM"
+  ],
+  "estimatedCharacters": 866,
+  "contentVersion": "v2",
+  "contentHash": "185310498aae417c620f062854a120c5d799f92b3346a96cc8bfa2818cafd03d"
+ },
+ {
+  "id": "C6-B3-08",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Kỷ luật tốc độ đi kèm độ chính xác",
+  "kind": "TEXT",
+  "promptText": "Muốn gõ nhanh mà vẫn đúng, trước hết hãy giữ cho nhịp tay đều. Nhiều bạn càng cố gõ gấp thì càng sai nhiều, vì mắt chưa kịp đọc xong chữ tiếp theo thì tay đã chạy. Cách tốt hơn là nhìn trước hai hoặc ba chữ, để tay có sẵn đường đi. Khi gặp từ có dấu, đừng vội vàng: gõ chữ, rồi dấu, rồi kiểm tra bằng một cái liếc nhanh. Nếu lỡ nhầm, hãy bình tĩnh xóa và gõ lại, đừng để lỗi nhỏ làm rối cả câu. Sau mỗi lượt luyện, hãy nhìn vào những chữ mình hay sai nhất và tự ghi chú. Đến lần sau, chỉ cần chú ý đúng chỗ ấy là tiến bộ đã rất rõ rệt. Tốc độ sẽ tự đến khi sự chính xác trở thành thói quen. Hãy thử luyện mỗi ngày mười lăm phút thay vì cả tiếng đồng hồ một lần, vì đầu óc mệt mỏi chỉ khiến lỗi sai nhiều hơn. Sau vài tuần kiên trì, bạn sẽ nhận ra mình gõ trôi chảy hơn hẳn mà không cần cố gắng gì thêm.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.:CHKMNSTabcdeghiklmnopqrstuvxyàáâãêìíóôõúýăĐđĩơưạảấầẫậắằẳẵặẽếềểệỉịọỏốồỗộớờởỡợừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Kỷ luật tốc độ đi kèm độ chính xác"
+  ],
+  "estimatedCharacters": 802,
+  "contentVersion": "v2",
+  "contentHash": "13dca35dc8e36596fce24595ce425192afee255386a7509cf7106e1ead8b10bb"
+ },
+ {
+  "id": "C6-B3-09",
+  "title": "Phá ngưỡng tốc độ có kiểm soát: Thử thách tốc độ tổng hợp",
+  "kind": "TEXT",
+  "promptText": "Cuối tuần, khu vườn nhỏ sau nhà bà ngoại luôn rộn ràng niềm vui sum họp của con cháu. Dì Út từ thành phố về mang theo giỏ hoa quả tươi và vài gói trà sen thơm ngát. Cậu Ba bắc thang tỉa lại giàn hoa giấy trước cổng, còn mấy anh em tôi xúm lại quét sạch lá khô quanh gốc bưởi. Đến trưa, cả đại gia đình ngồi quây quần quanh mâm cơm đạm bạc với canh cua rau đay, cà pháo giòn tan và đĩa cá kho tộ đậm đà hương vị quê nhà.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCDabceghiklmnopqrstuvxyÚàáâéêìòóôúĐđĩơưạảấầậắếềỉịọỏốồổộớờởủừ",
+  "difficulty": 6,
+  "objectives": [
+   "Thử thách tốc độ tổng hợp"
+  ],
+  "estimatedCharacters": 419,
+  "contentVersion": "v2",
+  "contentHash": "61e92753a7b16b96c88a3e26008fe87ed5e79cc752040f9491eed57daf831029"
+ },
+ {
+  "id": "C6-B4-01",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Văn bản 3 chặng đều nhịp",
+  "kind": "TEXT",
+  "promptText": "Chặng đầu tiên của chuyến đi là dậy thật sớm. Bốn giờ sáng, cả nhóm đã có mặt trước cổng công viên, ai nấy đều khoác áo ấm và mang theo ba lô nhỏ. Người dẫn đoàn kiểm tra lại danh sách, phát cho mỗi người một chiếc đèn pin và một túi bánh để ăn dọc đường.\nChặng thứ hai là con dốc dài dẫn lên đỉnh đồi. Đường đất còn ẩm sương, bước chân ai cũng nhẹ và chậm. Có lúc cả nhóm dừng lại thở, ngước nhìn những vì sao cuối cùng còn sót trên nền trời xám nhạt, rồi lại tiếp tục đi.\nChặng cuối là phút chờ mặt trời mọc. Mọi người ngồi xuống thảm cỏ, im lặng nhìn một dải sáng cam nhô dần qua rặng núi xa. Khi vầng dương hiện rõ, tiếng reo vang lên, và chuyến đi ấy trở thành kỷ niệm khó quên của cả nhóm. Dải sáng đầu tiên ấy khiến mỗi người nhớ rất lâu, từ lúc còn đi trong bóng tối cho đến khi đứng giữa đỉnh đồi, nhìn một ngày mới mở ra.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.BCDKMNabcdeghiklmnopqrstuvxyàáâãèêìòóôõùúăĐđũơưạảấầẩẫậặẹếềểệỉọỏốồổỗộớờởụủứừữỷ",
+  "difficulty": 6,
+  "objectives": [
+   "Văn bản 3 chặng đều nhịp"
+  ],
+  "estimatedCharacters": 831,
+  "contentVersion": "v2",
+  "contentHash": "12137c58b32a747d9c9a8ea75a78c92fe0853f37988509aad02a5c63471ffead"
+ },
+ {
+  "id": "C6-B4-02",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Văn bản 4 chặng đều nhịp",
+  "kind": "TEXT",
+  "promptText": "Đầu tiên, hãy chuẩn bị nguyên liệu cho nồi canh rau củ: hai củ cà rốt, một củ khoai tây lớn, vài nhánh cần tây và nửa bắp cải nhỏ. Rửa sạch, để ráo nước rồi cắt miếng vừa ăn.\nTiếp theo, bắc nồi lên bếp, cho chút dầu và phi thơm hành khô. Khi mùi thơm bốc lên, đổ cà rốt và khoai tây vào đảo đều, nêm một chút muối để rau thấm vị.\nSau đó, đổ nước vừa đủ rồi đậy nắp, đun lửa nhỏ khoảng hai mươi phút. Cho cần tây và bắp cải vào cuối cùng để rau giữ được độ giòn.\nCuối cùng, nếm lại và nêm gia vị cho vừa miệng. Múc canh ra tô lớn, rắc thêm chút tiêu xay, mời cả nhà dùng nóng.\nMón canh này hợp nhất với những ngày trời se lạnh. Nếu còn dư, bạn có thể để nguội rồi cất vào tủ lạnh, hôm sau hâm lại là đã có bữa trưa đạm bạc mà đủ đầy. Trẻ nhỏ thường thích vị ngọt thanh của củ, người lớn lại chuộng chút tiêu cay nồng.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.:CKMNRSTabcdeghiklmnoprstuvxyàáâãêíòóôùúăĐđơưạảấầẩậắẻếềểệịọỏốồổộớờợủừửữ",
+  "difficulty": 6,
+  "objectives": [
+   "Văn bản 4 chặng đều nhịp"
+  ],
+  "estimatedCharacters": 816,
+  "contentVersion": "v2",
+  "contentHash": "ad889a9c8263fe369693d3cef7dc789d3fc842928876d79b60017f4c68aae8ef"
+ },
+ {
+  "id": "C6-B4-03",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Câu đồng đều độ dài giữ biên độ",
+  "kind": "TEXT",
+  "promptText": "Con đường làng chạy dọc theo bờ sông, hai bên là những hàng dừa cao vút tỏa bóng mát xuống mặt nước lăn tăn. Mỗi buổi chiều, lũ trẻ thường tụ tập dưới gốc đa đầu xóm để thả diều và chơi ô ăn quan. Người lớn đi làm đồng về ghé quán nước chè xanh bên bến đò, ôn lại chuyện mùa màng năm nay. Khi mặt trời lặn sau rặng tre, làn khói lam tỏa ra từ những mái nhà đơn sơ, mang theo mùi cơm mới thơm lừng khắp cả vùng quê yên bình.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CKMNabcdeghiklmnopqrstuvxyàáèéêìòóôùúăđũơưạảầậắặẻếềểệọỏốồổỗớờụừữ",
+  "difficulty": 6,
+  "objectives": [
+   "Câu đồng đều độ dài giữ biên độ"
+  ],
+  "estimatedCharacters": 423,
+  "contentVersion": "v2",
+  "contentHash": "6efb409f497f89903df9c7489cce0562506c965cdda277287df8180f0d6ba01e"
+ },
+ {
+  "id": "C6-B4-04",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Chuyển nhịp câu rất ngắn – rất dài",
+  "kind": "TEXT",
+  "promptText": "Trời mưa. Người ta chạy. Chợ vắng hẳn đi, chỉ còn vài bà hàng rau ngồi co ro dưới mái bạt, gương mặt hằn lên nỗi lo vì rau úng nước chẳng ai mua. Một chú bé đội tấm bạt nhỏ trên đầu, đứng nép cạnh cột đèn, chăm chú nhìn những giọt nước chảy dọc theo rãnh đường như đang xem một trò chơi thú vị. Mưa ngớt. Nắng xuyên qua kẽ mây. Mọi người lại tụ về, gánh hàng nối nhau ra giữa lòng chợ. Tiếng rao vang lên: ai mua cá không, cá tươi vừa kéo lưới đây! Chợ lại ồn ào như thể cơn mưa chưa từng đến. Chỉ có những vũng nước nhỏ, lấp lánh dưới nắng, còn nhắc rằng ban nãy trời đã khóc. Dù vậy, ai ở chợ cũng hiểu rằng ngày nào cũng có thể gặp mưa, và ngày nào chợ cũng sẽ họp lại sau mưa. Điều giữ người ta ở lại với mảnh đất này, ngoài chuyện buôn bán, còn là tình nghĩa dành cho nhau.",
+  "locale": "vi-VN",
+  "allowedChars": " !,.:CDMNTabcdeghiklmnopqrstuvxyàáâãèéêìòóôùúăĐđĩũơưạảấầậắằẳặẽếềểệỉịọỏốồỗộớờởợụứừữ",
+  "difficulty": 6,
+  "objectives": [
+   "Chuyển nhịp câu rất ngắn – rất dài"
+  ],
+  "estimatedCharacters": 778,
+  "contentVersion": "v2",
+  "contentHash": "312e768eac12263de656326c46623ca4ec49fe86e9f3fa8d2b7a2ddb710f1921"
+ },
+ {
+  "id": "C6-B4-05",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Chuyển trạng thái 3 dạng giữa bài",
+  "kind": "TEXT",
+  "promptText": "Sáng thứ Hai, khu phố nhỏ bên bờ sông đón một cơn gió mát lành báo hiệu tuần làm việc mới đầy hứng khởi. Hàng quán hai bên đường vừa mở cửa, mùi cà phê rang mới quyện cùng hương xôi nóng khiến bước chân người đi làm thêm phần thư thái.\n\n[Phiếu đăng ký #DK204] Đơn vị tổ chức: Trung tâm Văn hóa & Du lịch. Người tham dự ghi rõ {Tên thí sinh} gửi về lienhe@trungtamvh.vn cùng tệp ho_so_ca_nhan trước 16:00 ngày 19/11. Lệ phí trọn gói: 50.000đ * 2 = 100.000đ (giảm 20% cho học sinh).\n\nBên quầy lễ tân, cô nhân viên mỉm cười hỏi:\n- Em đã kiểm tra lại mã số trên phiếu chưa?\n- Dạ rồi ạ! Em vừa điền đủ thông tin và nộp đúng hạn.\n- Cảm ơn em, chúc em có một buổi trải nghiệm thật vui nhé!",
+  "locale": "vi-VN",
+  "allowedChars": "\n !#%&()*,-./0124569:=?@BCDEHKLNPSTV[]_abcdeghiklmnopqrstuvxy{}àáâãéêíóôõùúýăĐđơưạảầậếềểễệỉịọỏốồổộớờởủứừửự",
+  "difficulty": 6,
+  "objectives": [
+   "Chuyển trạng thái 3 dạng giữa bài"
+  ],
+  "estimatedCharacters": 682,
+  "contentVersion": "v2",
+  "contentHash": "8672b98fcbd6f2a8853783bc76185ff24137908284e8a35706e8f9b62dca62ab"
+ },
+ {
+  "id": "C6-B4-06",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Văn bản nhiều dòng kèm danh sách và [ ]",
+  "kind": "TEXT",
+  "promptText": "[Thông tin] ĐĂNG KÝ TÌNH NGUYỆN VIÊN\nKính gửi Ban tổ chức chiến dịch Mùa hè Xanh,\nEm tên là Nguyễn Hoàng Nam, sinh viên năm thứ hai ngành Công nghệ thông tin. Qua thông báo niêm yết tại câu lạc bộ sinh viên, em được biết chương trình đang tuyển tình nguyện viên hỗ trợ dạy tin học cơ bản cho thiếu nhi vùng ngoại thành.\nEm đã chuẩn bị sẵn giáo trình thực hành, có thể tham gia đầy đủ các buổi hướng dẫn cuối tuần và cam kết tuân thủ mọi nội quy của đội.\nRất mong sớm nhận được hồi âm từ Ban tổ chức qua địa chỉ hoangnam@sinhvien.edu.vn.\nTrân trọng cảm ơn!\nNguyễn Hoàng Nam",
+  "locale": "vi-VN",
+  "allowedChars": "\n !,.@BCEGHIKMNQRTUVXY[]abcdeghiklmnoqrstuvyÊÌÝàáâãèêìíóôùĂăĐđơưạảấầẩẫậẵếểễỆệỉịọốồổỗộớợủứừửự",
+  "difficulty": 6,
+  "objectives": [
+   "Văn bản nhiều dòng kèm danh sách và [ ]"
+  ],
+  "estimatedCharacters": 572,
+  "contentVersion": "v2",
+  "contentHash": "a82c7a52d83a6859454267848192de8b11ad1cccad9870d1068b072b821d9c94"
+ },
+ {
+  "id": "C6-B4-07",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Tài liệu quy trình có #, _, [ ], { }",
+  "kind": "TEXT",
+  "promptText": "[Hướng dẫn] Căn cứ Quy chế số 125/QC-CNTT và Tài liệu số 48/HD-KT, toàn bộ tệp dữ liệu sao lưu hệ thống phải đặt tên theo chuẩn không dấu dùng gạch dưới như sao_luu_du_lieu_thang_11, danh_sach_tai_khoan_01 hoặc nhat_ky_van_hanh_2026. Khi gửi báo cáo sự cố, kỹ thuật viên cần gắn nhãn [Khẩn], [Bản lưu] hoặc [Đã xử lý] ngay đầu tiêu đề. Trong biểu mẫu tiếp nhận, các trường dữ liệu bắt buộc được đóng khung gồm {Tên cán bộ}, {Mã nhân sự}, {Bộ phận trực thuộc} và {Số máy lẻ}. Hồ sơ hoàn thiện lưu vào thư mục he_thong/ban_luu/quy_4 theo đúng mã #LT09.",
+  "locale": "vi-VN",
+  "allowedChars": " #,-./01245689BCDHKLMNQST[]_abcdeghiklmnopqrstuvxy{}àáâãêóôùúýăĐđơưạảấầẩẫậắặẻếềểệốồộớờợụứửữựỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Tài liệu quy trình có #, _, [ ], { }"
+  ],
+  "estimatedCharacters": 550,
+  "contentVersion": "v2",
+  "contentHash": "37d40bea41284d53c3dce7d7d6cacc9f81982831e3da7bb4916fefab5975e4ed"
+ },
+ {
+  "id": "C6-B4-08",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Báo cáo số liệu có *, +, =, %, &",
+  "kind": "TEXT",
+  "promptText": "Bản báo cáo quý ba của cửa hàng Văn phòng phẩm & Sách giáo khoa cho thấy doanh thu tháng 7 đạt 182.400.000đ, tháng 8 tăng +14.400.000đ lên 196.800.000đ và tháng 9 đạt 215.000.000đ. Tổng cộng: 182.400.000đ + 196.800.000đ + 215.000.000đ = 594.200.000đ, vượt 14% so với mục tiêu đầu năm. Nhóm mặt hàng chủ lực gồm 800 bộ dụng cụ (75.000đ * 800 = 60.000.000đ). Sang quý bốn, cửa hàng bổ sung thêm ba dòng sản phẩm mới nhằm đáp ứng kịp thời sức mua dịp cuối năm.",
+  "locale": "vi-VN",
+  "allowedChars": " %&()*+,.012456789:=BNSTVabcdghiklmnopqstuvyàáêòóýăđưạảấầẩằặịốồổộớờợụủứửự",
+  "difficulty": 6,
+  "objectives": [
+   "Báo cáo số liệu có *, +, =, %, &"
+  ],
+  "estimatedCharacters": 457,
+  "contentVersion": "v2",
+  "contentHash": "2c76cc99551f6e794a150467991b9cf2d329975aeed70e27364324fd7d4f9e17"
+ },
+ {
+  "id": "C6-B4-09",
+  "title": "Ổn định nhịp độ & Chuyển trạng thái: Tổng hợp ổn định nhịp và chuyển trạng thái",
+  "kind": "TEXT",
+  "promptText": "Mỗi sáng, tôi đều dành mười phút để sắp xếp công việc trong ngày. Tôi ghi ra giấy ba việc quan trọng nhất, rồi tách nhỏ từng việc thành những bước dễ làm. Nhờ vậy, đầu óc bớt rối và tôi biết mình nên bắt đầu từ đâu.\nViệc đầu tiên thường là phần cần nhiều tập trung nhất, ví dụ như viết báo cáo hoặc học một chương sách khó. Làm xong, tôi nghỉ năm phút, uống nước, đứng dậy đi lại, rồi mới sang việc kế tiếp.\nBuổi chiều, tôi dành thời gian trả lời thư, gọi những cuộc điện thoại cần thiết và dọn lại bàn làm việc. Điều tôi học được sau nhiều tháng là: nhịp độ đều đặn quan trọng hơn những lần bứt tốc ngắn ngủi.\nTối đến, tôi viết vài dòng nhật ký, nhìn lại một ngày đã đi qua, và thấy mình thực sự tiến lên từng chút một. Cứ như vậy, mỗi ngày trôi qua giống như một chuỗi những bước nhỏ, đều đặn và có chủ ý, dẫn tôi đến gần hơn với điều mình muốn làm.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.:BCLMNTVabcdghiklmnopqrstuvxyàáâãêìíòóôúýăĐđơưạảấầẫậắặếềểễệỉịọỏốồổỗộớờợụủứừữự",
+  "difficulty": 6,
+  "objectives": [
+   "Tổng hợp ổn định nhịp và chuyển trạng thái"
+  ],
+  "estimatedCharacters": 851,
+  "contentVersion": "v2",
+  "contentHash": "a0fbcea8ea047e5ab1db9a19c84495230bcf81bc20fb5778a0980fac6956f013"
+ },
+ {
+  "id": "C6-B5-01",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~160 từ nhịp mượt",
+  "kind": "TEXT",
+  "promptText": "Buổi sáng mùa thu ở phố cổ thường bắt đầu bằng tiếng bánh xe lăn trên mặt đường lát đá. Những gánh hàng rong đi qua từng ngõ nhỏ, mang theo mùi cốm mới, mùi hoa sữa và hương cà phê vừa pha. Các cụ già mặc áo bông mỏng, chống gậy chậm rãi đi quanh bờ hồ, thỉnh thoảng dừng lại chào nhau bằng một nụ cười hiền. Ở góc phố, bác thợ sửa khóa đã bày sẵn bộ đồ nghề, chiếc ghế gỗ cũ kê sát tường. Trẻ con đeo cặp chạy ào qua, kéo theo tiếng cười vang cả con ngõ. Một chiếc xe đạp cũ dựa vào gốc cây xà cừ, giỏ xe đựng đầy hoa cúc họa mi trắng muốt. Khi nắng lên cao, phố mới thực sự thức dậy, nhộn nhịp nhưng vẫn giữ nét dịu dàng của một nơi đã sống rất lâu giữa lòng thành phố, qua bao nhiêu mùa gió lạnh và mưa phùn. Đến lúc ấy, những người xa quê về thăm cũng đứng lại rất lâu trước một quán nước quen, như thể từng viên gạch, từng mái hiên đều đang thì thầm với họ về ngày xưa. Có người mua mấy bông hoa sữa còn thơm, có người ngồi xuống chiếc ghế nhựa thấp, gọi một ly trà đá và im lặng ngắm dòng người qua lại.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCKMNTabcdeghiklmnopqrstuvxyàáâãéêìòóôõùúăĐđũơưạảấầẫậắằẵặẻếềểỉịọỏốồổỗộớờỞởợụủứừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~160 từ nhịp mượt"
+  ],
+  "estimatedCharacters": 1009,
+  "contentVersion": "v2",
+  "contentHash": "f4d246187cc8fc38883d798489e3316f1069932345fcfdf4af59ecc78f4671c4"
+ },
+ {
+  "id": "C6-B5-02",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~180 từ kèm số liệu và %",
+  "kind": "TEXT",
+  "promptText": "Trong mười năm gần đây, các nghiên cứu về năng lượng tái tạo tại Việt Nam đã ghi nhận nhiều bước tiến đáng chú ý. Nhờ điều kiện địa lý thuận lợi với hơn 2.000 giờ nắng mỗi năm ở dải đất duyên hải và Tây Nguyên, sản lượng điện mặt trời áp mái tăng trung bình +18,5% mỗi năm. Ở nhiều bệnh viện và trạm y tế tuyến huyện, việc lắp đặt hệ thống pin mặt trời công suất 50 kW giúp tiết kiệm khoảng 30% hóa đơn tiền điện hằng tháng, đồng thời giảm hàng chục tấn khí thải ra môi trường.\n\nBên cạnh đó, các chương trình phân loại rác tại nguồn cũng đang được nhân rộng ở nhiều khu dân cư. Khi mỗi hộ gia đình chủ động tách riêng rác hữu cơ, chai nhựa và giấy vụn, tỷ lệ rác có thể tái chế tăng từ 25% lên tới 60%. Những thay đổi tưởng chừng nhỏ bé trong thói quen sinh hoạt hằng ngày lại đóng góp trực tiếp vào mục tiêu xây dựng đô thị xanh và bền vững cho thế hệ tương lai.",
+  "locale": "vi-VN",
+  "allowedChars": "\n %+,.0123568BKNTVWabcdeghiklmnopqrstuvxyàáâãéêìíóôúýăđũơưạảấầậắằặếềểệịỏốồổỗộớờỞởợụủứừữựỷ",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~180 từ kèm số liệu và %"
+  ],
+  "estimatedCharacters": 863,
+  "contentVersion": "v2",
+  "contentHash": "c786bacf642355d94910ead8eb7631238e1357ab969b2d03490310648824a560"
+ },
+ {
+  "id": "C6-B5-03",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~190 từ nhiều khổ chia Enter",
+  "kind": "TEXT",
+  "promptText": "Dọc theo dải đất hình chữ S, mỗi vùng miền lại lưu giữ một kho tàng di sản văn hóa gắn liền với đời sống lao động của cha ông. Từ làn điệu quan họ mượt mà ở Bắc Ninh, nhã nhạc cung đình trang nghiêm tại Thừa Thiên Huế, cho đến đờn ca tài tử mộc mạc giữa vùng sông nước Cần Thơ và Bạc Liêu, âm nhạc dân gian luôn phản ánh tâm hồn lạc quan và tình nghĩa sâu nặng của người Việt.\n\nKhông chỉ hiện diện trong các lễ hội đầu xuân, nghề thủ công truyền thống cũng góp phần tạo nên bản sắc riêng cho từng địa phương. Làng gốm Bát Tràng bên sông Hồng nổi danh với những sản phẩm men rạn tinh xảo có lịch sử hơn 500 năm; khu phố cổ Hội An rực rỡ sắc màu đèn lồng mỗi đêm rằm; còn làng lụa Vạn Phúc lại bền bỉ giữ từng đường thoi dệt nên tấm vải mềm mại.\n\nNgày nay, nhiều bạn trẻ đã kết hợp kỹ thuật hiện đại với mẫu mã truyền thống để đưa sản phẩm làng nghề vươn xa hơn. Việc bảo tồn và phát huy di sản không chỉ là trách nhiệm của cơ quan quản lý, mà còn là niềm tự hào chung của mỗi công dân khi giới thiệu quê hương với bạn bè năm châu.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.05;ABCDHKLNPSTVabcdeghiklmnopqrstuvxyàáâãèêìòóôùúýăđĩũơưạảấầẩẫậắằặẻếềểễệỉịọốồổỗộớờởỡợụủừửữựỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~190 từ nhiều khổ chia Enter"
+  ],
+  "estimatedCharacters": 1029,
+  "contentVersion": "v2",
+  "contentHash": "caf603034e57aef3d6ad4db59a475751bb6dffd5d1a329927c9bcf23543a4223"
+ },
+ {
+  "id": "C6-B5-04",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~210 từ mật độ Shift tên riêng cao",
+  "kind": "TEXT",
+  "promptText": "Lễ hội đua thuyền năm nay quy tụ nhiều đoàn từ các tỉnh bạn. Đội thuyền của xã Phú Hòa do anh Võ Minh Trí làm trưởng đoàn, còn đội của làng Thanh Chiểu có cô Ngô Thị Bích Hạnh dẫn đầu. Từ Cà Mau, đoàn của ông Huỳnh Văn Út đi ghe ngo hơn một trăm cây số để đến Sóc Trăng, mang theo cả trống chiêng lẫn những tấm áo đỏ rực. Ban tổ chức gồm ông Lương Thế Dũng, bà Phạm Ánh Nguyệt, anh Tạ Quang Hưng và chị Kiều Mỹ Duyên đã chuẩn bị cho giải đấu suốt ba tháng. Trọng tài trưởng, thầy Đoàn Hữu Thắng, nhắc nhở các đội giữ đúng luật; còn nhà báo Lý Thanh Sơn thì đứng trên bờ đê ghi lại từng khoảnh khắc. Cuối buổi, đội Phú Hòa giành giải nhất, nhưng cả Thanh Chiểu và Cà Mau đều nhận được những tràng pháo tay không kém. Khi hồi trống cuối cùng vang lên, hàng nghìn người hò reo trên bờ sông. Anh Trí bước lên bục nhận cúp, giọng nghẹn lại khi nhắc tên từng thành viên trong đội. Cô Hạnh ôm lấy các cô gái trẻ, còn ông Út giơ cao tấm cờ nhỏ, bảo năm sau nhất định sẽ trở lại.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.;ABCDHKLMNPQSTVabcdeghiklmnopqrstuvxyÁÚàáâãéêìíòóôõùúýăĐđũơưạảấầẩẫậắẹẻẽếềểễệỉịọỏốồổộớờởợụủứừữựỳỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~210 từ mật độ Shift tên riêng cao"
+  ],
+  "estimatedCharacters": 970,
+  "contentVersion": "v2",
+  "contentHash": "9a63f4e38eda896df54020bc2e79c69319e1692d1b4dfa5882c99edcac97cbdb"
+ },
+ {
+  "id": "C6-B5-05",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~220 từ lời thoại và dấu biểu cảm",
+  "kind": "TEXT",
+  "promptText": "Cuối tháng Chạp, con hẻm nhỏ nhà tôi bỗng rộn ràng hẳn lên bởi mùi lá dong tươi và tiếng cười nói râm ran từ sáng sớm. Bà ngoại ngồi trên chiếc chiếu cói trải giữa sân, đôi tay gầy guộc thoăn thoắt lau từng tàu lá xanh mướt rồi xếp ngay ngắn thành từng chồng cao. Ngồi cạnh bà, tôi lóng ngóng gấp góc lá, vừa căn chỉnh vừa hỏi:\n- Ngoại ơi, sao bánh ngoại gói lúc nào cũng vuông vức mà không cần dùng khuôn gỗ ạ?\nBà cười hiền, đôi mắt ánh lên vẻ dịu dàng:\n- Quen tay thôi cháu ạ! Gói bánh cũng giống như làm mọi việc trong đời, cứ bình tĩnh, chắc tay ở từng nếp gấp thì tự nhiên sẽ đẹp.\n\nChiều xuống, nồi bánh chưng đỏ lửa đặt ngay góc vườn. Mấy đứa trẻ trong xóm xúm xít quanh bếp than hồng, đứa nướng khoai lang, đứa nghe ông nội kể chuyện Tết thời bao cấp. Khói bếp cay xè mắt nhưng chẳng ai chịu đứng dậy đi vào nhà. Ngoài đầu ngõ, tiếng rao bán cành đào muộn vọng lại xa dần trong màn sương lạnh.\n\nNhiều năm sau, dù đã đi làm ở thành phố lớn, mỗi lần ngửi thấy mùi khói bếp thoang thoảng trong gió cuối đông, lòng tôi lại bồi hồi nhớ về góc sân nhỏ, nồi bánh sôi lục bục suốt đêm và lời dặn giản dị của bà ngoại năm nào.",
+  "locale": "vi-VN",
+  "allowedChars": "\n !,-.:?BCGKMNQTabcdeghiklmnopqrstuvxyàáâãèêìíòóôõùúăđĩũơưạảấầậắẳặẹẻẽếềểệỉịọỏốồỗộớờởụủứừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~220 từ lời thoại và dấu biểu cảm"
+  ],
+  "estimatedCharacters": 1124,
+  "contentVersion": "v2",
+  "contentHash": "2f2ffa9af8d9ea99878f5f1cfb6c27d64d97d5782c5492986fd5ff749101b328"
+ },
+ {
+  "id": "C6-B5-06",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~240 từ kỹ thuật – lưu trữ (#, _, [ ], { })",
+  "kind": "TEXT",
+  "promptText": "[Quy định] Hướng dẫn lập mã đơn hàng của trung tâm phân phối văn phòng phẩm như sau. Mỗi phiếu xuất kho bắt đầu bằng ký hiệu #DH kèm bốn chữ số thứ tự, dấu gạch chéo và mã khu vực như #DH1024/MB hoặc #DH2085/MN. Tên tệp bảng kê chi tiết đặt theo quy chuẩn bang_ke_xuat_kho_2026 và gắn nhãn [Chính thức] trước khi chuyển sang bộ phận kế toán qua hộp thư ketoan@phanphoi.vn. Đối với đơn hàng từ 50 thùng trở lên, nhân viên nhập liệu ghi rõ {Tên đại lý} và {Mã số thuế} vào biểu mẫu điện tử để hệ thống tự động áp dụng mức chiết khấu thương mại.\n\nKhi phát sinh điều chỉnh số lượng giao nhận tại kho trung chuyển, thủ kho lập biên bản bổ sung mang mã #BS kèm số phiếu gốc và chuyển tới thư mục dieu_chinh_kho/nam_2026. Mọi chỉnh sửa chỉ có hiệu lực sau khi trưởng bộ phận gắn trạng thái [Đã duyệt] trên hệ thống quản lý tập trung trước 17 giờ cùng ngày.",
+  "locale": "vi-VN",
+  "allowedChars": "\n #,./01245678@BCDHKMNQST[]_abcdeghiklmnopqrstuvxy{}àáâãèéêíòóõùýăĐđơưạảấầẩẫậắằặếềểệỉịọốổỗộớờởợụủứừửữự",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~240 từ kỹ thuật – lưu trữ (#, _, [ ], { })"
+  ],
+  "estimatedCharacters": 849,
+  "contentVersion": "v2",
+  "contentHash": "bfab8e66d93dcb885704d722c6fdee068e340c1aa71daddc7c37124e87867cc0"
+ },
+ {
+  "id": "C6-B5-07",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~250 từ báo cáo tài chính (*, +, =, %, &)",
+  "kind": "TEXT",
+  "promptText": "Năm nay, nhà máy cấp nước sạch của thành phố công bố tổng sản lượng đạt 125 triệu mét khối, tăng +8,4% so với kế hoạch đề ra. Hệ thống đường ống truyền dẫn do Ban Kỹ thuật & Vận hành nâng cấp tại 14 phường nội thành giúp giảm tỷ lệ thất thoát nước từ 16,5% xuống còn 11,2%. Bên cạnh đó, phòng thí nghiệm chất lượng nước thực hiện 3.600 mẫu kiểm tra định kỳ mỗi quý, bảo đảm 100% chỉ số an toàn trước khi cấp tới từng hộ gia đình.\n\nVề quyết toán bảo dưỡng định kỳ, hạng mục thay van áp lực gồm 40 bộ (2.500.000đ * 40 = 100.000.000đ) cùng chi phí hiệu chuẩn đồng hồ tổng là 35.000.000đ, nâng mức chi lên 100.000.000đ + 35.000.000đ = 135.000.000đ. Trong giai đoạn tới, đơn vị tiếp tục đầu tư trạm bơm tăng áp mới giúp nâng cao năng lực cung ứng cho cả khu vực.",
+  "locale": "vi-VN",
+  "allowedChars": "\n %&()*+,.01234568=BHKNTVabcdghiklmnopqrstuvxyàáâéêìíòóôùúýăđơưạảấầẩẫậếềểệỉịốồổỗộớờỡợụủứừựỳỷỹ",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~250 từ báo cáo tài chính (*, +, =, %, &)"
+  ],
+  "estimatedCharacters": 757,
+  "contentVersion": "v2",
+  "contentHash": "1ef7e7df9ffdb26ec7b6bc3969748c1b7f239b39f45318bd49c8e4d2b2802e40"
+ },
+ {
+  "id": "C6-B5-08",
+  "title": "Sức bền đường dài toàn bàn phím: Sức bền ~270 từ hồ sơ tổng hợp đủ 12 ký hiệu",
+  "kind": "TEXT",
+  "promptText": "[Báo cáo] KẾT QUẢ HOẠT ĐỘNG QUÝ 4/2026\nĐơn vị thực hiện: Phòng Hành chính & Tổng hợp (Mã hồ sơ #BC2026-Q4)\nDựa trên Thông tri số 312/TB-BGD và kế hoạch công tác năm học 2026-2027, tổ công tác xin báo cáo tổng hợp các chỉ tiêu đã hoàn thành trong quý bốn như sau:\n\n1. Công tác số hóa và lưu trữ tài liệu:\nToàn bộ 420 hồ sơ giấy đã được kiểm đếm, gắn mã phân loại từ #HS001 đến #HS420 và lưu chuẩn theo cấu trúc thu_muc_2026/quy_4. Tỷ lệ hoàn thành đạt 98,5%, vượt +8,5% so với chỉ tiêu đầu năm. Tệp danh mục chi tiết được đặt tên danh_muc_luu_tru_q4 và chia sẻ nội bộ.\n\n2. Quyết toán kinh phí mua sắm thiết bị:\nHạng mục văn phòng phẩm gồm 18 bộ dụng cụ (125.000đ * 18 = 2.250.000đ), hạng mục bảo trì máy in là 1.450.000đ và khoản đóng quyển hồ sơ là 800.000đ. Số tiền giải ngân thực tế: 2.250.000đ + 1.450.000đ + 800.000đ = 4.500.000đ, tiết kiệm được 10% so với mức kinh phí dự trù.\n\n3. Kiến nghị và đầu mối tiếp nhận:\nĐề nghị các bộ phận rà soát mục {Tên nhân sự}, {Chức vụ} và chuyển phản hồi trước 17:00 ngày 28/12/2026 tới địa chỉ tonghop@donvi.gov.vn. Cảm ơn sự phối hợp nghiêm túc của quý anh chị!",
+  "locale": "vi-VN",
+  "allowedChars": "\n !#%&()*+,-./0123456789:=@BCDGHKMNOPQSTU[]_abcdeghiklmnopqrstuvxy{}ÝàáâãêìíòóôùúýăĐđơưẠạẢảấầẩậắặẻẾếềểệỉịọốồổỘộớợụủứừữựỷ",
+  "difficulty": 6,
+  "objectives": [
+   "Sức bền ~270 từ hồ sơ tổng hợp đủ 12 ký hiệu"
+  ],
+  "estimatedCharacters": 1102,
+  "contentVersion": "v2",
+  "contentHash": "d5247e6836501438a7adb8d847f57310afe466580d171b13b4084d014d69225d"
+ },
+ {
+  "id": "C6-B5-09",
+  "title": "Sức bền đường dài toàn bàn phím: Tổng duyệt sức bền toàn bàn phím (~290 từ)",
+  "kind": "TEXT",
+  "promptText": "[Tổng duyệt] HÀNH TRÌNH LÀM CHỦ BÀN PHÍM MƯỜI NGÓN\n\nHọc gõ phím mười ngón thoạt đầu tưởng như một bài tập cơ học khô khan, nhưng thực chất lại là quá trình rèn luyện tính kiên nhẫn và sự tập trung cao độ. Ở những ngày đầu tiên, bạn chỉ đặt tám ngón tay lên hàng phím cơ sở, làm quen điểm tựa vật lý rồi nhẫn nại gõ từng cụm ký tự ngắn. Vài tuần sau, khi bản đồ ba hàng chữ đã hằn sâu vào trí nhớ cơ bắp, đôi tay bạn bắt đầu chuyển sang lớp bộ gõ tiếng Việt, xử lý mượt mà cả bảy chữ cái đặc thù, năm dấu thanh và những tổ hợp cùng ngón từng gây khựng nhịp.\n\nBước sang giai đoạn soạn thảo chuyên sâu, thử thách không còn nằm ở từng chữ riêng lẻ mà nằm ở khả năng giữ nhịp ổn định trên văn bản dài có xen kẽ tên riêng, số liệu và ký hiệu đặc biệt. Chẳng hạn, khi nhập bản tin trích từ Quyết định số 409/QĐ-VP của Ban Tổ chức & Truyền thông, bạn cần gõ liền mạch mã đăng ký #TT409, tỷ lệ tham dự 96,4% (tăng +12% so với đợt khảo sát trước), bảng tính nhanh 45.000đ * 60 = 2.700.000đ, hộp thư nhận bài bantochuc@hoithi.vn, tên tệp bai_du_thi_2026 và phần thông tin mẫu {Họ và tên} mà mắt vẫn hướng thẳng lên màn hình.\n\nĐiều đáng quý nhất sau hàng chục giờ luyện tập không chỉ là con số tốc độ hiển thị cuối mỗi bài, mà là cảm giác tự do khi ý nghĩ tuôn chảy thẳng thành câu chữ trên trang viết. Hãy giữ cổ tay thả lỏng, hít thở đều và duy trì độ chính xác vững vàng đến tận dấu chấm cuối cùng!",
+  "locale": "vi-VN",
+  "allowedChars": "\n !#%&()*+,-./01245679=@BCGHILMNPQRTV[]_abcdeghiklmnopqrstuvxy{}ÀÌÍÓàáâãèêìíòóôõùýăĐđĩơƯưạảấầẫậắằẳặẻẽếềểệỉịọỏốồổỗộớỜờỞởợụỦủứừửữựỷ",
+  "difficulty": 6,
+  "objectives": [
+   "Tổng duyệt sức bền toàn bàn phím (~290 từ)"
+  ],
+  "estimatedCharacters": 1389,
+  "contentVersion": "v2",
+  "contentHash": "f86f8397eda419d907eed3ff8d74f29d60c1891c485a1f5a87fbdaa61afe6b7b"
+ }
+]

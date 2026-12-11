@@ -1,0 +1,677 @@
+[
+ {
+  "id": "C5-B1-01",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 60–70 từ câu ngắn đều nhịp",
+  "kind": "TEXT",
+  "promptText": "Mỗi sáng, bà ngoại dậy từ lúc năm giờ để quét sân và tưới mấy chậu cúc vàng trước hiên. Khi mặt trời lên cao, cả nhà mới ngồi quanh mâm cơm nhỏ. Mẹ múc cháo nóng cho từng người, còn ba rót trà vào những chiếc chén sứ. Tiếng muỗng chạm bát vang lên đều đều, hòa với tiếng gà gáy từ xóm bên kia. Ăn xong, mỗi người lại lo việc riêng của mình.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.KMTabcdghiklmnoqrstuvxyàáâéêìòóúĂăđơưạảấậặẹếềểệỏồỗớờủứừữ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 60–70 từ câu ngắn đều nhịp"
+  ],
+  "estimatedCharacters": 340,
+  "contentVersion": "v2",
+  "contentHash": "9a4260efc96681b102a72dcb48f2b508f8f9a6514fc73099a177761a71ada126"
+ },
+ {
+  "id": "C5-B1-02",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 70–80 từ câu trung bình",
+  "kind": "TEXT",
+  "promptText": "Lớp mười hai của Quân học tiết đầu tiên vào thứ Hai với môn Ngữ văn. Cô giáo phát cho mỗi bàn một tờ giấy khổ lớn rồi yêu cầu các bạn cùng vẽ sơ đồ tư duy cho bài thơ vừa đọc. Cả lớp bàn tán rôm rả, có nhóm chọn màu xanh, có nhóm chọn màu đỏ. Đến cuối giờ, những tờ giấy đầy chữ và hình được dán lên tường để mọi người cùng xem.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CHLNQabcdeghiklmnoprstuvxyàáâêìóôùăĐđơưạảấầẽếểọỏốồổỗộớờợủứừữ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 70–80 từ câu trung bình"
+  ],
+  "estimatedCharacters": 328,
+  "contentVersion": "v2",
+  "contentHash": "7529acd88729663649208b892c2e4de20176b63fcfe99b92879c4f7ca2999248"
+ },
+ {
+  "id": "C5-B1-03",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 80–90 từ câu dài nhiều phẩy",
+  "kind": "TEXT",
+  "promptText": "Chị Hạnh làm kế toán cho một cửa hàng vật liệu xây dựng ở cuối đường. Đầu mỗi tháng, chị đối chiếu hóa đơn nhập hàng với sổ sách, rồi lập bảng tổng hợp gửi cho chủ cửa hàng. Việc này đòi hỏi sự cẩn thận, vì chỉ cần nhầm một con số là cả bảng phải làm lại. Nhờ thói quen kiểm tra hai lần, chị hiếm khi mắc lỗi và luôn nộp báo cáo đúng hạn.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CHNVabcdeghiklmnopqrstuvxyàáâìòóôúĐđơưạảầẩậắếểệỉịỏốồổỗộớờởợủửự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 80–90 từ câu dài nhiều phẩy"
+  ],
+  "estimatedCharacters": 338,
+  "contentVersion": "v2",
+  "contentHash": "0d9150a7831a7a90aac4e5586e0b5686a3be5f9ba274fa3d7c9339842811a22b"
+ },
+ {
+  "id": "C5-B1-04",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 80–90 từ mật độ thanh điệu cao",
+  "kind": "TEXT",
+  "promptText": "Thùy rất thích chụp ảnh các loài hoa dại ven đường. Cô thường dậy sớm, mang theo chiếc máy cũ mua lại của anh trai, đi bộ dọc theo con đê phía sau làng. Những giọt sương còn đọng trên cánh hoa tím làm bức ảnh trông trong veo. Về nhà, Thùy chọn ra vài tấm đẹp nhất, in ra và dán vào cuốn sổ nhỏ như một bộ sưu tập riêng, mỗi tấm đều ghi chú ngày chụp bằng nét chữ nắn nót.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CNTVabcdeghilmnoprstuvyàáéêíòóôùúđũơưạảấậắằẹếềọỏốổỗộớờụủứữ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 80–90 từ mật độ thanh điệu cao"
+  ],
+  "estimatedCharacters": 371,
+  "contentVersion": "v2",
+  "contentHash": "d477bceb4baceaaffc0dc58445cdeb8ef5482b9d750bce98eab7ca3988599447"
+ },
+ {
+  "id": "C5-B1-05",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 90–100 từ xen câu ngắn – dài",
+  "kind": "TEXT",
+  "promptText": "Chiều qua, bầu trời Huế bỗng tối sầm lại dù mới ba giờ. Gió từ phía sông Hương thổi mạnh, cuốn theo những chiếc lá vàng bay tán loạn khắp mặt đường. Chỉ một lát sau, mưa đổ xuống như trút nước, làm người đi đường vội vã tìm chỗ trú. Tới tận tối, mưa mới ngớt dần, để lại không khí mát lạnh và mùi đất ẩm thoang thoảng, khiến ai cũng muốn quàng thêm chiếc khăn mỏng khi ra ngoài.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CGHTabcdeghiklmnopqrstuvxyàáãêìíóôùúăđũơưạảấầẩậắặếềểỉỏốổỗộớờừữ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 90–100 từ xen câu ngắn – dài"
+  ],
+  "estimatedCharacters": 378,
+  "contentVersion": "v2",
+  "contentHash": "ba16f6e5eecde4bc2214cc48b68eb563580e455374be3e7696b9fbf3c6b7c7e7"
+ },
+ {
+  "id": "C5-B1-06",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 90–100 từ nhiều từ láy và vần dài",
+  "kind": "TEXT",
+  "promptText": "Con đường nối bến xe về khu trung tâm thường rất đông vào giờ tan tầm. Dòng xe nối đuôi nhau nhích từng chút một dưới hàng cây xanh mát. Anh Dũng chọn đi xe buýt để vừa đọc sách vừa tránh khói bụi. Khi tới ngã tư lớn, đèn tín hiệu chuyển nhịp đều đặn giúp mọi phương tiện di chuyển trật tự hơn. Về đến nhà, anh luôn cảm thấy thoải mái vì không phải tự lái xe đường dài.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.ACDKVabcdeghiklmnoprstuvxyàáâãèìíòóôúýđũơưảấầậặếềểệịọốộớờụừự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 90–100 từ nhiều từ láy và vần dài"
+  ],
+  "estimatedCharacters": 369,
+  "contentVersion": "v2",
+  "contentHash": "e03258eca3b80f9a97202013bd775e2b73d2cd70f0f9f66eb4e10d1469041a76"
+ },
+ {
+  "id": "C5-B1-07",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 100–110 từ nhiều tên riêng",
+  "kind": "TEXT",
+  "promptText": "Chiếc đồng hồ quả lắc trong phòng khách nhà ông Sáu đã gần bốn mươi tuổi. Vỏ gỗ của nó sậm màu theo năm tháng, mặt kính hơi ngả vàng, nhưng tiếng chuông vẫn trầm ấm và chính xác. Mỗi tuần, ông lên dây cót một lần và lau bụi bằng mảnh vải mềm. Lũ cháu nội thích đứng nghe chuông điểm giờ, rồi đếm xem nó đã ngân lên bao nhiêu tiếng, coi đó như một trò chơi nho nhỏ giữa những buổi chiều rảnh rỗi.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CLMSVabcdeghiklmnopqrstuvxyàáâãêíòóôăđũơưảấầẫậắằặếềểỏốồổỗộờụủứữ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 100–110 từ nhiều tên riêng"
+  ],
+  "estimatedCharacters": 395,
+  "contentVersion": "v2",
+  "contentHash": "3d9f6bcb7d9ad2b0c74b6f53ad3b7d814dcaa054d997541913af37cf8ec754c3"
+ },
+ {
+  "id": "C5-B1-08",
+  "title": "Luồng đoạn văn & Look-Ahead: Đoạn 100–110 từ nhiều dấu câu",
+  "kind": "TEXT",
+  "promptText": "Cuối tuần này, nhóm bạn của Lan hẹn nhau đạp xe ra bãi sông cắm trại một đêm. Sáng thứ Bảy, mọi người mang theo lều, bếp ga nhỏ và một túi lớn đựng đồ ăn. Họ dựng lều dưới hàng phi lao, nhóm bếp nấu mì rồi chơi bài đến khi trời nhá nhem. Tối đến, cả nhóm nằm nhìn trời đầy sao, kể cho nhau nghe những chuyện hồi nhỏ, cười đến mức phải ôm bụng mà vẫn chẳng ai muốn đi ngủ sớm.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BCHLSTabcdeghiklmnoprstuvxyàáãêìóôúăđơưạảấầẫắằẳẹếềểệọỏốồộớờụủứữự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn 100–110 từ nhiều dấu câu"
+  ],
+  "estimatedCharacters": 375,
+  "contentVersion": "v2",
+  "contentHash": "d5642e740611ef4324d4e7546f13cc00e7d09cb241153d930db60bd8e1c82bc5"
+ },
+ {
+  "id": "C5-B1-09",
+  "title": "Luồng đoạn văn & Look-Ahead: Tổng hợp luồng đoạn văn liền mạch",
+  "kind": "TEXT",
+  "promptText": "Thị trấn nhỏ nơi Khoa lớn lên có một khu chợ họp từ rất sớm. Người bán rau bày hàng ngay trên vỉa hè, tiếng mặc cả râm ran khắp lối đi. Bà Tư bán bánh bò đã đứng ở góc chợ hơn hai chục năm, ai đi ngang cũng chào một tiếng. Khoa thích nhất là mùi bánh mới hấp quyện với hương cà phê từ quán đối diện. Mỗi lần về thăm quê, cậu đều ghé chợ, mua vài chiếc bánh rồi lặng lẽ ngồi ăn bên bậc thềm cũ, thấy lòng nhẹ đi hẳn sau những tháng ngày bận rộn nơi thành phố xa.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.BKMNTabcdghiklmnopqrstuvxyàáâãèéêíòóùăđũơưảấầậắẳặẹẽếềệỉịọỏốồỗộớờởợụứừữ",
+  "difficulty": 5,
+  "objectives": [
+   "Tổng hợp luồng đoạn văn liền mạch"
+  ],
+  "estimatedCharacters": 461,
+  "contentVersion": "v2",
+  "contentHash": "f92dd831f15768e0b66d7420b10080977377ad47111ab1c32d01b39504f88278"
+ },
+ {
+  "id": "C5-B2-01",
+  "title": "Phím Enter & Bố cục nhiều dòng: Chia 2 khổ văn tách bằng Enter",
+  "kind": "TEXT",
+  "promptText": "Chiều thứ Sáu, thư viện trường mở cửa muộn hơn thường lệ để các bạn lớp chín có thêm thời gian tìm tài liệu ôn thi. Cô thủ thư đặt sẵn trên bàn mấy chồng đề cương đã được in ra. Có bạn đứng chọn mãi mà vẫn chưa quyết được.\nGần năm giờ, bác bảo vệ đi dọc hành lang nhắc mọi người chuẩn bị ra về. Các bạn gom sách, xếp ghế gọn vào bàn rồi lần lượt rời phòng đọc. Cô thủ thư tắt đèn từng dãy kệ, đứng nhìn khoảng sân vắng dần dưới nắng chiều.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.CGSabcdghiklmnopqrstuvxyàáâãèêìíòóôăđơưạảấầẩẫắẵặếềểệịọồộớờởợủứừử",
+  "difficulty": 5,
+  "objectives": [
+   "Chia 2 khổ văn tách bằng Enter"
+  ],
+  "estimatedCharacters": 439,
+  "contentVersion": "v2",
+  "contentHash": "a3e64b0c6be93853625d4298d46a8c6724832e3dd3b6855079a33f8a89ff0dc7"
+ },
+ {
+  "id": "C5-B2-02",
+  "title": "Phím Enter & Bố cục nhiều dòng: Chia 3 khổ văn đều nhau",
+  "kind": "TEXT",
+  "promptText": "Hôm nay đội văn nghệ của lớp tập bài mới ngay sau giờ ra chơi dài. Bạn Phương đảm nhận phần múa, còn Khánh chơi đàn bầu.\nCô chủ nhiệm ngồi dưới góp ý từng động tác nhỏ, nhắc các bạn đứng đúng vị trí và giữ nhịp thật đều. Phương múa xong, thở dốc mà mắt vẫn sáng rỡ.\nĐến cuối buổi, cả nhóm hát trọn bài một lần, và tiếng vỗ tay của cô vang lên rất to. Cả nhóm nhìn nhau cười, hẹn tuần sau tập tiếp phần điệp khúc.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.BCHKPabcdghiklmnoprstuvxyàáêìíòóôúýăĐđơưạảấầẫậắẹếềệịọỏốồổỗộớờởỡủứừữ",
+  "difficulty": 5,
+  "objectives": [
+   "Chia 3 khổ văn đều nhau"
+  ],
+  "estimatedCharacters": 412,
+  "contentVersion": "v2",
+  "contentHash": "56f07a013fd4f5d7f718518f553b14050a8b06fb25480372c98bcd6b30573690"
+ },
+ {
+  "id": "C5-B2-03",
+  "title": "Phím Enter & Bố cục nhiều dòng: Ngắt dòng liên tục tần suất Enter cao",
+  "kind": "TEXT",
+  "promptText": "Bình minh lên trên cánh đồng phía tây, sương còn đọng thành hạt trên những ngọn cỏ gà.\nNgười nông dân đẩy xe cải tiến chở phân ra ruộng, bước chân chắc nịch trên bờ đất ẩm.\nCon trâu già chậm rãi bước theo sau chủ, thỉnh thoảng lại ngoái nhìn đàn bê con chạy lon ton.\nĐàn cò trắng bay lượn một vòng rồi đậu xuống bờ mương.\nXa xa, khói bếp nhà ai bắt đầu lan nhẹ trên mái rạ.\nMột ngày mới của làng quê cứ thế bắt đầu.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.BCMNXabcdeghiklmnopqrstuvxyàáâãêìíòóôĐđơưạảấầẩậắẹếỉịọỏốồộớờởợủứữ",
+  "difficulty": 5,
+  "objectives": [
+   "Ngắt dòng liên tục tần suất Enter cao"
+  ],
+  "estimatedCharacters": 415,
+  "contentVersion": "v2",
+  "contentHash": "51cfa81b0340d206d17acf919aeabc5b5fc5de93b14b1d3ba36b33fb3ea58231"
+ },
+ {
+  "id": "C5-B2-04",
+  "title": "Phím Enter & Bố cục nhiều dòng: Danh sách gạch đầu dòng (-)",
+  "kind": "TEXT",
+  "promptText": "Danh sách đồ cần mang khi cắm trại cuối tuần:\n- lều hai người và tấm trải chống ẩm\n- túi ngủ mỏng cùng chiếc gối hơi\n- đèn pin kèm một bộ pin dự phòng\n- bình nước, bát nhựa và đũa gấp gọn\n- bánh mì, xúc xích, trà gói, vài trái chuối\n- thuốc chống muỗi và chiếc khăn lớn\n- áo khoác nhẹ phòng khi trời trở lạnh về đêm\n- vài viên kẹo gừng cho buổi sáng sương\n- túi nhỏ đựng rác để mang về",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,-:Dabcdghiklmnoprstuvxàáèêìíòóùúăđũơưạảấầẩắẹếềểọỏốồổỗộớờởủừự",
+  "difficulty": 5,
+  "objectives": [
+   "Danh sách gạch đầu dòng (-)"
+  ],
+  "estimatedCharacters": 385,
+  "contentVersion": "v2",
+  "contentHash": "e155a4e6d730af2442e39d8a55d50d831de6ac836abb8ba22e9a627797f11a15"
+ },
+ {
+  "id": "C5-B2-05",
+  "title": "Phím Enter & Bố cục nhiều dòng: Danh sách đánh số (1. 2. 3.)",
+  "kind": "TEXT",
+  "promptText": "Quy trình vệ sinh bàn phím máy tính định kỳ:\n1. Tắt nguồn máy tính và rút dây kết nối bàn phím ra khỏi cổng cắm.\n2. Nghiêng nhẹ bàn phím rồi lắc đều để bụi bẩn rơi ra ngoài.\n3. Dùng chổi lông mềm quét sạch kẽ hở giữa các hàng phím.\n4. Lau bề mặt phím bằng khăn vải ẩm đã vắt thật ráo nước.\n5. Để khô tự nhiên khoảng 15 phút trước khi cắm lại và sử dụng.",
+  "locale": "vi-VN",
+  "allowedChars": "\n .12345:DLNQTabcdghiklmnopqrstuvyàáâãéêìíôùúăĐđơưạảẩậắằặẹẽếềểệịỏốồổớởụửữựỳ",
+  "difficulty": 5,
+  "objectives": [
+   "Danh sách đánh số (1. 2. 3.)"
+  ],
+  "estimatedCharacters": 353,
+  "contentVersion": "v2",
+  "contentHash": "714c51cbe33f10d16eb6ef849ba094ee2cc4fe66d1fa79e75ff802279e4cbc14"
+ },
+ {
+  "id": "C5-B2-06",
+  "title": "Phím Enter & Bố cục nhiều dòng: Bố cục phân cấp đánh số và gạch đầu dòng",
+  "kind": "TEXT",
+  "promptText": "Kế hoạch chuẩn bị chuyến tham quan bảo tàng cuối tuần:\n1. Giấy tờ và đồ dùng học tập:\n- thẻ học sinh cùng phiếu xác nhận đi thực tế\n- cuốn sổ ghi chép nhỏ và hai cây bút bi\n- tập tài liệu hướng dẫn tham quan theo nhóm\n2. Đồ ăn nhẹ và vật dụng cá nhân:\n- bình nước lọc cá nhân loại nhỏ gọn\n- hộp bánh quy, trái cây sạch và khăn giấy\n- mũ vải mềm phòng khi đi bộ ngoài sân\n3. Quy định bảo vệ môi trường:\n- bỏ vỏ bánh và chai rỗng đúng thùng phân loại",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,-.123:GKQabcdeghiklmnopqrstuvxyàáâéìòóôùúăĐđũưạảấầẩẫậẹẻếềệịọỏốồổỗộớờụự",
+  "difficulty": 5,
+  "objectives": [
+   "Bố cục phân cấp đánh số và gạch đầu dòng"
+  ],
+  "estimatedCharacters": 448,
+  "contentVersion": "v2",
+  "contentHash": "299651c4106d1ee94d58b6daaaef95fb24ee423909ab95bcf4f700203aa76b38"
+ },
+ {
+  "id": "C5-B2-07",
+  "title": "Phím Enter & Bố cục nhiều dòng: Bố cục đối thoại chuyển dòng liên tiếp",
+  "kind": "TEXT",
+  "promptText": "Trước giờ vào thư viện, hai bạn nhỏ trò chuyện bên hiên:\n- Minh ơi, cậu đã mượn xong cuốn sách lịch sử chưa?\n- Mình mượn rồi! Nhưng tủ truyện ngắn ở tầng hai hôm nay đóng để kiểm kê.\n- Vậy tụi mình xuống phòng đọc tầng một tìm tài liệu trước nhé?\n- Đồng ý luôn! Cậu nhớ giữ yên lặng khi bước qua cửa kính đấy.\n- Mình nhớ mà, đi nhanh kẻo hết bàn gần cửa sổ!",
+  "locale": "vi-VN",
+  "allowedChars": "\n !,-.:?CMNTVabcghiklmnopqrstuvxyàáãéêìíòóôýĐđơưạấầậắặẻếểệịọỏốồổộớờởợụủửữ",
+  "difficulty": 5,
+  "objectives": [
+   "Bố cục đối thoại chuyển dòng liên tiếp"
+  ],
+  "estimatedCharacters": 357,
+  "contentVersion": "v2",
+  "contentHash": "cae4c757358f07467d7c42ecdcda5777612f659f95f976b44a9e7e1dbdd9d930"
+ },
+ {
+  "id": "C5-B2-08",
+  "title": "Phím Enter & Bố cục nhiều dòng: Bố cục 3 phần (tiêu đề – thân – ký tên)",
+  "kind": "TEXT",
+  "promptText": "THÔNG BÁO\nDo hệ thống cấp nước của khu chung cư cần được bảo trì định kỳ, ban quản lý xin thông báo đến toàn thể cư dân.\nNguồn nước sẽ tạm ngừng từ 8 giờ đến 14 giờ ngày thứ Tư tuần tới.\nQuý vị vui lòng trữ sẵn nước sinh hoạt từ trước để thuận tiện sử dụng. Trong thời gian này, các vòi nước dự phòng ở sân chung cư vẫn mở.\nCần hỗ trợ thêm xin liên hệ tổ bảo vệ tại tầng một.\nMong nhận được sự cảm thông của quý cư dân.\nBan quản lý khu chung cư Bình An",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.148ABCDGHMNOQTabcdghiklmnopqrstuvxyÁÔàáâêìòôýđưạảấầẫậẵẽếểệịốồổỗộớờởợụủứừửữựỳ",
+  "difficulty": 5,
+  "objectives": [
+   "Bố cục 3 phần (tiêu đề – thân – ký tên)"
+  ],
+  "estimatedCharacters": 452,
+  "contentVersion": "v2",
+  "contentHash": "59e0847426e63a06d560033ebaf3388d4841df543915a50592eed2a4ae78e3ae"
+ },
+ {
+  "id": "C5-B2-09",
+  "title": "Phím Enter & Bố cục nhiều dòng: Tổng hợp thao tác Enter và bố cục",
+  "kind": "TEXT",
+  "promptText": "Nhật ký cuối tuần của Đạt\nSáng thứ Bảy, tôi theo ba ra chợ phiên mua cây giống về trồng. Hàng trăm chậu hoa giấy, cúc họa mi và cây hương thảo xếp dọc lối đi tỏa hương dễ chịu.\nChiều về, hai cha con cùng xới đất, bón phân vi sinh rồi đặt từng chậu cây lên ban công đầy nắng.\nTối đến, cả nhà quây quần trò chuyện bên bàn ăn nóng hổi, vừa dùng bữa vừa bàn kế hoạch dựng giàn leo cho góc vườn nhỏ thêm xanh mát.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.BCHNSTabcdeghiklmnopqrstuvxyàáâêòóôùúýăĐđơưạảấầậắặếềễệịọỏốồổớờợủứừữự",
+  "difficulty": 5,
+  "objectives": [
+   "Tổng hợp thao tác Enter và bố cục"
+  ],
+  "estimatedCharacters": 408,
+  "contentVersion": "v2",
+  "contentHash": "131a8bd094acebbfa5c4ef633ba2d97999cbc06b9587479b2618329eb934d817"
+ },
+ {
+  "id": "C5-B3-01",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc thư trao đổi chuẩn",
+  "kind": "TEXT",
+  "promptText": "Kính gửi cô Diệp,\nEm là Tuấn Kiệt, học sinh lớp 10A2. Em xin phép được nghỉ học ngày thứ Năm để đưa bà đi khám mắt theo lịch đã hẹn từ tháng trước.\nBạn Phúc ngồi cạnh sẽ chép bài giúp, và khi trở lại lớp, em cam kết hoàn thành đầy đủ bài tập còn thiếu.\nNếu cô cần giấy xác nhận của bệnh viện, em sẽ nộp ngay vào buổi học sau.\nKính mong cô thông cảm cho em.\nXin chân thành cảm ơn cô.\nHọc sinh\nTuấn Kiệt",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.012ABDEHKNPTXabceghiklmnoprstuvxyàáâãéíòôúăđơưạảấầậắẹẽếểệỉịọồổộớởợủứừử",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc thư trao đổi chuẩn"
+  ],
+  "estimatedCharacters": 401,
+  "contentVersion": "v2",
+  "contentHash": "b63ed8d58d747303e627cb980ca3d8933c8159be5006ccb43c39dd9cbafb2a3a"
+ },
+ {
+  "id": "C5-B3-02",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc thông báo có tiêu đề toàn hoa",
+  "kind": "TEXT",
+  "promptText": "THÔNG BÁO LỚP 8C\nCuối tuần này, lớp sẽ tổ chức buổi lao động dọn dẹp sân trường nhằm chuẩn bị cho ngày hội đọc sách.\nThời gian: 7 giờ 30, sáng thứ Bảy.\nĐịa điểm: khu vườn phía sau dãy phòng học.\nCác bạn mang theo găng tay, chổi và bao rác. Nước uống sẽ do ban cán sự lo.\nBạn nào bận xin báo với lớp trưởng trước chiều thứ Sáu.\nLớp phó học tập sẽ ghi lại tên các bạn có mặt để cộng điểm hoạt động.\nCảm ơn cả lớp đã nhiệt tình tham gia.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.0378:BCGHLNOPSTabcdeghiklmnoprstuvxyÁÔàáâãêìíòóăĐđơưạảầẩậằặẹẽềểệịọốổộỚớờởứự",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc thông báo có tiêu đề toàn hoa"
+  ],
+  "estimatedCharacters": 434,
+  "contentVersion": "v2",
+  "contentHash": "042b8a13418beb2f6959d92c95209a1f5c92b5f7ec904c59651d84c0973df206"
+ },
+ {
+  "id": "C5-B3-03",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc thư mời có khối thời gian – địa điểm",
+  "kind": "TEXT",
+  "promptText": "Thân mời anh Khoa và chị Vân,\nNhân dịp sinh nhật bé Bơ tròn năm tuổi, gia đình chúng tôi tổ chức bữa tiệc nhỏ ấm cúng vào tối thứ Bảy tuần này.\nTiệc bắt đầu lúc 18 giờ tại nhà riêng số 24 đường Hoa Lan.\nRất mong hai anh chị thu xếp công việc đến chung vui cùng gia đình và các bé.\nNếu cần chỉ đường chi tiết, hai anh chị vui lòng gọi vào số máy quen thuộc của tôi nhé.\nHẹn gặp lại anh chị!\nGia đình anh Hùng",
+  "locale": "vi-VN",
+  "allowedChars": "\n !,.1248BGHKLNRTVabcdeghilmnopqrstuvxyàáâéêìòôùúăđơưạảấầậắặẹếệỉịọỏốổộờủứữ",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc thư mời có khối thời gian – địa điểm"
+  ],
+  "estimatedCharacters": 407,
+  "contentVersion": "v2",
+  "contentHash": "037d0badb587c352de3694c785ed28520e95a2af833d8a1b2e8dc700230eef28"
+ },
+ {
+  "id": "C5-B3-04",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc hướng dẫn từng bước đánh số",
+  "kind": "TEXT",
+  "promptText": "HƯỚNG DẪN SỬ DỤNG ẤM ĐUN SIÊU TỐC\n1. Đổ nước vào ấm, không quá vạch tối đa ghi bên trong thân.\n2. Đặt ấm lên đế rồi cắm điện, chú ý để dây không vướng.\n3. Gạt công tắc xuống, đèn báo sẽ sáng lên.\n4. Chờ ấm tự ngắt khi nước sôi rồi mới nhấc ra.\nLưu ý: không mở nắp ấm khi đang đun, và rút điện trước khi lau chùi.\nNếu ấm có mùi lạ khi dùng lần đầu, hãy đun sôi một lượt nước rồi đổ đi.\nBảo quản ấm ở nơi khô ráo, tránh xa tầm tay trẻ nhỏ.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.1234:BCDGHILMNSTUabcdghiklmnopqrstuvxyÊàáâãèêóôùúýĐđơƯưạảẤấầẪắặẻẽếểệỏỐốồổộỚớờởợỤỬự",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc hướng dẫn từng bước đánh số"
+  ],
+  "estimatedCharacters": 437,
+  "contentVersion": "v2",
+  "contentHash": "cec867906f5ed99c362e4c9604bd3a8e9e0655f2dc6d1173da3c7e7475155745"
+ },
+ {
+  "id": "C5-B3-05",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc biên bản ghi nhớ phân mục rõ",
+  "kind": "TEXT",
+  "promptText": "BẢN GHI NHỚ CUỘC HỌP NHÓM\nNội dung: chuẩn bị triển lãm tranh của khối vào tháng sau.\nThời gian: 15 giờ chiều thứ Tư tại phòng sinh hoạt chung.\nPhân công: Hà phụ trách thu tranh từ các lớp, Minh lo khung treo và bảng tên, Thảo viết lời giới thiệu mở đầu.\nThống nhất: toàn bộ tranh nộp trước thứ Sáu tuần tới để kịp chọn lọc.\nKinh phí mua dây treo và giấy màu trích từ quỹ chung của khối.\nNgười ghi biên bản: Trần Thu Thảo",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.15:BCGHIKMNPSTUabcdeghiklmnopqrstuvyÓàáâãêíòôđưạẢảấầẩếềểệịỌọốỘộỚớờởụủứừỹ",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc biên bản ghi nhớ phân mục rõ"
+  ],
+  "estimatedCharacters": 420,
+  "contentVersion": "v2",
+  "contentHash": "198ef7831e8551a8a39866bdd0ed7bdf7fa5c172c918d7b944a8df64e9a81b79"
+ },
+ {
+  "id": "C5-B3-06",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc mô tả thông số theo dòng",
+  "kind": "TEXT",
+  "promptText": "Bình giữ nhiệt Lục Trúc\nThân bình làm bằng thép không gỉ, hai lớp cách nhiệt, giữ nóng đến mười hai giờ và giữ lạnh lâu hơn thế.\nNắp xoay kín, không rò nước dù để nghiêng trong cặp.\nDung tích vừa phải, tiện mang đến trường hoặc công sở.\nCó ba màu: xanh rêu, trắng ngà và đen mờ.\nSản phẩm đi kèm túi vải và hướng dẫn rửa bình đúng cách.\nGiá niêm yết thống nhất tại mọi cửa hàng trong hệ thống.\nBảo hành một năm tại cửa hàng.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.:BCDGLNSTabcdeghiklmnoprstuvxyàáâèéêìíòóôùúăđơưạảấẩẫắằặếểệỉọốộớờởụừửữ",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc mô tả thông số theo dòng"
+  ],
+  "estimatedCharacters": 423,
+  "contentVersion": "v2",
+  "contentHash": "78517c143ca31d3044bf928827a49129f2eefc34824102c0fda0a46769632f5b"
+ },
+ {
+  "id": "C5-B3-07",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc lịch trình theo mốc giờ đầu dòng",
+  "kind": "TEXT",
+  "promptText": "Kế hoạch trong ngày của tôi\n6 giờ: chạy bộ quanh hồ, tiện thể mua ít rau về nấu.\n7 giờ 30: ăn sáng và đọc báo.\n9 giờ: viết nốt phần mở đầu báo cáo.\n12 giờ: nghỉ trưa, tưới mấy chậu rau thơm ngoài ban công.\n15 giờ: gọi điện hỏi thăm bà ngoại.\n17 giờ: ghé tiệm sách lấy món đồ đã đặt.\n20 giờ: dọn bàn học và sắp xếp sách vở cho hôm sau.\nGhi chú: nếu trời mưa, bỏ buổi chạy bộ và đọc báo sớm hơn.\nCuối ngày, tự nhận xét ba việc đã làm tốt.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.01235679:CGKabcdghilmnopqrstuvxyàáãéíóôúăđơưạấầậắặếềểệỉọỏốồổộớờởủự",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc lịch trình theo mốc giờ đầu dòng"
+  ],
+  "estimatedCharacters": 436,
+  "contentVersion": "v2",
+  "contentHash": "4e429e17b46e121f6e0093ceb0ac7fe911478ba5b919adac54dc65749c70215d"
+ },
+ {
+  "id": "C5-B3-08",
+  "title": "Bố cục văn bản ứng dụng: Cấu trúc danh mục đầu việc theo người phụ trách",
+  "kind": "TEXT",
+  "promptText": "Ghi chú công việc tuần này:\nHoàn tất bản vẽ cổng vào trước thứ Tư.\nGửi báo giá cho bên cung cấp gạch men, kèm ảnh mẫu đã chụp hôm trước.\nHỏi lại chị Trinh về mẫu sơn tường phòng khách.\nKiểm tra ống nước ở tầng hầm, nơi có vết ố lạ gần góc tường.\nNhắc đội thợ mang đủ thang và dây an toàn.\nCuối tuần tổng hợp chi phí rồi gửi cho anh Sơn.\nCuối cùng, sắp lại hồ sơ theo từng hạng mục để bàn giao cho đội kế tiếp.\nMọi thay đổi phải báo ngay cho quản lý công trình.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.:CGHKMNSTabcdeghiklmnopqrstuvyàáâãèêìíòóôùúýđơưạảấầẫắẽếềểệịọỏốồổộớờởợụủứừử",
+  "difficulty": 5,
+  "objectives": [
+   "Cấu trúc danh mục đầu việc theo người phụ trách"
+  ],
+  "estimatedCharacters": 460,
+  "contentVersion": "v2",
+  "contentHash": "01fa7962af2c79769fd6f91e4f2fb42f9ad8bad8f4cb8dc766882e66c6d47585"
+ },
+ {
+  "id": "C5-B3-09",
+  "title": "Bố cục văn bản ứng dụng: Tổng hợp cấu trúc văn bản ứng dụng",
+  "kind": "TEXT",
+  "promptText": "Kính gửi bộ phận kỹ thuật,\nMáy chiếu ở phòng họp tầng ba đã không lên hình từ sáng nay, dù đèn nguồn vẫn sáng.\nMong bộ phận cử người kiểm tra giúp trước 14 giờ chiều mai, vì có buổi trình bày quan trọng.\nTrong lúc chờ, chúng tôi sẽ dùng tạm màn hình lớn ở phòng bên cạnh.\nNếu cần thêm thông tin về lỗi, kỹ thuật viên có thể gọi nội bộ số 215.\nPhiếu đề nghị sửa chữa đã được đính kèm trong thư này.\nXin cảm ơn.\nLê Thanh Tùng\nPhòng hành chính",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.1245KLMNPTXabcdghiklmnopqrstuvyàáãèêìíòóôùúđơưạảầẫậẽếềểịọốồổỗộớờởợừửữỹ",
+  "difficulty": 5,
+  "objectives": [
+   "Tổng hợp cấu trúc văn bản ứng dụng"
+  ],
+  "estimatedCharacters": 440,
+  "contentVersion": "v2",
+  "contentHash": "395e07f9a3b53f33058fc06d77494159f79445b7cf51052e401a895763a9ee4f"
+ },
+ {
+  "id": "C5-B4-01",
+  "title": "Văn bản hỗn hợp phổ thông: Đoạn văn dày ngày tháng và khung giờ",
+  "kind": "TEXT",
+  "promptText": "Lịch học kỳ mới của khối lớp mười như sau. Lễ khai giảng diễn ra vào ngày 05/09, còn đợt thi giữa học kỳ bắt đầu từ ngày 02/11. Tuần lễ trải nghiệm hướng nghiệp được xếp vào giữa tháng mười hai, ngay trước kỳ nghỉ cuối năm. Hạn chót nộp bài thu hoạch là ngày 20/12. Thầy tổ trưởng nhắc cả khối chép lịch lên góc bàn học để chủ động phân bổ thời gian ôn tập từng môn thật hợp lý.",
+  "locale": "vi-VN",
+  "allowedChars": " ,./01259HLTabcdghiklmnoprstuvxyàáâéêòóôýăđưạảầậắếểễệỉịọốổộớờởợủừữỳ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn văn dày ngày tháng và khung giờ"
+  ],
+  "estimatedCharacters": 378,
+  "contentVersion": "v2",
+  "contentHash": "935b36e4c37b2cd69a4c63ca5bff45b49f5187509ac469a320821820e55d43e2"
+ },
+ {
+  "id": "C5-B4-02",
+  "title": "Văn bản hỗn hợp phổ thông: Đoạn văn dày đơn vị đo và định lượng",
+  "kind": "TEXT",
+  "promptText": "Bếp trưởng Dũng hướng dẫn làm món canh bí đỏ cho bốn người ăn. Hãy chuẩn bị 500 g bí đỏ, 200 g thịt nạc, 1 lít nước dùng và 15 ml nước mắm. Bí đỏ gọt vỏ, cắt miếng dày khoảng 2 cm. Đun nước dùng đến khi sôi, cho thịt vào nấu 10 phút, rồi thêm bí vào nấu tiếp 15 phút. Hành ngò thái nhỏ, rắc lên khi bắc nồi xuống. Món canh này nặng gần 1,7 kg, đủ ăn cho cả nhà. Người nấu nên nêm nếm từng chút, vì vị mặn của nước mắm thay đổi theo từng chai.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.01257BDHMNabcdeghiklmnoprstuvxyàáãêìíòóôùúăĐđũưạảấầẩẫắặếịọỏốồổớờởủừ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn văn dày đơn vị đo và định lượng"
+  ],
+  "estimatedCharacters": 442,
+  "contentVersion": "v2",
+  "contentHash": "366be615fe7485a9019676ef451edbded78ceee1e29079bcafa4c1be24994172"
+ },
+ {
+  "id": "C5-B4-03",
+  "title": "Văn bản hỗn hợp phổ thông: Đoạn văn dày giá tiền và dấu phân cách",
+  "kind": "TEXT",
+  "promptText": "Bảng chi tiêu của gia đình chị Hằng trong tuần này khá gọn. Tiền chợ hằng ngày hết 620.000 đồng, tiền mua trái cây và sữa tươi hết 280.000 đồng. Ngoài ra, chị mua thêm hai quyển truyện thiếu nhi giá 90.000 đồng và đóng tiền nước sinh hoạt 145.000 đồng. Nhờ lưu sổ đầy đủ từng khoản ngay sau khi mua sắm, cuối tuần cả nhà dễ dàng cân đối ngân sách và tiết kiệm được một khoản đáng kể.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.01245689BHNTacdghiklmnoqrstuvyàáâêìóđơưạảầắằếềểễệịọốồổộớờợủừữ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn văn dày giá tiền và dấu phân cách"
+  ],
+  "estimatedCharacters": 383,
+  "contentVersion": "v2",
+  "contentHash": "f38176d6f94549429dc1388e4620453c6f9538a45ce6524e039b34124a6cafff"
+ },
+ {
+  "id": "C5-B4-04",
+  "title": "Văn bản hỗn hợp phổ thông: Đoạn văn dày số lượng và thứ tự",
+  "kind": "TEXT",
+  "promptText": "Cuối năm, câu lạc bộ thiện nguyện của trường tổng kết số lượng quà đã chuẩn bị. Các bạn đóng gói được 120 hộp bánh, 85 chiếc áo ấm, 60 bộ sách vở và 40 đôi tất len. Mỗi hộp bánh có 6 chiếc bánh nhỏ, còn mỗi bộ sách vở gồm 5 quyển vở và 2 cây bút. Tổng cộng, 305 phần quà sẽ được trao cho 7 điểm trường vùng cao, trung bình mỗi điểm nhận hơn 40 phần. Thủ quỹ Mai ghi lại từng khoản vào sổ, kèm danh sách 7 điểm trường và số điện thoại của thầy phụ trách.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.012345678CMTabcdeghiklmnopqrstuvyàáâãèìòóôùúăđơưạảấầẩậẽếểệịỏốồổỗộờởợụủừỹ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn văn dày số lượng và thứ tự"
+  ],
+  "estimatedCharacters": 453,
+  "contentVersion": "v2",
+  "contentHash": "0a6e008bcc3c87605a27ee6825b0371532ff24c3ecf988fa99493eb1688a0f6d"
+ },
+ {
+  "id": "C5-B4-05",
+  "title": "Văn bản hỗn hợp phổ thông: Văn bản nhiều dòng kèm bảng kê giá tiền",
+  "kind": "TEXT",
+  "promptText": "BẢNG KÊ MUA SẮM VĂN PHÒNG PHẨM THÁNG 10\n- 15 tập giấy trắng khổ lớn: 750.000 đồng\n- 40 cây bút bi mực xanh: 160.000 đồng\n- 12 quyển sổ tay bìa cứng: 300.000 đồng\n- 6 hộp ghim kẹp tài liệu: 90.000 đồng\nTổng số tiền cần thanh toán là 1.300.000 đồng.\nĐề nghị bộ phận kho kiểm đếm đủ số lượng và ký xác nhận trên phiếu giao hàng trước 16 giờ ngày 12/10.",
+  "locale": "vi-VN",
+  "allowedChars": "\n -./012345679:ABGHKMNPSTUVabcghiklmnopqrstuvxyÁÊÒàáâêìúýĂĐđưẢấầẨậẮắẹếềểệịốồổộớờợủứự",
+  "difficulty": 5,
+  "objectives": [
+   "Văn bản nhiều dòng kèm bảng kê giá tiền"
+  ],
+  "estimatedCharacters": 349,
+  "contentVersion": "v2",
+  "contentHash": "8dab60593e2a172edbf3560a0ff172992173fff1caa358ec72d58f8c00d28cc1"
+ },
+ {
+  "id": "C5-B4-06",
+  "title": "Văn bản hỗn hợp phổ thông: Văn bản nhiều dòng kèm mã gạch nối và SĐT",
+  "kind": "TEXT",
+  "promptText": "Phiếu đăng ký ngoại khóa (lớp 10A5): môn bơi lội, mã lớp BO-05, học vào thứ Ba và thứ Năm hằng tuần từ 16:30 đến 18:00 tại hồ bơi quận.\nHọc phí trọn khóa 12 buổi là 480.000 đồng; học sinh đăng ký trước ngày 25/09 được tặng kèm kính bơi.\nPhụ huynh điền phiếu nộp tại phòng quản sinh tầng hai hoặc liên hệ cô giáo hướng dẫn qua số 0912 458 720.",
+  "locale": "vi-VN",
+  "allowedChars": "\n (),-./0123456789:;ABHNOPabcdghiklmnopqrstuvyàáãèêíòóôýăđơưạảầẫậằặếềệọốồổộớợụứừ",
+  "difficulty": 5,
+  "objectives": [
+   "Văn bản nhiều dòng kèm mã gạch nối và SĐT"
+  ],
+  "estimatedCharacters": 342,
+  "contentVersion": "v2",
+  "contentHash": "6ad504a3b44472d9ded8a6ed27053f51e61a6a61aa5fbfb2d29e5d6311ba7de2"
+ },
+ {
+  "id": "C5-B4-07",
+  "title": "Văn bản hỗn hợp phổ thông: Văn bản dày chú thích ngoặc đơn ( )",
+  "kind": "TEXT",
+  "promptText": "Chương trình tập huấn (dành cho giáo viên mới) sẽ diễn ra tại hội trường tầng hai (phòng B201). Mỗi giáo viên cần mang theo giấy tờ cá nhân (bản chính) và chiếc máy tính xách tay đã sạc đầy. Phần giới thiệu (khoảng 30 phút) do hiệu phó phụ trách. Sau đó, hai buổi thực hành (mỗi buổi 90 phút) sẽ chia thành các nhóm nhỏ. Nếu có thắc mắc (về chỗ ở hoặc đi lại), xin liên hệ cô Nhàn (phòng nhân sự). Mọi thay đổi (nếu có) sẽ được thông báo qua loa và bảng tin (cạnh phòng bảo vệ).",
+  "locale": "vi-VN",
+  "allowedChars": " (),.01239BCMNPSabcdeghiklmnopqrstuvxyàáâãêìíòóôúđơưạảấầậắặẽếềễệọỏổỗộớờởợụự",
+  "difficulty": 5,
+  "objectives": [
+   "Văn bản dày chú thích ngoặc đơn ( )"
+  ],
+  "estimatedCharacters": 478,
+  "contentVersion": "v2",
+  "contentHash": "b00c1d7ef07203ad24646c56d8834cac2ce182707616ecc6cd6b99556d57048c"
+ },
+ {
+  "id": "C5-B4-08",
+  "title": "Văn bản hỗn hợp phổ thông: Văn bản dày lời dẫn ngoặc kép (\" \")",
+  "kind": "TEXT",
+  "promptText": "Trong buổi giao lưu cùng nghệ nhân làng mây tre đan, phóng viên hỏi: \"Điều gì giúp sản phẩm thủ công của làng đứng vững qua nhiều thập kỷ?\" Bác Hai mỉm cười đáp: \"Chính là sự tỉ mỉ trong từng nan tre và chữ tín với khách hàng.\" Bác còn chia sẻ thêm: \"Mỗi chiếc giỏ hoàn thiện phải trải qua 6 công đoạn, mất gần 4 giờ làm liên tục nhưng dùng bền suốt 10 năm.\"",
+  "locale": "vi-VN",
+  "allowedChars": " \",.0146:?BCHMTabcdeghiklmnopqrstuvyàáâêìíòóôùúăĐđưạảấầẩậẻếềệỉỏốổỗớờụủứừữựỷ",
+  "difficulty": 5,
+  "objectives": [
+   "Văn bản dày lời dẫn ngoặc kép (\" \")"
+  ],
+  "estimatedCharacters": 358,
+  "contentVersion": "v2",
+  "contentHash": "c41ab19bd54ac32ae243c4cc759d1f35f2c13d09f1a387ec5923bbc87d5e068b"
+ },
+ {
+  "id": "C5-B4-09",
+  "title": "Văn bản hỗn hợp phổ thông: Tổng hợp văn bản hỗn hợp phổ thông",
+  "kind": "TEXT",
+  "promptText": "Trung tâm Dự báo Khí tượng thông tin sáng ngày 15/11, dải đất miền Trung có mưa vừa, lượng mưa phổ biến từ 30 mm đến 60 mm. Tuyến quốc lộ dài 85 km nối hai thành phố xuất hiện sương mù dày vào khung giờ 05:30 đến 07:15, tầm nhìn xa giảm xuống còn 200 m. Tài xế xe khách được khuyến nghị giữ tốc độ dưới 50 km mỗi giờ và bật đèn chiếu gần khi đi qua đoạn đèo cao.",
+  "locale": "vi-VN",
+  "allowedChars": " ,./01235678:DKTabcdeghiklmnopqrstuvxyàáâèìíòóôùđơưạảấầậếềệịốổỗộớờợừữự",
+  "difficulty": 5,
+  "objectives": [
+   "Tổng hợp văn bản hỗn hợp phổ thông"
+  ],
+  "estimatedCharacters": 362,
+  "contentVersion": "v2",
+  "contentHash": "deb26c3d8907dc4df6f315aa0da9fe501da23ade0cd22fb1ebe7647b82124ce3"
+ },
+ {
+  "id": "C5-B5-01",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~110 từ mật độ dấu nhẹ",
+  "kind": "TEXT",
+  "promptText": "Một buổi sáng ở khu phố nhỏ thường bắt đầu khi mặt trời vừa ló rạng. Quán phở đầu ngõ nghi ngút khói, mùi hồi quế thơm lừng quyện trong làn gió sớm mát lành. Các cụ già thong thả tập dưỡng sinh dưới hàng cây bằng lăng, còn học sinh ríu rít đạp xe tới trường. Nhịp sống chậm rãi, gần gũi ấy khiến ai rời quê lên phố cũng luôn nhớ về góc phố thân quen của mình.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CMNQabcdeghiklmnopqrstuvxyàáâãêìíòóôõùúăđũơưạảấầậắằặếềệịọỏốồổộớờởỡụủừ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~110 từ mật độ dấu nhẹ"
+  ],
+  "estimatedCharacters": 359,
+  "contentVersion": "v2",
+  "contentHash": "15b8159c72ff73f53809ce17aead15c8fa55059a0be1686db89c078a69748ba8"
+ },
+ {
+  "id": "C5-B5-02",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~115 từ nhịp ổn định",
+  "kind": "TEXT",
+  "promptText": "Điều gì khiến bầu trời ban ngày hiện sắc xanh? Ánh sáng mặt trời thoạt nhìn có vẻ trắng, nhưng thực ra là sự pha trộn của nhiều màu khác nhau. Khi đi vào bầu khí quyển, ánh sáng gặp vô số phân tử khí nhỏ li ti. Ánh sáng xanh có bước sóng ngắn nên bị các phân tử này làm tán xạ mạnh hơn, trải ra khắp bầu trời và đi vào mắt chúng ta từ mọi hướng. Đến lúc hoàng hôn, ánh sáng phải đi qua một quãng đường dài hơn, phần lớn màu xanh đã bị tán xạ đi, nên chỉ còn lại sắc cam đỏ rực rỡ ở chân trời.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.?KabcdghiklmnopqrstuvxyÁàáâãêìíòóôúĐđơưạảầắặẻếềểệỉịọỏốộớờởỡủừửự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~115 từ nhịp ổn định"
+  ],
+  "estimatedCharacters": 492,
+  "contentVersion": "v2",
+  "contentHash": "a0aad046e1711ea05abf2f8bbfc23aeeb95d50e0e53fd8e8b0511bb5485d7fd8"
+ },
+ {
+  "id": "C5-B5-03",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~120 từ câu phức dài",
+  "kind": "TEXT",
+  "promptText": "Điện thoại thông minh ngày nay có thể làm nhiều việc hơn một chiếc máy tính cũ cách đây hai mươi năm. Nó chụp ảnh, ghi âm, chỉ đường và cả dịch giúp ta những câu nói bằng ngôn ngữ xa lạ. Tuy vậy, sự tiện lợi ấy đi kèm một thách thức: chúng ta dễ bị cuốn vào màn hình hơn bao giờ hết. Nhiều người đã chọn cách đặt ra giờ nghỉ, tắt bớt thông báo không cần thiết và dành thời gian trò chuyện trực tiếp với người thân. Công nghệ sẽ thực sự hữu ích khi ta là người điều khiển nó, chứ không phải ngược lại.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.:CNTabcdghiklmnoprstuvxyàáâãèìíòóôúăĐđũơưạảấầậắằặẽếềểễệỉịọốộớờợụứữự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~120 từ câu phức dài"
+  ],
+  "estimatedCharacters": 500,
+  "contentVersion": "v2",
+  "contentHash": "95ff127081777ff5839f71c23e92dca29e0526ed5f20551c262ca048e6f678e7"
+ },
+ {
+  "id": "C5-B5-04",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~120 từ nhiều tên riêng",
+  "kind": "TEXT",
+  "promptText": "Hội An là thành phố cổ kính nằm bên bờ sông Thu Bồn, nổi danh qua những dãy nhà tường vàng mái ngói rêu phong. Ban ngày, du khách thả bộ chầm chậm qua chùa Cầu, ghé các xưởng may đo thủ công hoặc thưởng thức cao lầu trong những con hẻm nhỏ. Khi màn đêm buông xuống, hàng nghìn chiếc đèn lồng rực rỡ thắp sáng dọc hai bên bờ sông, tạo nên khung cảnh lung linh và bình yên khó quên.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.ABCHKTabcdghiklmnopqrstuvxyàáãèéêìíóôùđưạảầậắằặẻếọỏốồổộờởỡủứữự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~120 từ nhiều tên riêng"
+  ],
+  "estimatedCharacters": 380,
+  "contentVersion": "v2",
+  "contentHash": "01d6f683be0ab4849d25b9c60d65d7c0f668ab053eba291c4df29d70820713c9"
+ },
+ {
+  "id": "C5-B5-05",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~125 từ nhiều khổ chia Enter",
+  "kind": "TEXT",
+  "promptText": "Quãng đường từ nhà ga tới khách sạn không xa lắm, nên chúng tôi quyết định đi bộ. Hành lý khá nặng, nhưng ai cũng háo hức khám phá thành phố lạ.\n\nTrên đường đi, chúng tôi ghé một quầy bán trái cây ven hè và mua mấy quả xoài chín. Người bán hàng chỉ giúp lối tắt băng qua chợ nhỏ.\n\nĐến khách sạn thì trời đã xế chiều, cả đoàn vội nhận phòng để nghỉ ngơi. Tối đó, chúng tôi ăn bún ở quán gần cổng.\n\nSáng hôm sau, trời quang mây tạnh, cả nhóm dậy sớm dạo bộ quanh bờ biển đón bình minh rồi mới ra nhà ga lên chuyến tàu trưa trở về thành phố.",
+  "locale": "vi-VN",
+  "allowedChars": "\n ,.HNQSTabcdeghiklmnopqrstuvxyàáâãèéêìíòóôúýăĐđũơưạảấầậắặếềểỉịỏốồổộớờởợứừ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~125 từ nhiều khổ chia Enter"
+  ],
+  "estimatedCharacters": 538,
+  "contentVersion": "v2",
+  "contentHash": "97437bdd50db3c415a1fde9f4d673caa7bc00a0a7931548b9264d3f23cf53d5c"
+ },
+ {
+  "id": "C5-B5-06",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~130 từ lồng ghép số liệu",
+  "kind": "TEXT",
+  "promptText": "Hôm ấy, xe buýt tuyến số chín rời bến chính lúc 6:40 sáng. Sau khi dừng ở trạm chợ, xe đến cổng bệnh viện vào lúc 7:05, rồi ghé bến sông lúc 7:30. Bác tài nghỉ mười lăm phút ở trạm cuối, nên chuyến quay đầu chỉ chạy lúc 7:55. Bạn Thùy có hẹn lúc 7:45 nên đã xuống ở bến sông, đi bộ thêm khoảng mười phút. Chuyến buýt cuối ngày chạy lúc 21:15. Nếu mưa lớn, thời gian chạy có thể chậm khoảng 10 phút, vì vậy hành khách nên ra bến sớm. Tổng thời gian di chuyển hết 95 phút cho chặng dài 42 km, vé lượt chỉ tốn 15.000 đồng rất phù hợp với sinh viên.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.012345679:BCHNSTabcdeghiklmnopqrstuvxyàáãéêìíóôùúýăđưạảấầậặẹếểệỉốồổộớờởợừ",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~130 từ lồng ghép số liệu"
+  ],
+  "estimatedCharacters": 545,
+  "contentVersion": "v2",
+  "contentHash": "b254bc59e8949d4f12d9f3fb6d791120089cfd60817b2b330351d6f9e63fddb6"
+ },
+ {
+  "id": "C5-B5-07",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~130 từ mật độ dấu thanh cao",
+  "kind": "TEXT",
+  "promptText": "Mỗi năm, hàng triệu tấn rác thải nhựa theo các dòng sông chảy ra biển. Phần lớn những mảnh nhựa ấy không tự phân hủy mà vỡ dần thành các hạt nhỏ, len vào thức ăn của sinh vật biển. Nhiều thành phố ven biển đã bắt đầu đặt thùng phân loại rác dọc theo bờ cát và khuyến khích người dân mang túi vải khi đi chợ. Ở trường học, các bạn nhỏ cũng được hướng dẫn cách dùng lại chai lọ và tận dụng giấy cũ. Những thay đổi bé nhỏ trong thói quen hằng ngày, nếu được nhiều người cùng thực hiện, sẽ góp phần giữ cho đại dương trong lành hơn.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.MNPabcdeghiklmnopqrstuvyàáâãéíòóôùúăđũơưạảấầẫậắằặẽếềểệọỏốổỗớờỞỡợụủứữự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~130 từ mật độ dấu thanh cao"
+  ],
+  "estimatedCharacters": 528,
+  "contentVersion": "v2",
+  "contentHash": "c252f44c91ac6e84d6def6626eb96be1d7fe185128ac4a53db8a5a8610d460b9"
+ },
+ {
+  "id": "C5-B5-08",
+  "title": "Xây dựng sức bền nền (100–160 từ): Đoạn bền ~135 từ hội thoại xen tường thuật",
+  "kind": "TEXT",
+  "promptText": "Ngày xưa, ở một ngôi làng cạnh rừng, có cậu bé tên Thiện nuôi một chú chim sẻ bị gãy cánh. Cậu băng vết thương cho chim, ngày ngày bắt sâu cho nó ăn và đặt tổ trong chiếc hộp gỗ cạnh cửa sổ. Mùa xuân đến, chim sẻ khỏi hẳn, nhưng nó vẫn quanh quẩn bên cậu. Một sáng nọ, Thiện mở cửa sổ và khẽ bảo: \"Hãy đi tìm bầu trời của bạn đi.\" Chim vỗ cánh bay lên, đảo một vòng trên mái nhà rồi mất hút giữa mây. Từ đó, mỗi mùa xuân, có một chú sẻ nhỏ trở về hót vang trước hiên nhà cậu. Người ông hiền từ xoa đầu cậu bé, khẽ nói: \"Lòng tốt và sự kiên trì sẽ luôn dẫn lối cho con đi qua mọi khu rừng rậm.\"",
+  "locale": "vi-VN",
+  "allowedChars": " \",.:CHLMNTabcdghiklmnopqrstuvxyàáâãéêìòóôùúăđơưạảấầẩẫậắẳặẻẽếềệịọỏốồổỗộớờởủừửữự",
+  "difficulty": 5,
+  "objectives": [
+   "Đoạn bền ~135 từ hội thoại xen tường thuật"
+  ],
+  "estimatedCharacters": 593,
+  "contentVersion": "v2",
+  "contentHash": "14825d7b65e2cbaea1f5d8913a2c771713ad3147e9d21fbc747d181883bea844"
+ },
+ {
+  "id": "C5-B5-09",
+  "title": "Xây dựng sức bền nền (100–160 từ): Tổng duyệt sức bền nền Cấp 5",
+  "kind": "TEXT",
+  "promptText": "Cuối tuần qua, tôi theo cô Liên đến hội sách ở công viên bên sông. Hàng trăm gian hàng được dựng san sát, bày những xấp truyện tranh, sách khoa học và các tập thơ nhỏ. Tôi mất cả buổi để chọn được ba quyển, trong đó có một cuốn nói về cách các loài chim di cư vượt biển. Quanh gian trò chơi, bọn trẻ đứng nối hàng chờ đến lượt quay vòng may mắn. Trước khi rời công viên, cô trò ghé quán nước ven đường, vừa uống nước mía mát lạnh vừa bình luận sôi nổi về những cuốn sách mới mua.",
+  "locale": "vi-VN",
+  "allowedChars": " ,.CHLQTabcdeghiklmnopqrstuvxyàáéêìíòóôăđơưạảấầậắẻếềểệọỏốổộớờởợứừữự",
+  "difficulty": 5,
+  "objectives": [
+   "Tổng duyệt sức bền nền Cấp 5"
+  ],
+  "estimatedCharacters": 479,
+  "contentVersion": "v2",
+  "contentHash": "efea89d311d497c27fb13646df3805bbda16c4e63969b2b4e50ac83f9c96bc74"
+ }
+]

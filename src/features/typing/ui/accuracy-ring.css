@@ -1,0 +1,47 @@
+.acc-ring {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.acc-ring svg {
+  display: block;
+  overflow: visible;
+}
+.acc-ring-track {
+  stroke: color-mix(in srgb, var(--line) 82%, transparent);
+}
+.acc-ring-fill {
+  stroke: var(--ring-color, var(--mint));
+  filter: drop-shadow(0 0 8px color-mix(in srgb, var(--ring-color, var(--mint)) 42%, transparent));
+  transition: stroke-dashoffset .55s cubic-bezier(.22, 1, .36, 1);
+}
+.acc-ring.is-mint { --ring-color: var(--mint); }
+.acc-ring.is-amber { --ring-color: var(--amber); }
+.acc-ring.is-coral { --ring-color: var(--coral); }
+.acc-ring.is-blue { --ring-color: var(--blue); }
+
+.acc-ring-center {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  gap: 2px;
+  text-align: center;
+  pointer-events: none;
+}
+.acc-ring-center strong {
+  color: var(--ink);
+  font-size: 24px;
+  font-weight: 850;
+  letter-spacing: -.03em;
+  line-height: 1;
+}
+.acc-ring-center span {
+  color: var(--mute);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
