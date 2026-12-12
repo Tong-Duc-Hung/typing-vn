@@ -2,9 +2,8 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import { defineConfig } from "prisma/config";
 
-                                                                                                                    
-                                                                                                         
 const envFile = path.join(process.cwd(), ".env");
+
 if (existsSync(envFile)) {
   try {
     process.loadEnvFile(envFile);
@@ -13,15 +12,25 @@ if (existsSync(envFile)) {
   }
 }
 
-const url = process.env.DATABASE_URL?.trim();
-                                                                                                  
-const needsDatabase = process.argv.some((a) => ["migrate", "db", "studio"].includes(a));
-if (needsDatabase && !url) {
-  throw new Error("Chưa có DATABASE_URL. Hãy sao chép .env.example thành .env rồi điền thông tin kết nối PostgreSQL (xem SETUP_WINDOWS.md).");
+const databaseUrl = process.env.DATABASE_URL?.trim();
+const directUrl = process.env.DIRECT_URL?.trim();
+
+const needsDatabase = process.argv.some((a) =>
+  ["migrate", "db", "studio"].includes(a)
+);
+
+if (needsDatabase && !directUrl) {
+  throw new Error(
+    "Chưa có DIRECT_URL. Hãy kiểm tra file .env và cấu hình kết nối trực tiếp từ Neon."
+  );
 }
 
 export default defineConfig({
   schema: "prisma/schema.prisma",
-  migrations: { path: "prisma/migrations" },
-  ...(url ? { datasource: { url } } : {}),
+  migrations: {
+    path: "prisma/migrations",
+  },
+  datasource: {
+    url: directUrl || databaseUrl || "",
+  },
 });
