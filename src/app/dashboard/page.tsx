@@ -92,7 +92,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
               <div className="dashboard-panel-title"><span className="dashboard-heading-icon is-blue" aria-hidden="true"><DashboardIcon name="chart" /></span><div><h2>Tiến độ tốc độ gõ</h2><p>Theo dõi sự cải thiện WPM của bạn theo thời gian.</p></div></div>
               <nav className="dashboard-chart-ranges" aria-label="Khoảng thời gian biểu đồ">
                 {([["7d", "7 ngày"], ["30d", "30 ngày"], ["all", "Toàn bộ"]] as const).map(([value, label]) => (
-                  <Link key={value} href={`/dashboard?range=${value}`} aria-current={range === value ? "page" : undefined} className={range === value ? "is-active" : ""}>{label}</Link>
+                  <a key={value} href={`/dashboard?range=${value}`} aria-current={range === value ? "page" : undefined} className={range === value ? "is-active" : ""}>{label}</a>
                 ))}
               </nav>
             </div>

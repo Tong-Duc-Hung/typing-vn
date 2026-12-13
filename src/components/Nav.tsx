@@ -205,8 +205,10 @@ function SidebarGroup({
               <circle cx="12" cy="15.5" r="1" />
             </svg>
           </span>
+        ) : group === "roadmap" ? (
+          <a key={childHref} href={childHref} className={`site-sidebar-child ${selected ? "is-active" : ""}`} aria-current={selected ? "page" : undefined}><span>{childLabel}</span><span className="site-sidebar-unlocked" aria-hidden="true">✓</span></a>
         ) : (
-          <Link key={childHref} href={childHref} className={`site-sidebar-child ${selected ? "is-active" : ""}`} aria-current={selected ? "page" : undefined}><span>{childLabel}</span>{group === "roadmap" && <span className="site-sidebar-unlocked" aria-hidden="true">✓</span>}</Link>
+          <Link key={childHref} href={childHref} className={`site-sidebar-child ${selected ? "is-active" : ""}`} aria-current={selected ? "page" : undefined}><span>{childLabel}</span></Link>
         );
       })}</div>
     </div>

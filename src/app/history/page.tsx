@@ -203,25 +203,25 @@ export default async function HistoryPage({ searchParams }: { searchParams: Prom
           {pageCount > 1 && (
             <nav className="hx-pagination" aria-label="Phân trang lịch sử">
               {page > 1 ? (
-                <Link href={hrefFor(page - 1)} aria-label="Trang trước">‹</Link>
+                <a href={hrefFor(page - 1)} aria-label="Trang trước">‹</a>
               ) : (
                 <span aria-hidden="true">‹</span>
               )}
               {Array.from({ length: Math.min(pageCount, 5) }, (_, index) => {
                 const pageNumber = Math.max(1, Math.min(page - 2, pageCount - 4)) + index;
                 return pageNumber <= pageCount ? (
-                  <Link
+                  <a
                     key={pageNumber}
                     href={hrefFor(pageNumber)}
                     className={page === pageNumber ? "is-current" : ""}
                     aria-current={page === pageNumber ? "page" : undefined}
                   >
                     {pageNumber}
-                  </Link>
+                  </a>
                 ) : null;
               })}
               {page < pageCount ? (
-                <Link href={hrefFor(page + 1)} aria-label="Trang sau">›</Link>
+                <a href={hrefFor(page + 1)} aria-label="Trang sau">›</a>
               ) : (
                 <span aria-hidden="true">›</span>
               )}

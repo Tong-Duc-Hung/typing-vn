@@ -228,14 +228,14 @@ export default async function StatsPage({
         <div className="st-filter-cluster">
           <nav className="st-range-pills" aria-label="Khoảng thời gian nhanh">
             {RANGE_OPTIONS.map(({ key, label }) => (
-              <Link
+              <a
                 key={key}
                 href={`/stats?range=${key}`}
                 className={range === key ? "is-active" : ""}
                 aria-current={range === key ? "page" : undefined}
               >
                 {label}
-              </Link>
+              </a>
             ))}
           </nav>
 
