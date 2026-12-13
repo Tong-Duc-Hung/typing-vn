@@ -582,7 +582,7 @@ class ReportPdfBuilder {
 
   drawGamesSection() {
     const { games } = this.data;
-    this.drawSectionHeading("Trò chơi gõ phím", "Thành tích luyện phản xạ qua các trò chơi Typing Defense và Typing Survival.");
+    this.drawSectionHeading("Trò chơi gõ phím", "Thành tích luyện phản xạ qua các trò chơi Phòng thủ thành và Lái xe vượt ải.");
 
     if (!games.length) {
       this.drawEmptyNote("Chưa có lượt chơi trò chơi nào trong khoảng thời gian đã chọn.");

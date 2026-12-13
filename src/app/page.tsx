@@ -4,7 +4,7 @@ import { LEVELS, TOTAL_EXERCISES } from "@/curriculum/spec";
 import { getUserOrNull } from "@/server/http";
 
 const GUEST = [
-  "Kiểm tra tốc độ gõ từ và gõ văn bản theo 6 cấp bậc",
+  "Kiểm tra tốc độ gõ từ theo 6 cấp bậc",
   "Xem ngay WPM, độ chính xác và số lỗi",
   "Không cần email hay mật khẩu",
 ];
@@ -13,7 +13,7 @@ const MEMBER = [
   `Lộ trình ${LEVELS.length} cấp, ${TOTAL_EXERCISES} bài nhỏ và ${LEVELS.length} bài tổng kết, chấm sao và mở khóa từng cấp`,
   "Luyện tự do với văn bản tùy chọn hoặc tệp TXT, DOCX, PDF; ôn tập từ hay gõ sai",
   "Xem thống kê tốc độ, độ chính xác và tiến bộ theo thời gian",
-  "Chơi Typing Defense, Typing Survival và xem bảng xếp hạng",
+  "Chơi Phòng thủ thành, Lái xe vượt ải và xem bảng xếp hạng",
   "Lưu lịch sử luyện tập và tùy chỉnh giao diện sáng, tối hoặc theo hệ thống",
 ];
 

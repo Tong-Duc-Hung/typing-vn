@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import { createAuthenticatedContext, findEmptyLeaderboardSlot, seedGameResult } from "./db";
 
 test.describe("5. Trò chơi (5.1 – 5.4)", () => {
-  test("[5.1] Typing Defense: chọn màn/độ khó, gõ đúng tăng điểm, gõ sai mất máu đến hết lượt và chơi lại", async ({ browser }) => {
+  test("[5.1] Phòng thủ thành: chọn màn/độ khó, gõ đúng tăng điểm, gõ sai mất máu đến hết lượt và chơi lại", async ({ browser }) => {
     const session = await createAuthenticatedContext(browser, { displayName: "Defense 5.1" });
     const { page } = session;
     const pageErrors: string[] = [];
@@ -115,7 +115,7 @@ test.describe("5. Trò chơi (5.1 – 5.4)", () => {
     }
   });
 
-  test("[5.2] Typing Survival: chọn màn/độ khó, chơi thật với lệnh điều khiển, kết thúc và chơi lại", async ({ browser }) => {
+  test("[5.2] Lái xe vượt ải: chọn màn/độ khó, chơi thật với lệnh điều khiển, kết thúc và chơi lại", async ({ browser }) => {
     const session = await createAuthenticatedContext(browser, { displayName: "Survival 5.2" });
     const { page } = session;
     const pageErrors: string[] = [];

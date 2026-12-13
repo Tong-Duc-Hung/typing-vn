@@ -25,6 +25,8 @@ body .site-main:has(.rp-bento) > * {
 
 
 .rp-spotlight {
+  container-type: inline-size;
+  container-name: rp-spot;
   position: relative;
   display: flex;
   flex-direction: column;
@@ -129,23 +131,35 @@ body .site-main:has(.rp-bento) > * {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 16px;
   padding: 20px 22px;
   border: 1px solid color-mix(in srgb, var(--line) 82%, transparent);
   border-radius: 16px;
   background: color-mix(in srgb, var(--panel2) 52%, transparent);
 }
-.rp-wpm-hero { display: grid; gap: 6px; min-width: 0; }
+.rp-wpm-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+  flex: 1 1 0;
+  min-width: 0;
+}
 .rp-wpm-hero small {
   color: var(--mute);
   font-size: 10.5px;
   font-weight: 800;
   letter-spacing: .09em;
 }
-.rp-wpm-number { display: flex; align-items: baseline; gap: 8px; }
+.rp-wpm-number {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+  min-width: 0;
+}
 .rp-wpm-number strong {
   color: var(--ink);
-  font-size: clamp(46px, 4.4vw, 62px);
+  font-size: clamp(32px, 10.5cqi, 56px);
   font-weight: 900;
   letter-spacing: -.04em;
   line-height: .96;
@@ -156,14 +170,18 @@ body .site-main:has(.rp-bento) > * {
   font-weight: 800;
   letter-spacing: .04em;
 }
+.rp-ring-wrap {
+  flex: 0 0 auto;
+}
 .rp-wpm-meta {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
+  gap: 6px 8px;
   margin-top: 2px;
   color: var(--mute);
   font-size: 12px;
+  min-width: 0;
 }
 .rp-tier-badge {
   padding: 2px 9px;
@@ -208,6 +226,8 @@ body .site-main:has(.rp-bento) > * {
 
 
 .rp-analytics {
+  container-type: inline-size;
+  container-name: rp-analytics;
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -223,7 +243,8 @@ body .site-main:has(.rp-bento) > * {
 .rp-kpi {
   display: grid;
   gap: 7px;
-  padding: 16px 18px;
+  min-width: 0;
+  padding: 15px 16px;
   border: 1px solid color-mix(in srgb, var(--k-c, var(--blue)) 24%, var(--line));
   border-radius: 16px;
   background: linear-gradient(160deg, color-mix(in srgb, var(--k-c, var(--blue)) 8%, var(--panel)), color-mix(in srgb, var(--bg) 86%, var(--panel)));
@@ -244,7 +265,7 @@ body .site-main:has(.rp-bento) > * {
 }
 .rp-kpi strong {
   color: var(--ink);
-  font-size: clamp(22px, 2vw, 28px);
+  font-size: clamp(19px, 1.8vw, 26px);
   font-weight: 850;
   letter-spacing: -.03em;
   line-height: 1.05;
@@ -456,6 +477,55 @@ body .site-main:has(.rp-bento) > * {
 .rp-panel-foot p { margin: 0; color: var(--mute); font-size: 12px; line-height: 1.45; }
 
 
+@container rp-spot (max-width: 410px) {
+  .rp-hero-stage {
+    padding: 16px 18px;
+    gap: 12px;
+  }
+  .rp-wpm-number strong {
+    font-size: clamp(30px, 10cqi, 40px);
+  }
+  .rp-wpm-number span {
+    font-size: 13px;
+  }
+  .rp-hero-stage .acc-ring {
+    --ring-size: 108px;
+  }
+}
+@container rp-spot (max-width: 315px) {
+  .rp-hero-stage {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+    padding: 18px 16px;
+  }
+  .rp-wpm-hero {
+    flex: none;
+    width: 100%;
+    justify-items: center;
+  }
+  .rp-wpm-number,
+  .rp-wpm-meta {
+    justify-content: center;
+  }
+  .rp-wpm-number strong {
+    font-size: clamp(36px, 14cqi, 48px);
+  }
+  .rp-ring-wrap {
+    display: flex;
+    justify-content: center;
+  }
+  .rp-hero-stage .acc-ring {
+    --ring-size: 120px;
+  }
+}
+@container rp-analytics (max-width: 520px) {
+  .rp-stat-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
 @media (max-width: 1120px) {
   .rp-bento { grid-template-columns: 1fr; min-height: 0; }
   .rp-stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -463,8 +533,107 @@ body .site-main:has(.rp-bento) > * {
 @media (max-width: 720px) {
   .rp-spotlight { padding: 20px; }
   .rp-hero-stage { flex-direction: column; align-items: stretch; text-align: center; }
-  .rp-wpm-hero { justify-items: center; }
+  .rp-wpm-hero { flex: none; width: 100%; justify-items: center; }
+  .rp-wpm-number,
+  .rp-wpm-meta { justify-content: center; }
   .rp-ring-wrap { display: flex; justify-content: center; }
   .rp-criteria-grid,
   .rp-diff-grid { grid-template-columns: 1fr; }
+}
+
+:root[data-theme="light"] .rp-spotlight {
+  border-color: color-mix(in srgb, var(--rp-accent, var(--mint)) 30%, #dce4f0);
+  background:
+    radial-gradient(ellipse 90% 60% at 10% 0%, color-mix(in srgb, var(--rp-accent, var(--mint)) 8%, transparent), transparent 65%),
+    #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 10px 28px rgb(15 23 42 / 5%);
+}
+:root[data-theme="light"] .rp-kpi {
+  border-color: color-mix(in srgb, var(--k-c, var(--blue)) 24%, #dce4f0);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--k-c, var(--blue)) 5%, #ffffff), #ffffff);
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .rp-kpi.is-blue { --k-c: #0284c7; }
+:root[data-theme="light"] .rp-kpi.is-mint { --k-c: #059669; }
+:root[data-theme="light"] .rp-kpi.is-amber { --k-c: #d97706; }
+:root[data-theme="light"] .rp-kpi.is-coral { --k-c: #dc2626; }
+:root[data-theme="light"] .rp-kpi.is-indigo { --k-c: #4f46e5; }
+:root[data-theme="light"] .rp-panel {
+  border-color: #dce4f0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .rp-hero-stage,
+:root[data-theme="light"] .rp-crit-card,
+:root[data-theme="light"] .rp-diff-card {
+  border-color: #e2e8f0;
+  background: #f8fafc;
+}
+:root[data-theme="light"] .rp-perfect-box {
+  border-color: color-mix(in srgb, var(--mint) 30%, #dce4f0);
+  background: radial-gradient(circle at 0% 50%, color-mix(in srgb, var(--mint) 9%, transparent), transparent 55%), #f8fafc;
+}
+:root[data-theme="light"] .rp-perfect-box.is-neutral {
+  border-color: #dce4f0;
+  background: #f8fafc;
+}
+:root[data-theme="light"] .rp-star-ribbon {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+:root[data-theme="light"] .rp-head-tag,
+:root[data-theme="light"] .rp-context-chip,
+:root[data-theme="light"] .rp-diff-tag {
+  background: #f1f5f9;
+  border-color: #dce4f0;
+  color: #475569;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] .rp-spotlight {
+    border-color: color-mix(in srgb, var(--rp-accent, var(--mint)) 30%, #dce4f0);
+    background:
+      radial-gradient(ellipse 90% 60% at 10% 0%, color-mix(in srgb, var(--rp-accent, var(--mint)) 8%, transparent), transparent 65%),
+      #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 10px 28px rgb(15 23 42 / 5%);
+  }
+  :root[data-theme="system"] .rp-kpi {
+    border-color: color-mix(in srgb, var(--k-c, var(--blue)) 24%, #dce4f0);
+    background: linear-gradient(160deg, color-mix(in srgb, var(--k-c, var(--blue)) 5%, #ffffff), #ffffff);
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .rp-kpi.is-blue { --k-c: #0284c7; }
+  :root[data-theme="system"] .rp-kpi.is-mint { --k-c: #059669; }
+  :root[data-theme="system"] .rp-kpi.is-amber { --k-c: #d97706; }
+  :root[data-theme="system"] .rp-kpi.is-coral { --k-c: #dc2626; }
+  :root[data-theme="system"] .rp-kpi.is-indigo { --k-c: #4f46e5; }
+  :root[data-theme="system"] .rp-panel {
+    border-color: #dce4f0;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .rp-hero-stage,
+  :root[data-theme="system"] .rp-crit-card,
+  :root[data-theme="system"] .rp-diff-card {
+    border-color: #e2e8f0;
+    background: #f8fafc;
+  }
+  :root[data-theme="system"] .rp-perfect-box {
+    border-color: color-mix(in srgb, var(--mint) 30%, #dce4f0);
+    background: radial-gradient(circle at 0% 50%, color-mix(in srgb, var(--mint) 9%, transparent), transparent 55%), #f8fafc;
+  }
+  :root[data-theme="system"] .rp-perfect-box.is-neutral {
+    border-color: #dce4f0;
+    background: #f8fafc;
+  }
+  :root[data-theme="system"] .rp-star-ribbon {
+    background: #fffbeb;
+    border-color: #fde68a;
+  }
+  :root[data-theme="system"] .rp-head-tag,
+  :root[data-theme="system"] .rp-context-chip,
+  :root[data-theme="system"] .rp-diff-tag {
+    background: #f1f5f9;
+    border-color: #dce4f0;
+    color: #475569;
+  }
 }

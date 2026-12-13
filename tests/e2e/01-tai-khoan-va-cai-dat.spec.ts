@@ -452,7 +452,7 @@ test.describe("1. Tài khoản và cài đặt (1.1 – 1.7)", () => {
       await page.reload({ waitUntil: "load" });
       await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
       const lightBg = await page.evaluate(() => getComputedStyle(document.body).backgroundColor);
-      expect(lightBg).toBe("rgb(243, 246, 253)");
+      expect(lightBg).toBe("rgb(246, 248, 252)");
 
                                                                      
       await Promise.all([
@@ -464,7 +464,7 @@ test.describe("1. Tài khoản và cài đặt (1.1 – 1.7)", () => {
       await expect(page.locator("html")).toHaveAttribute("data-theme", "system");
 
       await page.emulateMedia({ colorScheme: "light" });
-      expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe("rgb(243, 246, 253)");
+      expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe("rgb(246, 248, 252)");
 
       await page.emulateMedia({ colorScheme: "dark" });
       expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor)).toBe("rgb(13, 21, 48)");

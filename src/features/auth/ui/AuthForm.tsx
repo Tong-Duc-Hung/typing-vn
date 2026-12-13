@@ -116,9 +116,9 @@ export default function AuthForm({ mode }: { mode: "login" | "register" }) {
           </p>
           <ul className="auth-benefits">
             <li><span aria-hidden="true">✓</span><strong>{LEVELS.length} cấp độ · {TOTAL_EXERCISES} bài nhỏ</strong><small>Học từ làm quen bàn phím đến văn bản nâng cao, kèm {LEVELS.length} bài tổng kết.</small></li>
-            <li><span aria-hidden="true">✓</span><strong>Luyện gõ tự do</strong><small>Chọn chủ đề, văn bản hoặc tải TXT, DOCX, PDF; ôn lại từ hay sai.</small></li>
-            <li><span aria-hidden="true">✓</span><strong>Kiểm tra gõ từ</strong><small>7 bài test 30 / 60 / 120 giây, xem WPM, độ chính xác và lỗi.</small></li>
-            <li><span aria-hidden="true">✓</span><strong>Game luyện phản xạ</strong><small>Typing Defense và Typing Survival, mỗi game 3 mức độ và 5 màn.</small></li>
+            <li><span aria-hidden="true">✓</span><strong>Luyện tập tự do</strong><small>Nhập văn bản tự chọn hoặc tải TXT, DOCX, PDF; ôn lại các từ hay gõ sai.</small></li>
+            <li><span aria-hidden="true">✓</span><strong>Kiểm tra tốc độ</strong><small>6 cấp bậc cho Gõ từ (30 / 60 / 90 giây) và Gõ văn bản (2 / 3 / 4 phút).</small></li>
+            <li><span aria-hidden="true">✓</span><strong>Game luyện phản xạ</strong><small>Phòng thủ thành và Lái xe vượt ải, mỗi trò chơi 3 mức độ và 5 màn.</small></li>
             <li><span aria-hidden="true">✓</span><strong>Thống kê tiến bộ</strong><small>Lưu lịch sử, theo dõi tốc độ, độ chính xác, sao và bảng xếp hạng.</small></li>
           </ul>
         </div>

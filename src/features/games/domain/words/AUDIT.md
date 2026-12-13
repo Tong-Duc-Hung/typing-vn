@@ -49,7 +49,7 @@ Sinh tự động bởi `npm run audit:words`. Không sửa tay.
 | 2 | 1053 |
 | 3 | 26 |
 
-## Dải từ theo màn — Typing Defense
+## Dải từ theo màn — Phòng thủ thành
 
 | Màn | Độ dài | Điểm phức tạp | Số từ trong dải | Độ dài TB | Phức tạp TB | Số phím TB |
 |---:|---|---|---:|---:|---:|---:|
@@ -59,7 +59,7 @@ Sinh tự động bởi `npm run audit:words`. Không sửa tay.
 | 4 | 7–10 | 9–15 | 736 | 7.92 | 12.1 | 10.35 |
 | 5 | 8–13 | 12–22 | 471 | 9 | 14.58 | 12.24 |
 
-## Dải từ theo màn — Typing Survival
+## Dải từ theo màn — Lái xe vượt ải
 
 | Màn | Độ dài | Điểm phức tạp | Số từ trong dải | Độ dài TB | Phức tạp TB | Số phím TB |
 |---:|---|---|---:|---:|---:|---:|

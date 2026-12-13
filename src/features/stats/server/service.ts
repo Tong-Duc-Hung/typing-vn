@@ -440,7 +440,7 @@ export async function getRecentActivity(userId: string, limit = 6): Promise<Rece
       id: r.id,
       kind: "game" as const,
       label: r.won ? "Thắng trò chơi" : "Chưa vượt qua màn chơi",
-      detail: `${r.gameType === "TYPING_DEFENSE" ? "Phòng thủ" : "Lái xe vượt ải"} · Màn ${r.level} · ${DIFFICULTY_LABELS[r.difficulty] ?? r.difficulty}`,
+      detail: `${r.gameType === "TYPING_DEFENSE" ? "Phòng thủ thành" : "Lái xe vượt ải"} · Màn ${r.level} · ${DIFFICULTY_LABELS[r.difficulty] ?? r.difficulty}`,
       wpm: null,
       accuracy: r.accuracy,
       createdAt: r.createdAt.toISOString(),

@@ -144,3 +144,216 @@ body.game-playing-fullscreen { overflow: hidden; }
   .lb-head-row, .lb-row { grid-template-columns: 28px minmax(0, 1fr) 72px; gap: 8px; }
   .lb-head-row span:nth-child(3), .lb-meta { display: none; }
 }
+
+:root[data-theme="light"] .game-stage {
+  border-color: #dce4f0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 8px 24px rgb(15 23 42 / 5%);
+}
+:root[data-theme="light"] .game-panel {
+  border-color: #dce4f0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .game-panel-icon {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #2563eb;
+}
+:root[data-theme="light"] .game-panel-icon.gold {
+  border-color: #fde68a;
+  background: #fffbeb;
+  color: #d97706;
+}
+:root[data-theme="light"] .game-record {
+  border-color: #e2e8f0;
+  background: #f8fafc;
+}
+:root[data-theme="light"] .game-record:hover {
+  background: #f1f5f9;
+}
+:root[data-theme="light"] .game-record.is-easy {
+  border-color: #a7f3d0;
+  background: linear-gradient(160deg, #ecfdf5, #f8fafc);
+}
+:root[data-theme="light"] .game-record.is-normal {
+  border-color: #bfdbfe;
+  background: linear-gradient(160deg, #eff6ff, #f8fafc);
+}
+:root[data-theme="light"] .game-record.is-hard {
+  border-color: #fde68a;
+  background: linear-gradient(160deg, #fffbeb, #f8fafc);
+}
+:root[data-theme="light"] .game-table th {
+  background: #f8fafc;
+  color: #475569;
+}
+:root[data-theme="light"] .game-table td {
+  color: #0f172a;
+  border-bottom-color: #eef2f7;
+}
+:root[data-theme="light"] .lb-diff-pills {
+  border-color: #dce4f0;
+  background: #f1f5f9;
+}
+:root[data-theme="light"] .lb-summary-bar {
+  border-color: #e2e8f0;
+  background: #f8fafc;
+}
+:root[data-theme="light"] .lb-row {
+  border-color: #e2e8f0;
+  background: #ffffff;
+}
+:root[data-theme="light"] .lb-row.is-gold {
+  border-color: #fcd34d;
+  background: linear-gradient(95deg, #fffbeb, #ffffff 65%);
+}
+:root[data-theme="light"] .lb-row.is-silver {
+  border-color: #cbd5e1;
+  background: linear-gradient(95deg, #f8fafc, #ffffff 65%);
+}
+:root[data-theme="light"] .lb-row.is-bronze {
+  border-color: #fdba74;
+  background: linear-gradient(95deg, #fff7ed, #ffffff 65%);
+}
+:root[data-theme="light"] .lb-row.is-me {
+  border-color: #93c5fd;
+  background: linear-gradient(95deg, #eff6ff, #ffffff 75%);
+  box-shadow: 0 3px 12px rgb(37 99 235 / 10%);
+}
+:root[data-theme="light"] .lb-rank,
+:root[data-theme="light"] .lb-stages {
+  background: #f1f5f9;
+  color: #475569;
+}
+:root[data-theme="light"] .lb-avatar {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+:root[data-theme="light"] .lb-avatar.is-gold {
+  border-color: #fcd34d;
+  background: #fffbeb;
+  color: #b45309;
+}
+:root[data-theme="light"] .lb-avatar.is-me {
+  border-color: #2563eb;
+  background: #2563eb;
+  color: #ffffff;
+}
+:root[data-theme="light"] .game-empty {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+}
+:root[data-theme="light"] .game-empty > .game-empty-icon {
+  border-color: #fde68a;
+  background: #fffbeb;
+  color: #d97706;
+}
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] .game-stage {
+    border-color: #dce4f0;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 8px 24px rgb(15 23 42 / 5%);
+  }
+  :root[data-theme="system"] .game-panel {
+    border-color: #dce4f0;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .game-panel-icon {
+    border-color: #bfdbfe;
+    background: #eff6ff;
+    color: #2563eb;
+  }
+  :root[data-theme="system"] .game-panel-icon.gold {
+    border-color: #fde68a;
+    background: #fffbeb;
+    color: #d97706;
+  }
+  :root[data-theme="system"] .game-record {
+    border-color: #e2e8f0;
+    background: #f8fafc;
+  }
+  :root[data-theme="system"] .game-record:hover {
+    background: #f1f5f9;
+  }
+  :root[data-theme="system"] .game-record.is-easy {
+    border-color: #a7f3d0;
+    background: linear-gradient(160deg, #ecfdf5, #f8fafc);
+  }
+  :root[data-theme="system"] .game-record.is-normal {
+    border-color: #bfdbfe;
+    background: linear-gradient(160deg, #eff6ff, #f8fafc);
+  }
+  :root[data-theme="system"] .game-record.is-hard {
+    border-color: #fde68a;
+    background: linear-gradient(160deg, #fffbeb, #f8fafc);
+  }
+  :root[data-theme="system"] .game-table th {
+    background: #f8fafc;
+    color: #475569;
+  }
+  :root[data-theme="system"] .game-table td {
+    color: #0f172a;
+    border-bottom-color: #eef2f7;
+  }
+  :root[data-theme="system"] .lb-diff-pills {
+    border-color: #dce4f0;
+    background: #f1f5f9;
+  }
+  :root[data-theme="system"] .lb-summary-bar {
+    border-color: #e2e8f0;
+    background: #f8fafc;
+  }
+  :root[data-theme="system"] .lb-row {
+    border-color: #e2e8f0;
+    background: #ffffff;
+  }
+  :root[data-theme="system"] .lb-row.is-gold {
+    border-color: #fcd34d;
+    background: linear-gradient(95deg, #fffbeb, #ffffff 65%);
+  }
+  :root[data-theme="system"] .lb-row.is-silver {
+    border-color: #cbd5e1;
+    background: linear-gradient(95deg, #f8fafc, #ffffff 65%);
+  }
+  :root[data-theme="system"] .lb-row.is-bronze {
+    border-color: #fdba74;
+    background: linear-gradient(95deg, #fff7ed, #ffffff 65%);
+  }
+  :root[data-theme="system"] .lb-row.is-me {
+    border-color: #93c5fd;
+    background: linear-gradient(95deg, #eff6ff, #ffffff 75%);
+    box-shadow: 0 3px 12px rgb(37 99 235 / 10%);
+  }
+  :root[data-theme="system"] .lb-rank,
+  :root[data-theme="system"] .lb-stages {
+    background: #f1f5f9;
+    color: #475569;
+  }
+  :root[data-theme="system"] .lb-avatar {
+    border-color: #bfdbfe;
+    background: #eff6ff;
+    color: #1d4ed8;
+  }
+  :root[data-theme="system"] .lb-avatar.is-gold {
+    border-color: #fcd34d;
+    background: #fffbeb;
+    color: #b45309;
+  }
+  :root[data-theme="system"] .lb-avatar.is-me {
+    border-color: #2563eb;
+    background: #2563eb;
+    color: #ffffff;
+  }
+  :root[data-theme="system"] .game-empty {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+  }
+  :root[data-theme="system"] .game-empty > .game-empty-icon {
+    border-color: #fde68a;
+    background: #fffbeb;
+    color: #d97706;
+  }
+}

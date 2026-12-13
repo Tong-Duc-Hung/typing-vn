@@ -1,4 +1,5 @@
 "use client";
+import type { CSSProperties } from "react";
 import "./accuracy-ring.css";
 
 const fmtPct = (v: number) =>
@@ -27,7 +28,7 @@ export default function AccuracyRing({
   return (
     <div
       className={`acc-ring is-${resolvedTone}`}
-      style={{ width: size, height: size }}
+      style={{ "--ring-default-size": `${size}px` } as CSSProperties}
       aria-label={`${label}: ${fmtPct(clamped)}%`}
     >
       <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} aria-hidden="true">

@@ -190,7 +190,7 @@ export default function StatsGamesPanel({
                   Lượt chơi theo ngày
                 </strong>
                 <div className="st-inline-legend">
-                  <span><i style={{ background: "#38bdf8" }} />Phòng thủ</span>
+                  <span><i style={{ background: "#38bdf8" }} />Phòng thủ thành</span>
                   <span><i style={{ background: "#34d399" }} />Lái xe vượt ải</span>
                 </div>
               </div>

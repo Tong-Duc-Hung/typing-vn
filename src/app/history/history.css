@@ -471,3 +471,163 @@
   .hx-date-form { width: 100%; }
   .hx-date-form input[type="date"] { flex: 1 1 0; min-width: 0; }
 }
+
+:root[data-theme="light"] .hx-head {
+  border-color: #dce4f0;
+  background:
+    radial-gradient(ellipse 65% 100% at 0% 0%, rgb(37 99 235 / 6%), transparent 65%),
+    #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 8px 24px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .hx-head-icon {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #2563eb;
+  box-shadow: 0 4px 12px rgb(37 99 235 / 10%);
+}
+:root[data-theme="light"] .hx-filters-card,
+:root[data-theme="light"] .hx-log-card {
+  border-color: #dce4f0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .hx-cat-tab {
+  border-color: #dce4f0;
+  background: #f8fafc;
+  color: #475569;
+}
+:root[data-theme="light"] .hx-cat-tab:hover {
+  background: #eff6ff;
+  color: #0f172a;
+}
+:root[data-theme="light"] .hx-cat-count {
+  background: #e2e8f0;
+  color: #475569;
+}
+:root[data-theme="light"] .hx-range-pills {
+  border-color: #dce4f0;
+  background: #f1f5f9;
+}
+:root[data-theme="light"] .hx-date-form input[type="date"] {
+  border-color: #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+}
+:root[data-theme="light"] .hx-log-table th {
+  background: #f8fafc;
+  color: #475569;
+  border-bottom-color: #e2e8f0;
+}
+:root[data-theme="light"] .hx-log-table td {
+  border-bottom-color: #eef2f7;
+}
+:root[data-theme="light"] .hx-kind-pill.is-practice {
+  color: #6d28d9;
+  background: #f5f3ff;
+}
+:root[data-theme="light"] .hx-review > summary {
+  border-color: #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+}
+:root[data-theme="light"] .hx-review > summary:hover,
+:root[data-theme="light"] .hx-review[open] > summary {
+  border-color: #2563eb;
+  background: #eff6ff;
+  color: #1d4ed8;
+}
+:root[data-theme="light"] .hx-review-panel {
+  border-color: #cbd5e1;
+  background: #ffffff;
+  box-shadow: 0 16px 38px rgb(15 23 42 / 14%);
+}
+:root[data-theme="light"] .hx-review-metrics > span,
+:root[data-theme="light"] .hx-review-error-list th,
+:root[data-theme="light"] .hx-review-panel pre {
+  background: #f8fafc;
+}
+:root[data-theme="light"] .hx-review-panel pre {
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] .hx-head {
+    border-color: #dce4f0;
+    background:
+      radial-gradient(ellipse 65% 100% at 0% 0%, rgb(37 99 235 / 6%), transparent 65%),
+      #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 8px 24px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .hx-head-icon {
+    border-color: #bfdbfe;
+    background: #eff6ff;
+    color: #2563eb;
+    box-shadow: 0 4px 12px rgb(37 99 235 / 10%);
+  }
+  :root[data-theme="system"] .hx-filters-card,
+  :root[data-theme="system"] .hx-log-card {
+    border-color: #dce4f0;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .hx-cat-tab {
+    border-color: #dce4f0;
+    background: #f8fafc;
+    color: #475569;
+  }
+  :root[data-theme="system"] .hx-cat-tab:hover {
+    background: #eff6ff;
+    color: #0f172a;
+  }
+  :root[data-theme="system"] .hx-cat-count {
+    background: #e2e8f0;
+    color: #475569;
+  }
+  :root[data-theme="system"] .hx-range-pills {
+    border-color: #dce4f0;
+    background: #f1f5f9;
+  }
+  :root[data-theme="system"] .hx-date-form input[type="date"] {
+    border-color: #cbd5e1;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  :root[data-theme="system"] .hx-log-table th {
+    background: #f8fafc;
+    color: #475569;
+    border-bottom-color: #e2e8f0;
+  }
+  :root[data-theme="system"] .hx-log-table td {
+    border-bottom-color: #eef2f7;
+  }
+  :root[data-theme="system"] .hx-kind-pill.is-practice {
+    color: #6d28d9;
+    background: #f5f3ff;
+  }
+  :root[data-theme="system"] .hx-review > summary {
+    border-color: #cbd5e1;
+    background: #ffffff;
+    color: #0f172a;
+  }
+  :root[data-theme="system"] .hx-review > summary:hover,
+  :root[data-theme="system"] .hx-review[open] > summary {
+    border-color: #2563eb;
+    background: #eff6ff;
+    color: #1d4ed8;
+  }
+  :root[data-theme="system"] .hx-review-panel {
+    border-color: #cbd5e1;
+    background: #ffffff;
+    box-shadow: 0 16px 38px rgb(15 23 42 / 14%);
+  }
+  :root[data-theme="system"] .hx-review-metrics > span,
+  :root[data-theme="system"] .hx-review-error-list th,
+  :root[data-theme="system"] .hx-review-panel pre {
+    background: #f8fafc;
+  }
+  :root[data-theme="system"] .hx-review-panel pre {
+    border: 1px solid #e2e8f0;
+    color: #0f172a;
+  }
+}

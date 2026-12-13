@@ -669,9 +669,9 @@
           }
         },
         {
-          "name": "Submit Typing Defense result",
+          "name": "Submit Phòng thủ thành result",
           "event": [
-            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Saves Typing Defense result', function () { pm.expect(pm.response.json().id).to.be.a('string'); });"] } }
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Saves Phòng thủ thành result', function () { pm.expect(pm.response.json().id).to.be.a('string'); });"] } }
           ],
           "request": {
             "method": "POST",
@@ -681,9 +681,9 @@
           }
         },
         {
-          "name": "Submit Typing Survival result",
+          "name": "Submit Lái xe vượt ải result",
           "event": [
-            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Saves Typing Survival result', function () { pm.expect(pm.response.json().id).to.be.a('string'); });"] } }
+            { "listen": "test", "script": { "type": "text/javascript", "exec": ["pm.test('Saves Lái xe vượt ải result', function () { pm.expect(pm.response.json().id).to.be.a('string'); });"] } }
           ],
           "request": {
             "method": "POST",
@@ -693,7 +693,7 @@
           }
         },
         {
-          "name": "Get game history (filtered by Typing Defense)",
+          "name": "Get game history (filtered by Phòng thủ thành)",
           "event": [
             {
               "listen": "test",
@@ -701,7 +701,7 @@
                 "type": "text/javascript",
                 "exec": [
                   "const data = pm.response.json();",
-                  "pm.test('Returns only Typing Defense runs', function () {",
+                  "pm.test('Returns only Phòng thủ thành runs', function () {",
                   "  pm.expect(data.rows).to.be.an('array').with.lengthOf(1);",
                   "  pm.expect(data.rows[0].gameType).to.eql('TYPING_DEFENSE');",
                   "  pm.expect(data.rows[0].score).to.eql(1250);",
@@ -732,7 +732,7 @@
           "request": { "method": "GET", "url": "{{baseUrl}}/api/games/words" }
         },
         {
-          "name": "Get leaderboard (Typing Survival · Normal · Stage 2)",
+          "name": "Get leaderboard (Lái xe vượt ải · Normal · Stage 2)",
           "event": [
             {
               "listen": "test",
@@ -740,7 +740,7 @@
                 "type": "text/javascript",
                 "exec": [
                   "const data = pm.response.json();",
-                  "pm.test('Returns ranked leaderboard for Typing Survival', function () {",
+                  "pm.test('Returns ranked leaderboard for Lái xe vượt ải', function () {",
                   "  pm.expect(data.rows).to.be.an('array').that.is.not.empty;",
                   "  pm.expect(data.myRank).to.be.an('object');",
                   "  pm.expect(data.myRank.score).to.eql(2400);",

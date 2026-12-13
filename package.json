@@ -10,6 +10,7 @@
     "db:check": "tsx scripts/db.ts check",
     "db:migrate": "tsx scripts/db.ts migrate",
     "db:generate": "tsx scripts/db.ts generate",
+    "db:seed-demo": "tsx scripts/seed-demo.ts",
     "test:unit": "tsx --test tests/unit/date-range.test.ts tests/unit/game-words.test.ts tests/unit/typing-core.test.ts tests/unit/assessment-rules.test.ts",
     "typecheck": "tsc --noEmit",
     "audit:content": "tsx scripts/audit-content.ts --version v1",

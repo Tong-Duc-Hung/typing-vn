@@ -627,7 +627,7 @@ export function GroupedDailyBarChart({
       {active && (
         <div className="st-chart-tip" style={{ left: tipLeft, top: 8 }}>
           <div className="st-tip-day mono">{formatDay(active.day)} · {active.defense + active.survival} lượt</div>
-          <div className="st-tip-row"><i style={{ background: "#38bdf8" }} />Phòng thủ: <b className="mono">{active.defense}</b></div>
+          <div className="st-tip-row"><i style={{ background: "#38bdf8" }} />Phòng thủ thành: <b className="mono">{active.defense}</b></div>
           <div className="st-tip-row"><i style={{ background: "#34d399" }} />Lái xe vượt ải: <b className="mono">{active.survival}</b></div>
         </div>
       )}

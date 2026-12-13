@@ -20,7 +20,7 @@ interface LeaderboardPayload {
 }
 
 const GAMES = [
-  ["TYPING_DEFENSE", "Phòng thủ"],
+  ["TYPING_DEFENSE", "Phòng thủ thành"],
   ["TYPING_SURVIVAL", "Lái xe vượt ải"],
 ] as const;
 

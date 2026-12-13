@@ -177,7 +177,7 @@ export default async function Dashboard({ searchParams }: { searchParams: Promis
               <Recommendation icon="review" tone="amber" href="/practice/weakness" title="Ôn lại từ hay sai" detail={stats.errors.topWords[0] ? `Tập trung vào “${stats.errors.topWords[0].word}”` : "Cải thiện những lỗi thường gặp"} />
               <Recommendation icon="timer" tone="blue" href="/speed-test/time" title="Kiểm tra gõ từ 60 giây" detail="Đo tốc độ và độ chính xác hiện tại" />
               <Recommendation icon="roadmap" tone="mint" href="/roadmap" title="Tiếp tục lộ trình" detail="Mở khóa bài học tiếp theo" />
-              <Recommendation icon="defense" tone="violet" href="/games/typing-defense" title="Typing Defense" detail="Gõ nhanh để bảo vệ căn cứ" />
+              <Recommendation icon="defense" tone="violet" href="/games/typing-defense" title="Phòng thủ thành" detail="Gõ nhanh để bảo vệ căn cứ" />
               <Recommendation icon="document" tone="blue" href="/practice/text" title="Luyện tập văn bản" detail="Nhập, dán nội dung hoặc tải tệp TXT, DOCX, PDF" />
             </div>
           </section>

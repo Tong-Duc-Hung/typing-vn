@@ -139,8 +139,8 @@ const PRACTICE_MODE_LABELS: Record<string, string> = {
 };
 
 const GAME_TYPE_LABELS: Record<string, string> = {
-  TYPING_DEFENSE: "Typing Defense",
-  TYPING_SURVIVAL: "Typing Survival",
+  TYPING_DEFENSE: "Phòng thủ thành",
+  TYPING_SURVIVAL: "Lái xe vượt ải",
 };
 
 const DIFFICULTY_LABELS: Record<string, string> = {

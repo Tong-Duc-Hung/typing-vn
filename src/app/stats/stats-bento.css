@@ -1659,3 +1659,409 @@ body .site-main:has(.st-page) > * {
 @media (max-width: 480px) {
   .st-words-list { grid-template-columns: 1fr; }
 }
+
+:root[data-theme="light"] .st-page {
+  --st-surface: #ffffff;
+  --st-surface-raised: #f8fafc;
+  --st-outline: #dce4f0;
+  --st-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .st-topbar {
+  border-color: #dce4f0;
+  background:
+    radial-gradient(ellipse 65% 100% at 0% 0%, rgb(37 99 235 / 6%), transparent 65%),
+    #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 8px 24px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .st-hero-icon {
+  border-color: #bfdbfe;
+  background: #eff6ff;
+  color: #2563eb;
+  box-shadow: 0 4px 12px rgb(37 99 235 / 10%);
+}
+:root[data-theme="light"] .st-card {
+  border-color: #dce4f0;
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .st-kpi,
+:root[data-theme="light"] .st-level-card,
+:root[data-theme="light"] .st-act-kpi,
+:root[data-theme="light"] .st-speed-group,
+:root[data-theme="light"] .st-game-card {
+  background: linear-gradient(155deg, color-mix(in srgb, var(--st-card-accent) 4%, #ffffff), #ffffff);
+  box-shadow: 0 1px 2px rgb(15 23 42 / 3%), 0 4px 14px rgb(15 23 42 / 3%);
+}
+:root[data-theme="light"] .st-range-pills,
+:root[data-theme="light"] .st-custom-dates,
+:root[data-theme="light"] .st-seg-control {
+  border-color: #dce4f0;
+  background: #f1f5f9;
+}
+:root[data-theme="light"] .st-subfilter-trigger {
+  border-color: color-mix(in srgb, var(--st-act) 35%, #dce4f0);
+  background: #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 4px 12px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .st-subfilter-trigger:hover,
+:root[data-theme="light"] .st-subfilter-trigger[aria-expanded="true"] {
+  background: #f8fafc;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--st-act) 12%, transparent), 0 6px 16px rgb(15 23 42 / 8%);
+}
+:root[data-theme="light"] .st-subpanel,
+:root[data-theme="light"] .st-chart-box,
+:root[data-theme="light"] .st-speed-highlights,
+:root[data-theme="light"] .st-err-col,
+:root[data-theme="light"] .st-games-overview > .st-subpanel {
+  border-color: #e2e8f0;
+  background: #f8fafc;
+  box-shadow: none;
+}
+:root[data-theme="light"] .st-type-pill,
+:root[data-theme="light"] .st-stage-cell,
+:root[data-theme="light"] .st-err-leg-item,
+:root[data-theme="light"] .st-level-donut-legend li,
+:root[data-theme="light"] .st-lv-err-row,
+:root[data-theme="light"] .st-word-row {
+  border-color: #e2e8f0;
+  background: #ffffff;
+}
+:root[data-theme="light"] .st-pill,
+:root[data-theme="light"] .st-legend-pill {
+  border-color: #dce4f0;
+  background: #f1f5f9;
+  color: #475569;
+}
+:root[data-theme="light"] .st-kpi.is-blue,
+:root[data-theme="light"] .st-icon-badge.is-blue,
+:root[data-theme="light"] .st-level-card.is-lv-1,
+:root[data-theme="light"] .st-speed-group.is-text,
+:root[data-theme="light"] .st-level-err-list li.is-lv-1,
+:root[data-theme="light"] .st-game-card.is-defense { --k-c: #0284c7; --ib-c: #0284c7; --lv-c: #0284c7; --sg-c: #2563eb; --gm-c: #0284c7; }
+:root[data-theme="light"] .st-kpi.is-mint,
+:root[data-theme="light"] .st-icon-badge.is-mint,
+:root[data-theme="light"] .st-level-card.is-lv-2,
+:root[data-theme="light"] .st-act-kpi.is-mint,
+:root[data-theme="light"] .st-level-err-list li.is-lv-2,
+:root[data-theme="light"] .st-game-card.is-survival,
+:root[data-theme="light"] .st-diff-row.is-easy { --k-c: #059669; --ib-c: #059669; --lv-c: #059669; --ak-c: #059669; --gm-c: #059669; --df-c: #059669; }
+:root[data-theme="light"] .st-kpi.is-cyan,
+:root[data-theme="light"] .st-err-callouts article.is-cyan { --k-c: #0891b2; --cc: #0891b2; }
+:root[data-theme="light"] .st-kpi.is-violet,
+:root[data-theme="light"] .st-level-card.is-lv-3,
+:root[data-theme="light"] .st-level-err-list li.is-lv-3 { --k-c: #7c3aed; --lv-c: #7c3aed; }
+:root[data-theme="light"] .st-kpi.is-amber,
+:root[data-theme="light"] .st-icon-badge.is-amber,
+:root[data-theme="light"] .st-level-card.is-lv-4,
+:root[data-theme="light"] .st-act-kpi.is-amber,
+:root[data-theme="light"] .st-speed-group.is-speed,
+:root[data-theme="light"] .st-err-callouts article.is-amber,
+:root[data-theme="light"] .st-level-err-list li.is-lv-4,
+:root[data-theme="light"] .st-diff-row.is-normal { --k-c: #b45309; --ib-c: #b45309; --lv-c: #b45309; --ak-c: #b45309; --sg-c: #b45309; --cc: #b45309; --df-c: #d97706; }
+:root[data-theme="light"] .st-level-card.is-lv-5,
+:root[data-theme="light"] .st-level-err-list li.is-lv-5,
+:root[data-theme="light"] .st-icon-badge.is-coral,
+:root[data-theme="light"] .st-diff-row.is-hard { --lv-c: #e11d48; --ib-c: #dc2626; --df-c: #dc2626; }
+:root[data-theme="light"] .st-level-card.is-lv-6,
+:root[data-theme="light"] .st-level-err-list li.is-lv-6 { --lv-c: #0f766e; }
+:root[data-theme="light"] .st-donut-svg-box { filter: drop-shadow(0 4px 10px rgb(15 23 42 / 8%)); }
+:root[data-theme="light"] .st-bar-val.is-defense { fill: #0369a1; }
+:root[data-theme="light"] .st-bar-val.is-survival { fill: #047857; }
+:root[data-theme="light"] .st-daily-chart-title svg { stroke: #2563eb; }
+:root[data-theme="light"] .st-rank-num {
+  background: #e2e8f0;
+  color: #334155;
+  box-shadow: none;
+}
+:root[data-theme="light"] .st-top-words-panel .st-bar-track {
+  background: #e2e8f0;
+}
+:root[data-theme="light"] .st-words-pill {
+  border-color: #ddd6fe;
+  color: #6d28d9;
+  background: #f5f3ff;
+}
+:root[data-theme="light"] .st-words-item {
+  border-color: #e2e8f0;
+  background: #ffffff;
+}
+:root[data-theme="light"] .st-words-item:hover {
+  border-color: #c4b5fd;
+  background: #faf5ff;
+}
+:root[data-theme="light"] .st-words-rank {
+  border-color: #dce4f0;
+  color: #475569;
+  background: #f1f5f9;
+  box-shadow: none;
+}
+:root[data-theme="light"] .st-words-rank.is-rank-1 {
+  border-color: #fbcfe8;
+  color: #be185d;
+  background: #fdf2f8;
+  box-shadow: none;
+}
+:root[data-theme="light"] .st-words-rank.is-rank-2 {
+  border-color: #ddd6fe;
+  color: #6d28d9;
+  background: #f5f3ff;
+}
+:root[data-theme="light"] .st-words-rank.is-rank-3 {
+  border-color: #bae6fd;
+  color: #0369a1;
+  background: #f0f9ff;
+}
+:root[data-theme="light"] .st-words-word {
+  border-color: #ddd6fe;
+  color: #1e1b4b;
+  background: #f5f3ff;
+}
+:root[data-theme="light"] .st-words-count {
+  border-color: #fbcfe8;
+  color: #be185d;
+  background: #fdf2f8;
+}
+:root[data-theme="light"] .st-words-count small {
+  color: #64748b;
+}
+:root[data-theme="light"] .st-words-bar {
+  border-color: #e2e8f0;
+  background: #e2e8f0;
+  box-shadow: none;
+}
+:root[data-theme="light"] .st-words-share > small {
+  color: #6d28d9;
+}
+:root[data-theme="light"] .st-game-summary-card {
+  --summary-color: #2563eb;
+  border-color: color-mix(in srgb, var(--summary-color) 28%, #dce4f0);
+  background:
+    radial-gradient(ellipse at 85% 5%, color-mix(in srgb, var(--summary-color) 9%, transparent), transparent 60%),
+    #ffffff;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+}
+:root[data-theme="light"] .st-game-summary-card.is-defense { --summary-color: #0284c7; }
+:root[data-theme="light"] .st-game-summary-card.is-survival { --summary-color: #059669; }
+:root[data-theme="light"] .st-game-summary-card::after {
+  background: linear-gradient(120deg, color-mix(in srgb, var(--summary-color) 4%, transparent), color-mix(in srgb, var(--summary-color) 14%, transparent));
+}
+:root[data-theme="light"] .st-game-summary-label {
+  color: var(--summary-color);
+}
+:root[data-theme="light"] .st-game-summary-card > strong {
+  color: #0f172a;
+  text-shadow: none;
+}
+:root[data-theme="light"] .st-game-summary-card > small {
+  color: #475569;
+}
+:root[data-theme="light"] .st-subfilter-popover,
+:root[data-theme="light"] .st-chart-tip {
+  border-color: #dce4f0;
+  background: #ffffff;
+  box-shadow: 0 12px 30px rgb(15 23 42 / 12%);
+}
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"] .st-page {
+    --st-surface: #ffffff;
+    --st-surface-raised: #f8fafc;
+    --st-outline: #dce4f0;
+    --st-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .st-topbar {
+    border-color: #dce4f0;
+    background:
+      radial-gradient(ellipse 65% 100% at 0% 0%, rgb(37 99 235 / 6%), transparent 65%),
+      #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 8px 24px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .st-hero-icon {
+    border-color: #bfdbfe;
+    background: #eff6ff;
+    color: #2563eb;
+    box-shadow: 0 4px 12px rgb(37 99 235 / 10%);
+  }
+  :root[data-theme="system"] .st-card {
+    border-color: #dce4f0;
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .st-kpi,
+  :root[data-theme="system"] .st-level-card,
+  :root[data-theme="system"] .st-act-kpi,
+  :root[data-theme="system"] .st-speed-group,
+  :root[data-theme="system"] .st-game-card {
+    background: linear-gradient(155deg, color-mix(in srgb, var(--st-card-accent) 4%, #ffffff), #ffffff);
+    box-shadow: 0 1px 2px rgb(15 23 42 / 3%), 0 4px 14px rgb(15 23 42 / 3%);
+  }
+  :root[data-theme="system"] .st-range-pills,
+  :root[data-theme="system"] .st-custom-dates,
+  :root[data-theme="system"] .st-seg-control {
+    border-color: #dce4f0;
+    background: #f1f5f9;
+  }
+  :root[data-theme="system"] .st-subfilter-trigger {
+    border-color: color-mix(in srgb, var(--st-act) 35%, #dce4f0);
+    background: #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 4px 12px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .st-subfilter-trigger:hover,
+  :root[data-theme="system"] .st-subfilter-trigger[aria-expanded="true"] {
+    background: #f8fafc;
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--st-act) 12%, transparent), 0 6px 16px rgb(15 23 42 / 8%);
+  }
+  :root[data-theme="system"] .st-subpanel,
+  :root[data-theme="system"] .st-chart-box,
+  :root[data-theme="system"] .st-speed-highlights,
+  :root[data-theme="system"] .st-err-col,
+  :root[data-theme="system"] .st-games-overview > .st-subpanel {
+    border-color: #e2e8f0;
+    background: #f8fafc;
+    box-shadow: none;
+  }
+  :root[data-theme="system"] .st-type-pill,
+  :root[data-theme="system"] .st-stage-cell,
+  :root[data-theme="system"] .st-err-leg-item,
+  :root[data-theme="system"] .st-level-donut-legend li,
+  :root[data-theme="system"] .st-lv-err-row,
+  :root[data-theme="system"] .st-word-row {
+    border-color: #e2e8f0;
+    background: #ffffff;
+  }
+  :root[data-theme="system"] .st-pill,
+  :root[data-theme="system"] .st-legend-pill {
+    border-color: #dce4f0;
+    background: #f1f5f9;
+    color: #475569;
+  }
+  :root[data-theme="system"] .st-kpi.is-blue,
+  :root[data-theme="system"] .st-icon-badge.is-blue,
+  :root[data-theme="system"] .st-level-card.is-lv-1,
+  :root[data-theme="system"] .st-speed-group.is-text,
+  :root[data-theme="system"] .st-level-err-list li.is-lv-1,
+  :root[data-theme="system"] .st-game-card.is-defense { --k-c: #0284c7; --ib-c: #0284c7; --lv-c: #0284c7; --sg-c: #2563eb; --gm-c: #0284c7; }
+  :root[data-theme="system"] .st-kpi.is-mint,
+  :root[data-theme="system"] .st-icon-badge.is-mint,
+  :root[data-theme="system"] .st-level-card.is-lv-2,
+  :root[data-theme="system"] .st-act-kpi.is-mint,
+  :root[data-theme="system"] .st-level-err-list li.is-lv-2,
+  :root[data-theme="system"] .st-game-card.is-survival,
+  :root[data-theme="system"] .st-diff-row.is-easy { --k-c: #059669; --ib-c: #059669; --lv-c: #059669; --ak-c: #059669; --gm-c: #059669; --df-c: #059669; }
+  :root[data-theme="system"] .st-kpi.is-cyan,
+  :root[data-theme="system"] .st-err-callouts article.is-cyan { --k-c: #0891b2; --cc: #0891b2; }
+  :root[data-theme="system"] .st-kpi.is-violet,
+  :root[data-theme="system"] .st-level-card.is-lv-3,
+  :root[data-theme="system"] .st-level-err-list li.is-lv-3 { --k-c: #7c3aed; --lv-c: #7c3aed; }
+  :root[data-theme="system"] .st-kpi.is-amber,
+  :root[data-theme="system"] .st-icon-badge.is-amber,
+  :root[data-theme="system"] .st-level-card.is-lv-4,
+  :root[data-theme="system"] .st-act-kpi.is-amber,
+  :root[data-theme="system"] .st-speed-group.is-speed,
+  :root[data-theme="system"] .st-err-callouts article.is-amber,
+  :root[data-theme="system"] .st-level-err-list li.is-lv-4,
+  :root[data-theme="system"] .st-diff-row.is-normal { --k-c: #b45309; --ib-c: #b45309; --lv-c: #b45309; --ak-c: #b45309; --sg-c: #b45309; --cc: #b45309; --df-c: #d97706; }
+  :root[data-theme="system"] .st-level-card.is-lv-5,
+  :root[data-theme="system"] .st-level-err-list li.is-lv-5,
+  :root[data-theme="system"] .st-icon-badge.is-coral,
+  :root[data-theme="system"] .st-diff-row.is-hard { --lv-c: #e11d48; --ib-c: #dc2626; --df-c: #dc2626; }
+  :root[data-theme="system"] .st-level-card.is-lv-6,
+  :root[data-theme="system"] .st-level-err-list li.is-lv-6 { --lv-c: #0f766e; }
+  :root[data-theme="system"] .st-donut-svg-box { filter: drop-shadow(0 4px 10px rgb(15 23 42 / 8%)); }
+  :root[data-theme="system"] .st-bar-val.is-defense { fill: #0369a1; }
+  :root[data-theme="system"] .st-bar-val.is-survival { fill: #047857; }
+  :root[data-theme="system"] .st-daily-chart-title svg { stroke: #2563eb; }
+  :root[data-theme="system"] .st-rank-num {
+    background: #e2e8f0;
+    color: #334155;
+    box-shadow: none;
+  }
+  :root[data-theme="system"] .st-top-words-panel .st-bar-track {
+    background: #e2e8f0;
+  }
+  :root[data-theme="system"] .st-words-pill {
+    border-color: #ddd6fe;
+    color: #6d28d9;
+    background: #f5f3ff;
+  }
+  :root[data-theme="system"] .st-words-item {
+    border-color: #e2e8f0;
+    background: #ffffff;
+  }
+  :root[data-theme="system"] .st-words-item:hover {
+    border-color: #c4b5fd;
+    background: #faf5ff;
+  }
+  :root[data-theme="system"] .st-words-rank {
+    border-color: #dce4f0;
+    color: #475569;
+    background: #f1f5f9;
+    box-shadow: none;
+  }
+  :root[data-theme="system"] .st-words-rank.is-rank-1 {
+    border-color: #fbcfe8;
+    color: #be185d;
+    background: #fdf2f8;
+    box-shadow: none;
+  }
+  :root[data-theme="system"] .st-words-rank.is-rank-2 {
+    border-color: #ddd6fe;
+    color: #6d28d9;
+    background: #f5f3ff;
+  }
+  :root[data-theme="system"] .st-words-rank.is-rank-3 {
+    border-color: #bae6fd;
+    color: #0369a1;
+    background: #f0f9ff;
+  }
+  :root[data-theme="system"] .st-words-word {
+    border-color: #ddd6fe;
+    color: #1e1b4b;
+    background: #f5f3ff;
+  }
+  :root[data-theme="system"] .st-words-count {
+    border-color: #fbcfe8;
+    color: #be185d;
+    background: #fdf2f8;
+  }
+  :root[data-theme="system"] .st-words-count small {
+    color: #64748b;
+  }
+  :root[data-theme="system"] .st-words-bar {
+    border-color: #e2e8f0;
+    background: #e2e8f0;
+    box-shadow: none;
+  }
+  :root[data-theme="system"] .st-words-share > small {
+    color: #6d28d9;
+  }
+  :root[data-theme="system"] .st-game-summary-card {
+    --summary-color: #2563eb;
+    border-color: color-mix(in srgb, var(--summary-color) 28%, #dce4f0);
+    background:
+      radial-gradient(ellipse at 85% 5%, color-mix(in srgb, var(--summary-color) 9%, transparent), transparent 60%),
+      #ffffff;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 4%), 0 6px 18px rgb(15 23 42 / 4%);
+  }
+  :root[data-theme="system"] .st-game-summary-card.is-defense { --summary-color: #0284c7; }
+  :root[data-theme="system"] .st-game-summary-card.is-survival { --summary-color: #059669; }
+  :root[data-theme="system"] .st-game-summary-card::after {
+    background: linear-gradient(120deg, color-mix(in srgb, var(--summary-color) 4%, transparent), color-mix(in srgb, var(--summary-color) 14%, transparent));
+  }
+  :root[data-theme="system"] .st-game-summary-label {
+    color: var(--summary-color);
+  }
+  :root[data-theme="system"] .st-game-summary-card > strong {
+    color: #0f172a;
+    text-shadow: none;
+  }
+  :root[data-theme="system"] .st-game-summary-card > small {
+    color: #475569;
+  }
+  :root[data-theme="system"] .st-subfilter-popover,
+  :root[data-theme="system"] .st-chart-tip {
+    border-color: #dce4f0;
+    background: #ffffff;
+    box-shadow: 0 12px 30px rgb(15 23 42 / 12%);
+  }
+}

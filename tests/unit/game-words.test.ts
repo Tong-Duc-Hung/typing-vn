@@ -36,7 +36,7 @@ test("Gộp các cách viết tương đương và bỏ mục không hợp lệ 
   assert.deepEqual(result, [{ word: "hòa", count: 5 }]);
 });
 
-test("Bốn lệnh hiển thị trong Typing Survival gọi đúng hành động", () => {
+test("Bốn lệnh hiển thị trong Lái xe vượt ải gọi đúng hành động", () => {
   const commands = new CommandSet();
   assert.deepEqual(commands.words(), {
     ATTACK: "công",

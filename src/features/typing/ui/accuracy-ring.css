@@ -1,11 +1,16 @@
 .acc-ring {
+  --ring-resolved: var(--ring-size, var(--ring-default-size, 128px));
   position: relative;
   display: grid;
   place-items: center;
   flex-shrink: 0;
+  width: var(--ring-resolved);
+  height: var(--ring-resolved);
 }
 .acc-ring svg {
   display: block;
+  width: 100%;
+  height: 100%;
   overflow: visible;
 }
 .acc-ring-track {
@@ -33,14 +38,14 @@
 }
 .acc-ring-center strong {
   color: var(--ink);
-  font-size: 24px;
+  font-size: clamp(16px, calc(var(--ring-resolved) * 0.18), 24px);
   font-weight: 850;
   letter-spacing: -.03em;
   line-height: 1;
 }
 .acc-ring-center span {
   color: var(--mute);
-  font-size: 10px;
+  font-size: clamp(8.5px, calc(var(--ring-resolved) * 0.075), 10px);
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;

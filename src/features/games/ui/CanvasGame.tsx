@@ -43,6 +43,17 @@ export default function CanvasGame({ game, onResult }: { game: "TYPING_DEFENSE" 
     };
     const words = createWordsProvider({ onSessionStart: () => void loadErrors() });
     void loadErrors();
+    const mq = window.matchMedia("(prefers-color-scheme: light)");
+    const syncTheme = () => {
+      const attr = document.documentElement.getAttribute("data-theme");
+      const isLight = attr === "light" || (attr !== "dark" && mq.matches);
+      el.dataset.themeMode = isLight ? "light" : "dark";
+    };
+    syncTheme();
+    const themeObserver = new MutationObserver(syncTheme);
+    themeObserver.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    mq.addEventListener("change", syncTheme);
+
     const shadow = el.shadowRoot ?? el.attachShadow({ mode: "open" });
     const layoutCSS = `
       #menu { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(330px, .9fr); grid-template-rows: minmax(0, 1fr); align-items: stretch; gap: 16px; padding: 16px; overflow: auto; background: radial-gradient(ellipse at 18% 0%, rgba(55,94,164,.18), transparent 44%), var(--bg); }
@@ -91,20 +102,284 @@ export default function CanvasGame({ game, onResult }: { game: "TYPING_DEFENSE" 
         .mwrap { display: flex; overflow: visible; }
         .mcard { align-content: start; width: 100%; max-width: 600px; height: auto; max-height: none; margin: 0 auto; overflow: visible; }
       }
+
+      /* Light theme inside Shadow DOM */
+      :host([data-theme-mode="light"]) {
+        --bg: #f6f8fc;
+        --panel: #ffffff;
+        --line: #dce4f0;
+        --ink: #0f172a;
+        --mute: #475569;
+        --blue: #2563eb;
+        --mint: #059669;
+        --amber: #d97706;
+        --coral: #dc2626;
+        color-scheme: light;
+        background: #f6f8fc;
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) #menu {
+        background: #f6f8fc;
+      }
+      :host([data-theme-mode="light"]) .menu-preview {
+        border-color: #cbd5e1;
+        background: #e8eef7;
+        box-shadow: 0 4px 18px rgba(15, 23, 42, .06);
+      }
+      :host([data-theme-mode="light"]) .mshade {
+        background:
+          linear-gradient(180deg, rgba(248, 250, 252, .04) 24%, rgba(255, 255, 255, .93) 100%),
+          linear-gradient(90deg, rgba(248, 250, 252, .12), transparent 70%);
+      }
+      :host([data-theme-mode="light"]) .preview-caption small {
+        border-color: #bfdbfe;
+        background: rgba(255, 255, 255, .92);
+        color: #1d4ed8;
+      }
+      :host([data-theme-mode="light"]) .preview-caption b {
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) .preview-caption span {
+        color: #334155;
+      }
+      :host([data-theme-mode="light"]) .mcard {
+        border-color: #dce4f0;
+        background: #ffffff;
+        box-shadow: 0 4px 18px rgba(15, 23, 42, .05);
+      }
+      :host([data-theme-mode="light"]) .mcard .sec {
+        border-top-color: #e2e8f0;
+      }
+      :host([data-theme-mode="light"]) .mcard .sec:has(#lv) {
+        border-color: #dce4f0;
+        background: #f8fafc;
+      }
+      :host([data-theme-mode="light"]) .mcard .sec:has(#lv) #lv {
+        border-bottom-color: #e2e8f0;
+      }
+      :host([data-theme-mode="light"]) .mcard .sec:has(#lv) #bs2 {
+        border-left-color: #e2e8f0;
+      }
+      :host([data-theme-mode="light"]) .seg {
+        border-color: #dce4f0;
+        background: #f1f5f9;
+      }
+      :host([data-theme-mode="light"]) .seg button {
+        color: #475569;
+      }
+      :host([data-theme-mode="light"]) .seg button[aria-pressed="true"] {
+        background: #2563eb;
+        color: #ffffff;
+      }
+      :host([data-theme-mode="light"]) .lv button {
+        border-color: #cbd5e1;
+        background: #ffffff;
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) .lv button[aria-pressed="true"] {
+        border-color: #2563eb;
+        background: linear-gradient(145deg, #3b82f6, #2563eb);
+        color: #ffffff;
+        box-shadow: 0 4px 12px rgba(37, 99, 235, .24);
+      }
+      :host([data-theme-mode="light"]) .btn {
+        background: #2563eb;
+        color: #ffffff;
+      }
+      :host([data-theme-mode="light"]) .play {
+        box-shadow: 0 8px 20px rgba(37, 99, 235, .22);
+      }
+      :host([data-theme-mode="light"]) .btn.ghost,
+      :host([data-theme-mode="light"]) .mcard #rulesb {
+        border-color: #cbd5e1;
+        background: #ffffff;
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) .btn.ghost:hover,
+      :host([data-theme-mode="light"]) .mcard #rulesb:hover {
+        border-color: #2563eb;
+        background: #eff6ff;
+        color: #1d4ed8;
+      }
+      :host([data-theme-mode="light"]) #stage {
+        background: #edf2f9;
+      }
+      :host([data-theme-mode="light"]) #hud {
+        border-color: #dce4f0;
+        background: #ffffff;
+        box-shadow: 0 2px 12px rgba(15, 23, 42, .06);
+      }
+      :host([data-theme-mode="light"]) #hud::before {
+        border-color: rgba(37, 99, 235, .07);
+      }
+      :host([data-theme-mode="light"]) #hud .hp,
+      :host([data-theme-mode="light"]) #hud .it,
+      :host([data-theme-mode="light"]) #hud .cell,
+      :host([data-theme-mode="light"]) #hud .ctl {
+        border-color: #e2e8f0;
+      }
+      :host([data-theme-mode="light"]) #hud .hp .ic,
+      :host([data-theme-mode="light"]) #hud .hud-icon {
+        filter: none;
+      }
+      :host([data-theme-mode="light"]) #hud .hp .lb,
+      :host([data-theme-mode="light"]) #hud .it .lb,
+      :host([data-theme-mode="light"]) #hud .lb {
+        color: #475569;
+      }
+      :host([data-theme-mode="light"]) #hud .hp .hv,
+      :host([data-theme-mode="light"]) #hud .it .lb b,
+      :host([data-theme-mode="light"]) #hud .it .hud-value,
+      :host([data-theme-mode="light"]) #hud .cell > b,
+      :host([data-theme-mode="light"]) #hud .hv {
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) #hud .hp .hv small,
+      :host([data-theme-mode="light"]) #hud .hv small {
+        color: #64748b;
+      }
+      :host([data-theme-mode="light"]) #hud .hp .bar,
+      :host([data-theme-mode="light"]) #hud .bar,
+      :host([data-theme-mode="light"]) #hud .prog,
+      :host([data-theme-mode="light"]) #hud .hud-combo .cbar {
+        border-color: #cbd5e1;
+        background: #e2e8f0;
+        box-shadow: none;
+      }
+      :host([data-theme-mode="light"]) #hud .hp .bar::after,
+      :host([data-theme-mode="light"]) #hud .bar::after {
+        background: repeating-linear-gradient(90deg, transparent 0 calc(12.5% - 2px), #ffffff calc(12.5% - 2px) 12.5%);
+      }
+      :host([data-theme-mode="light"]) #hud .hud-wave { color: #0284c7; }
+      :host([data-theme-mode="light"]) #hud .hud-score { color: #d97706; }
+      :host([data-theme-mode="light"]) #hud .hud-combo { color: #ea580c; }
+      :host([data-theme-mode="light"]) #hud .hud-accuracy { color: #059669; }
+      :host([data-theme-mode="light"]) #hud .ib {
+        border-color: #cbd5e1;
+        background: #f8fafc;
+        color: #334155;
+        box-shadow: none;
+      }
+      :host([data-theme-mode="light"]) #hud .ib:hover {
+        border-color: #2563eb;
+        background: #eff6ff;
+        color: #1d4ed8;
+        filter: none;
+      }
+      :host([data-theme-mode="light"]) #hud #bx {
+        border-color: #fecaca;
+        background: #fef2f2;
+        color: #dc2626;
+      }
+      :host([data-theme-mode="light"]) #hud #bx:hover {
+        border-color: #f87171;
+        background: #fee2e2;
+        color: #b91c1c;
+      }
+      :host([data-theme-mode="light"]) #bar {
+        border-top-color: #dce4f0;
+        background: #ffffff;
+      }
+      :host([data-theme-mode="light"]) #inp {
+        border-color: #cbd5e1;
+        background: #f8fafc;
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) #inp:focus {
+        border-color: #2563eb;
+        background: #ffffff;
+      }
+      :host([data-theme-mode="light"]) #inp::placeholder {
+        color: #94a3b8;
+      }
+      :host([data-theme-mode="light"]) .cmds2 button {
+        border-color: #cbd5e1;
+        background: #f8fafc;
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) .cmds2 button:hover {
+        border-color: #2563eb;
+        background: #eff6ff;
+      }
+      :host([data-theme-mode="light"]) .ov,
+      :host([data-theme-mode="light"]) .modal,
+      :host([data-theme-mode="light"]) #rules:not([hidden]) {
+        background: rgba(248, 250, 252, .94);
+      }
+      :host([data-theme-mode="light"]) .mbox {
+        border-color: #dce4f0;
+        background: #ffffff;
+        color: #0f172a;
+        box-shadow: 0 16px 40px rgba(15, 23, 42, .12);
+      }
+      :host([data-theme-mode="light"]) #result {
+        background: #f6f8fc;
+      }
+      :host([data-theme-mode="light"]) .win#result {
+        background:
+          radial-gradient(ellipse at 50% 2%, rgba(37, 99, 235, .1), transparent 44%),
+          #f6f8fc;
+      }
+      :host([data-theme-mode="light"]) .win#result::before {
+        opacity: .12;
+      }
+      :host([data-theme-mode="light"]) .win .rwrap {
+        border: 1px solid #dce4f0;
+        background: #ffffff;
+        box-shadow: 0 16px 44px rgba(15, 23, 42, .1);
+      }
+      :host([data-theme-mode="light"]) .win .rsub {
+        border-color: #bfdbfe;
+        background: #eff6ff;
+        color: #1d4ed8;
+        box-shadow: none;
+      }
+      :host([data-theme-mode="light"]) .win .rscore b {
+        color: #0f172a;
+        text-shadow: none;
+      }
+      :host([data-theme-mode="light"]) .win .rows {
+        border-color: #e2e8f0;
+        background: #f8fafc;
+        box-shadow: none;
+      }
+      :host([data-theme-mode="light"]) .win .rows li + li {
+        border-top-color: #e2e8f0;
+      }
+      :host([data-theme-mode="light"]) .win .rows .stat-name {
+        color: #475569;
+      }
+      :host([data-theme-mode="light"]) .win .rows b {
+        color: #0f172a;
+      }
+      :host([data-theme-mode="light"]) .win .stat-track {
+        background: #e2e8f0;
+      }
+      :host([data-theme-mode="light"]) .win .rwrap .btn {
+        border-color: #cbd5e1;
+        background: #f8fafc;
+        color: #0f172a;
+        box-shadow: none;
+      }
+      :host([data-theme-mode="light"]) .win .rwrap .btn:hover {
+        border-color: #2563eb;
+        background: #eff6ff;
+        color: #1d4ed8;
+        filter: none;
+      }
+      :host([data-theme-mode="light"]) .win .rwrap #next {
+        border-color: #f59e0b;
+        background: linear-gradient(180deg, #fbbf24, #d97706);
+        color: #ffffff;
+        box-shadow: 0 6px 16px rgba(217, 119, 6, .24);
+      }
     `;
     const emblemPattern = /<svg class="emb"[\s\S]*?<\/svg>/;
     const markup = mod.MARKUP.replace(emblemPattern, "");
     if (markup === mod.MARKUP) {
       throw new Error(`Missing title emblem for game ${game}.`);
     }
-    const survivalTitle = "<h1>Sinh tồn</h1>";
-    if (game === "TYPING_SURVIVAL" && !markup.includes(survivalTitle)) {
-      throw new Error("Missing title for game TYPING_SURVIVAL.");
-    }
-    const gameMarkup = game === "TYPING_SURVIVAL"
-      ? markup.replace(survivalTitle, "<h1>Lái xe vượt ải</h1>")
-      : markup;
-    shadow.innerHTML = `<style>${mod.CSS}\n${layoutCSS}</style>${gameMarkup}`;
+    shadow.innerHTML = `<style>${mod.CSS}\n${layoutCSS}</style>${markup}`;
     let isPlayingFullscreen = false;
     const updateGameArea = () => {
       if (!isPlayingFullscreen) return;
@@ -144,6 +419,8 @@ export default function CanvasGame({ game, onResult }: { game: "TYPING_DEFENSE" 
     });
     return () => {
       alive = false;
+      themeObserver.disconnect();
+      mq.removeEventListener("change", syncTheme);
       window.removeEventListener("resize", updateGameArea);
       el.classList.remove("is-playing-fullscreen");
       document.body.classList.remove("game-playing-fullscreen");

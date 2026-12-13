@@ -41,7 +41,7 @@ for (const [l, n] of Object.entries(r.byLen)) lines.push(`| ${l} | ${n} |`);
 lines.push("", "## Theo số tiếng", "", "| Số tiếng | Số từ |", "|---:|---:|");
 for (const [l, n] of Object.entries(r.bySyllables)) lines.push(`| ${l} | ${n} |`);
 for (const game of ["DEFENSE", "SURVIVAL"] as const) {
-  lines.push("", `## Dải từ theo màn — ${game === "DEFENSE" ? "Typing Defense" : "Typing Survival"}`, "", "| Màn | Độ dài | Điểm phức tạp | Số từ trong dải | Độ dài TB | Phức tạp TB | Số phím TB |", "|---:|---|---|---:|---:|---:|---:|");
+  lines.push("", `## Dải từ theo màn — ${game === "DEFENSE" ? "Phòng thủ thành" : "Lái xe vượt ải"}`, "", "| Màn | Độ dài | Điểm phức tạp | Số từ trong dải | Độ dài TB | Phức tạp TB | Số phím TB |", "|---:|---|---|---:|---:|---:|---:|");
   r.pools[game].forEach((p, i) => {
     const b = LEVEL_BANDS[game][i];
     lines.push(`| ${p.level} | ${b.minLen}–${b.maxLen} | ${b.minCx}–${b.maxCx} | ${p.pool} | ${p.meanLen} | ${p.meanCx} | ${p.meanKeys} |`);
