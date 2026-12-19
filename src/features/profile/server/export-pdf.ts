@@ -41,13 +41,14 @@ interface KpiCard {
 }
 
 function resolveFontPaths() {
-  const fontsDir = path.join(process.cwd(), "assets", "fonts");
-  const regular = path.join(fontsDir, "BeVietnamPro-Regular.ttf");
-  const bold = path.join(fontsDir, "BeVietnamPro-Bold.ttf");
-  if (!fs.existsSync(regular) || !fs.existsSync(bold)) {
-    throw new Error("Thiếu tệp phông chữ tiếng Việt để xuất PDF.");
+  const roots = [process.cwd(), path.join(process.cwd(), ".."), "/var/task", process.env.LAMBDA_TASK_ROOT ?? ""].filter(Boolean);
+  for (const root of roots) {
+    const fontsDir = path.join(root, "assets", "fonts");
+    const regular = path.join(fontsDir, "BeVietnamPro-Regular.ttf");
+    const bold = path.join(fontsDir, "BeVietnamPro-Bold.ttf");
+    if (fs.existsSync(regular) && fs.existsSync(bold)) return { regular, bold };
   }
-  return { regular, bold };
+  throw new Error(`Thiếu tệp phông chữ tiếng Việt để xuất PDF (đã tìm trong: ${roots.join(", ")}).`);
 }
 
 function formatDateTime(date: Date): string {
