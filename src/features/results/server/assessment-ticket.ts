@@ -1,10 +1,14 @@
-import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
+import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 
 interface AssessmentTicketPayload { level: number; seed?: string; assessmentId?: string; issuedAt: number }
 
 const globalForSecret = globalThis as typeof globalThis & { __typingVnAssessmentSecret?: string };
 const secret = () => {
   if (process.env.ASSESSMENT_TICKET_SECRET) return process.env.ASSESSMENT_TICKET_SECRET;
+  const sharedEnv = process.env.DATABASE_URL ?? process.env.DIRECT_URL;
+  if (sharedEnv) {
+    return createHash("sha256").update(`typing-vn:assessment-ticket:${sharedEnv}`).digest("hex");
+  }
   globalForSecret.__typingVnAssessmentSecret ??= randomBytes(32).toString("hex");
   return globalForSecret.__typingVnAssessmentSecret;
 };

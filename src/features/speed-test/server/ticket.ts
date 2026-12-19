@@ -3,7 +3,7 @@
                                                                                                                                          
                                                                                                                           
    
-import { createHmac, randomBytes, timingSafeEqual } from "node:crypto";
+import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import type { ExamKind } from "../domain/config";
 import { ExamRejected } from "../domain/scoring";
 
@@ -12,6 +12,10 @@ export interface TicketPayload { k: ExamKind; l: number; ids: string[]; d: numbe
 const globalForSecret = globalThis as typeof globalThis & { __typingVnExamSecret?: string };
 const secret = () => {
   if (process.env.EXAM_TICKET_SECRET) return process.env.EXAM_TICKET_SECRET;
+  const sharedEnv = process.env.DATABASE_URL ?? process.env.DIRECT_URL;
+  if (sharedEnv) {
+    return createHash("sha256").update(`typing-vn:exam-ticket:${sharedEnv}`).digest("hex");
+  }
   globalForSecret.__typingVnExamSecret ??= randomBytes(32).toString("hex");
   return globalForSecret.__typingVnExamSecret;
 };
